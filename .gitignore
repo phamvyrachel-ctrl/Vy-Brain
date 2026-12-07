@@ -1,0 +1,28 @@
+# Bộ não của Vy: chỉ đưa CHỮ lên GitHub (wiki, bài viết, skill, ghi chú).
+# Ảnh, video, slide, PDF... đã nằm trên Google Drive, không đẩy lên đây
+# (GitHub không nhận file trên 100 MB, và kho sẽ phình rất nhanh).
+
+# 1) Mặc định bỏ qua mọi file...
+*
+# 2) ...nhưng vẫn đi vào các thư mục để xét file bên trong
+!*/
+# 3) Chỉ cho phép các loại file chữ
+!*.md
+!*.txt
+!*.csv
+!*.json
+!*.html
+!*.py
+!.gitignore
+!.claude/**
+
+# Nguồn thô: chỉ đọc, đã có bản gốc trên Google Drive, không đưa lên GitHub
+1. raw/
+
+# Cài đặt riêng của máy, không chia sẻ
+.claude/settings.local.json
+.obsidian/
+.trash/
+desktop.ini
+Thumbs.db
+.DS_Store
