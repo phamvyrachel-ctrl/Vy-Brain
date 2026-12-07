@@ -67,4 +67,4 @@ Mỗi khi ingest một nguồn mới, AI có thể cần cập nhật nhiều tr
 - File này (`CLAUDE.md`) là "luật chơi" — được cập nhật liên tục trong quá trình làm việc với AI khi có quy tắc mới hoặc thay đổi.
 
 ## GitHub
-Repo GitHub: https://github.com/phamvyrachel-ctrl/Vy-Pham-5P (repo công khai, Vy đã chốt giữ công khai ngày 07/12/2026 nên không cần hỏi lại; skill "kết phiên" tự đẩy wiki, bài viết, skill lên đây; ảnh, video, slide, PDF và `1. raw/` ở lại Google Drive, xem `.gitignore`).
+Repo GitHub: https://github.com/phamvyrachel-ctrl/Vy-Brain (repo công khai, Vy đã chốt giữ công khai ngày 07/12/2026 nên không cần hỏi lại; skill "kết phiên" tự đẩy wiki, bài viết, skill lên đây; ảnh, video, slide, PDF và `1. raw/` ở lại Google Drive, xem `.gitignore`).
