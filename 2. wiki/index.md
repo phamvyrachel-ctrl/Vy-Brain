@@ -15,6 +15,7 @@
 - [TRE - Lễ Kỷ Niệm 10 Năm](Công%20việc/TRE%20-%20Lễ%20Kỷ%20Niệm%2010%20Năm.md) — Bảng tiến độ/checklist sự kiện 10 năm TRE Việt Nam: việc quá hạn, sắp đến hạn, chưa có hạn, phân công 10 câu chuyện, việc riêng của Vy; đã thêm mục sản phẩm cuối sau Ngày hội 21/11 (slide, kịch bản MC, ảnh cảm ơn, thiệp FWD). *(nguồn: bảng giao nhiệm vụ + kế hoạch 10 năm TRE + phiên làm việc 19/11–02/12)*
 - [Viết Bài Nhân Hiệu - Khoe Sự Hữu Ích](Công%20việc/Viết%20Bài%20Nhân%20Hiệu%20-%20Khoe%20Sự%20Hữu%20Ích.md) — Vy muốn viết về nhân hiệu: học cách "khoe" sự hữu ích, thực hành bài chia sẻ sản phẩm (AS), P1 = tấm gương thành công của quạt thần & gương thần; xin Má coaching. *(nguồn: chat 17/10/2026)*
 - [Chuỗi Video Sợ Bán Hàng Thích Kiếm Tiền](Công%20việc/Chuỗi%20Video%20Sợ%20Bán%20Hàng%20Thích%20Kiếm%20Tiền.md) — Chuỗi nhân hiệu mới của Vy: công thức caption/video từ 2 bài đã đăng, trạng thái từng tập, mạch nội dung gắn Action Selling. *(nguồn: chat 31/10/2026 + 2 bài Facebook)*
+- [Chương trình KM Viba tại STVW - T12.2026](Công%20việc/Chương%20trình%20KM%20Viba%20tại%20STVW%20-%20T12.2026.md) — Đề xuất KM Viba tại Siêu thị Vietwise: giữ đúng giá Viba cho ĐL/NPP, quà riêng từ STVW; đơn giao 2 kho 07/12; khung đối soát cuối tháng. *(nguồn: group chat Viba & STVW 08/12/2026)*
 
 ## Sản phẩm
 - [Định vị Nhân hiệu Rachel Vy Pham](Sản%20phẩm/Định%20vị%20Nhân%20hiệu%20Rachel%20Vy%20Pham.md) — Kết quả phân tích Ikigai/định vị thương hiệu cá nhân: core positioning, USP, tệp khách hàng, tagline, bộ màu nhận diện. *(nguồn: IKIGAI Vy Pham.docx)*
