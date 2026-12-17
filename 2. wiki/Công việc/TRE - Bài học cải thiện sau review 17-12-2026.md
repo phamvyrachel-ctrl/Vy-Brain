@@ -34,7 +34,7 @@ Ghi chú gốc đọc là “nắm được bài 3, bài 6 thì để ý khoản
 2. **Cho mốc sờ được:** “Đặt 2 tay lên 2 xương hông nhô ra ở trước bụng. Nhìn xuống: bàn chân nằm thẳng dưới 2 tay.”
 3. **Kiểm tra 1 lượt trước khi trượt xuống:** “Mọi người nhìn chân mình, nếu rộng hơn hông thì xích vào một chút.”
 4. **Kiểm tra lại sau khi xuống tường**, vì đây là lúc chân hay trượt xa.
-5. **Gọi tên nhẹ nhàng, không sửa trước lớp:** “Chị Xân thử xích chân vào gần nhau hơn một chút, đúng rồi.” Nếu người đó vẫn chưa chỉnh, đến gần và chỉ tay vào chỗ đặt chân.
+5. **Gọi tên nhẹ nhàng, không sửa trước lớp:** “Xuân thử xích chân vào gần nhau hơn một chút, đúng rồi.” Nếu người đó vẫn chưa chỉnh, đến gần và chỉ tay vào chỗ đặt chân.
 6. **Xin phép trước khi chạm.** *\[Cần hỏi chị Dung: quy tắc chạm học viên trong TRE\]*
 
 ### Quan sát rung nhẹ ở bài 6
