@@ -10,6 +10,7 @@
 
 ## Quy trình
 - [TRE - Flow 1 Buổi Tập](Quy%20trình/TRE%20-%20Flow%201%20Buổi%20Tập.md) — Flow buổi tập TRE: mở đầu, 6 bài khởi động, bài 7 nằm rung 5–15 phút, kết thúc; nguyên tắc an toàn; khác biệt người mới và người đã tập (tự điều chỉnh). *(nguồn: sách Berceli bản tiếng Việt + cách team dẫn tập 03/11/2026)*
+- [Bộ tự động hóa nội dung Facebook - cách dùng và nhân bản](Quy%20trình/Bộ%20tự%20động%20hóa%20nội%20dung%20Facebook%20-%20cách%20dùng%20và%20nhân%20bản.md) — "Trợ lý TRE" (agent + skill điều phối) nối skill tre-lo-bai-tuan, tre-dang-bai-facebook, tuong-tac-facebook, tre-bao-cao-tuan; lịch chạy, bật/tắt, rủi ro và cách nhân bản cho chủ đề khác. *(nguồn: phiên 18/12/2026)*
 
 ## Công việc
 - [TRE - Lễ Kỷ Niệm 10 Năm](Công%20việc/TRE%20-%20Lễ%20Kỷ%20Niệm%2010%20Năm.md) — Bảng tiến độ/checklist sự kiện 10 năm TRE Việt Nam: việc quá hạn, sắp đến hạn, chưa có hạn, phân công 10 câu chuyện, việc riêng của Vy; đã thêm mục sản phẩm cuối sau Ngày hội 21/11 (slide, kịch bản MC, ảnh cảm ơn, thiệp FWD). *(nguồn: bảng giao nhiệm vụ + kế hoạch 10 năm TRE + phiên làm việc 19/11–02/12)*
