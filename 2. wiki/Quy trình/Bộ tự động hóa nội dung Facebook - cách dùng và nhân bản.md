@@ -3,6 +3,11 @@
 > Tạo 18/12/2026 cho kế hoạch "TRE cùng Vy trên Facebook" (21/12/2026 → 21/03/2027).
 > Liên quan: [[TRE - Flow 1 Buổi Tập]], skill tuong-tac-facebook.
 
+## Gọi cả bộ bằng một tên: "Trợ lý TRE"
+Vy chỉ cần nói **"Trợ lý TRE"** (có thể kèm việc: soạn lô bài, hẹn giờ, quét bình luận, báo cáo tuần). Trợ lý tự chọn skill.
+- Skill điều phối: `.claude/skills/tro-ly-tre-facebook/SKILL.md` (dùng được trong Claude desktop, Cowork, Claude Code).
+- Bản agent cho Claude Code: `.claude/agents/tro-ly-tre-facebook.md` (gọi bằng "dùng agent tro-ly-tre-facebook"). Agent chỉ trỏ về skill điều phối, nên sửa một chỗ là đủ.
+
 ## Bộ gồm những gì
 
 Hai loại "đồ nghề":
@@ -14,6 +19,7 @@ Hai loại "đồ nghề":
 | tre-lo-bai-tuan | Skill | `.claude/skills/tre-lo-bai-tuan/` (SKILL.md + cau-hinh.md) | Soạn 3 bài + ảnh cho tuần sau, lưu Drive, trạng thái CHỜ DUYỆT | Đám mây (lịch thứ Sáu) hoặc bất kỳ phiên Claude nào |
 | TRE - soạn lô bài thứ Sáu | Lịch chạy | Dự án TRE cùng Vy | 08:47 thứ Sáu gọi skill trên | Đám mây |
 | tre-dang-bai-facebook | Skill | `.claude/skills/tre-dang-bai-facebook/` | Hẹn giờ trên Facebook các bài ĐÃ DUYỆT | Máy Vy, cần Claude trong Chrome |
+| tre-bao-cao-tuan | Skill | `.claude/skills/tre-bao-cao-tuan/` | Báo cáo 5 dòng + 1 điều chỉnh từ ảnh số liệu Vy gửi | Bất kỳ phiên Claude nào |
 | tuong-tac-facebook | Skill (có từ 06/10) | `.claude/skills/tuong-tac-facebook/` | Quét và trả lời bình luận | Máy Vy, cần Claude trong Chrome |
 
 ## Vòng một tuần
@@ -36,6 +42,7 @@ Hai loại "đồ nghề":
 3. Sửa `cau-hinh.md`: chủ đề, trang đăng, kế hoạch gốc, lịch đăng, thư mục Drive, nguồn kiến thức, hashtag (bộ STVW/Viba trong nhan-hieu/chan-trang-hashtag-emoji.md), quy tắc riêng của chủ đề. Không cần sửa phần còn lại của SKILL.md.
 4. Skill đăng bài: chép `tre-dang-bai-facebook/` thành tên mới, đổi đường dẫn cấu hình ở đầu SKILL.md sang thư mục lô bài mới.
 5. Nhờ Claude: "tạo lịch chạy thứ Sáu gọi skill stvw-lo-bai-tuan". Mỗi bộ một lịch riêng, đặt giờ lệch nhau.
-6. Chạy thử một lần bằng tay, đọc lô bài, rồi mới để lịch tự chạy.
+6. Trợ lý mới: chép `.claude/skills/tro-ly-tre-facebook/` và `.claude/agents/tro-ly-tre-facebook.md` thành tên mới (ví dụ `tro-ly-stvw-facebook`), đổi tên gọi ("Trợ lý STVW") và tên 4 skill trong bảng.
+7. Chạy thử một lần bằng tay, đọc lô bài, rồi mới để lịch tự chạy.
 
 Nhân bản cho người khác (ví dụ một thành viên Rachel Team): làm như trên nhưng thay luôn phần giọng văn, câu chuyện, bộ màu bằng tệp của người đó; skill đăng bài phải kiểm danh tính đúng tài khoản người đó.
