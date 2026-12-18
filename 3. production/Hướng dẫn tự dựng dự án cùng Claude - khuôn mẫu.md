@@ -15,8 +15,13 @@ Chữ tô màu như [CHỦ ĐỀ] là chỗ bạn thay bằng thông tin của m
 
 ## Bước 2. Giao việc chính
 
+- Câu lệnh cần đủ 4 ý: (1) Tớ là ai, đang ở đâu; (2) Tớ muốn gì; (3) Nguồn tài liệu; (4) Kết quả đầu ra.
+
 ```text
-Tớ đang là [vai trò của bạn] về [CHỦ ĐỀ]. Tớ muốn lên kế hoạch marketing [CHỦ ĐỀ] trên [TRANG ĐĂNG] tự động đăng bài (content đa dạng: hình ảnh, video, hình cuộn, bài viết ngắn/dài), câu chuyện tớ đến với [CHỦ ĐỀ] và [CHỦ ĐỀ] hữu ích cho ai, đúng trọng tâm khách hàng mục tiêu. Nguồn từ [link thư mục Drive]. Kết quả đầu ra: file artifact rõ lộ trình, sơ đồ, timeline, cách làm, đo lường, rút kinh nghiệm, phương án tự cải thiện.
+1. Tớ là ai: Tớ đang là [vai trò của bạn] về [CHỦ ĐỀ]. [Tình hình hiện tại, ví dụ: trước giờ tớ làm miễn phí cho người quen, giờ muốn có khách trả phí.]
+2. Tớ muốn: lên kế hoạch marketing [CHỦ ĐỀ] trên [TRANG ĐĂNG], tự động đăng bài, content đa dạng (hình ảnh, video, hình cuộn, bài viết ngắn/dài): câu chuyện tớ đến với [CHỦ ĐỀ] và [CHỦ ĐỀ] hữu ích cho ai, đúng trọng tâm tiếp cận [KHÁCH MỤC TIÊU].
+3. Nguồn: [link thư mục Drive 1] và [link thư mục Drive 2].
+4. Kết quả đầu ra: file artifact rõ lộ trình, sơ đồ, timeline, cách làm, đo lường, rút kinh nghiệm, phương án tự cải thiện.
 ```
 
 **Sẽ thấy:** Một trang kế hoạch có lộ trình, timeline từng tuần và bài mẫu tuần đầu.
