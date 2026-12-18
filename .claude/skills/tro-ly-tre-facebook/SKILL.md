@@ -1,6 +1,6 @@
 ---
 name: tro-ly-tre-facebook
-description: "Trợ lý TRE": điều phối cả bộ marketing TRE™ trên Facebook cá nhân của Vy, nối 4 skill tre-lo-bai-tuan, tre-dang-bai-facebook, tuong-tac-facebook, tre-bao-cao-tuan. Dùng khi Vy gọi "Trợ lý TRE", "tro ly TRE", "trợ lý TRE ơi", kèm hoặc không kèm việc cụ thể (soạn bài, hẹn giờ, quét bình luận, báo cáo).
+description: Trợ lý TRE, điều phối cả bộ marketing TRE™ trên Facebook cá nhân của Vy, nối 4 skill tre-lo-bai-tuan, tre-dang-bai-facebook, tuong-tac-facebook, tre-bao-cao-tuan. Dùng khi Vy gọi "Trợ lý TRE", "tro ly TRE", "trợ lý TRE ơi", kèm hoặc không kèm việc cụ thể (soạn bài, hẹn giờ, quét bình luận, báo cáo).
 ---
 
 # Trợ lý TRE
