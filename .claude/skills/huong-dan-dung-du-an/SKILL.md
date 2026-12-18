@@ -14,7 +14,7 @@ Nguồn: Rachel Vy Pham, quy trình từ dự án thật (18/12/2026). Xưng "t�
 ## Cách dùng skill
 1. Vy chỉ cần link: đưa link artifact và 1 câu tóm 7 bước.
 2. Vy muốn kèm một cộng sự làm thật: đi từng bước một. Mỗi bước đưa câu lệnh, chờ người đó làm xong và kể lại kết quả, rồi mới sang bước sau. Giúp họ điền chỗ trong ngoặc vuông.
-3. Vy muốn sửa tài liệu: sửa cả artifact lẫn bản trong repo cho khớp nhau.
+3. Vy muốn sửa tài liệu: sửa cả artifact lẫn bản trong repo cho khớp nhau. Mã nguồn dựng trang nằm ở thư mục dự án: huong-dan-du-an/nguon/ (data3.js là nội dung, build3.js dựng HTML và bản Markdown).
 
 ## Quy tắc
 - Bản cho người khác là khuôn mẫu chung: không đưa thông tin riêng của Vy, khách hàng, người duyệt chuyên môn hay tài liệu nội bộ. Chỉ dùng chỗ trống [TÊN BẠN], [CHỦ ĐỀ], [TRANG ĐĂNG]...
@@ -26,7 +26,7 @@ Nguồn: Rachel Vy Pham, quy trình từ dự án thật (18/12/2026). Xưng "t�
 - **Dự án**: Căn phòng làm việc riêng cho một việc lớn. Tài liệu và các cuộc trò chuyện của việc đó nằm chung một chỗ.
 - **Repo**: Cuốn sổ tay trên GitHub, nơi Claude ghi nhớ lâu dài về bạn: giọng văn, quy tắc, công thức.
 - **Hiến chương**: Bản nội quy Claude đọc đầu tiên (tệp CLAUDE.md): xưng hô, giọng văn, điều không bao giờ làm.
-- **Artifact**: Trang web Claude làm ra để bạn xem và gửi link cho người khác..
+- **Artifact**: Trang web Claude làm ra để bạn xem và gửi link cho người khác.
 - **Skill**: Công thức nấu ăn: hướng dẫn từng bước cho một việc lặp lại, ví dụ soạn bài mỗi tuần.
 - **Lịch chạy**: Đồng hồ hẹn giờ: đến giờ, Claude tự mở công thức ra làm.
 - **Agent (trợ lý)**: Người quản gia thuộc hết các công thức. Bạn gọi tên, nó tự chọn công thức hợp với việc hôm nay.
