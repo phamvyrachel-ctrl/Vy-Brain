@@ -1,6 +1,6 @@
 # Tự dựng dự án cùng Claude
 
-> 7 bước, mỗi bước chỉ cần dán một câu lệnh. Làm theo đúng thứ tự Vy đã làm. Nguồn: Rachel Vy Pham. Cập nhật 18/12/2026. Bản trình bày: artifact "Tự dựng dự án cùng Claude" trên claude.ai.
+> 7 bước, mỗi bước chỉ cần dán một câu lệnh. Làm theo đúng thứ tự Vy đã làm. Nguồn: Rachel Vy Pham, quy trình từ dự án thật. Cập nhật 18/12/2026. Bản trình bày: artifact "Tự dựng dự án cùng Claude" trên claude.ai.
 
 Làm xong 7 bước, bạn có một trợ lý mỗi tuần tự soạn bài cho bạn duyệt, biết hẹn giờ, quét bình luận và báo cáo kết quả.
 
@@ -103,8 +103,19 @@ tạo 1 agent nối tất cả các skill này lại, sau này tớ chỉ cần 
 
 **Sẽ thấy:** Một cái tên, ví dụ "Trợ lý [CHỦ ĐỀ]". Gọi tên là trợ lý tự biết hôm nay cần soạn bài, hẹn giờ, quét bình luận hay báo cáo.
 
-## Sau khi dựng xong
+## Sau khi dựng xong: báo kết phiên
+
+Dựng xong (và cuối mỗi buổi làm việc sau này), gõ "kết phiên". Claude sẽ lưu lại những gì vừa làm và vừa học vào repo bộ não thứ hai, để lần sau không phải nói lại.
+
+```text
+kết phiên
+```
+
+**Sẽ thấy:** Claude báo 1-2 câu: đã lưu gì, sửa skill nào, đã đẩy lên repo.
+
+> Lần đầu, nếu Claude chưa biết "kết phiên" là gì, gửi câu này một lần: "Tạo skill ket-phien: khi tớ gõ 'kết phiên', cậu soát xem có skill nào cần sửa, có điều mới về tớ hay kiến thức mới cần lưu không, ghi nhật ký phiên rồi lưu lên repo bộ não thứ hai."
+
+**Thêm vài điều**
 
 - Nếu Claude mở "PR" trên GitHub, bấm Merge để skill vào repo chính.
 - Mỗi tuần: Claude soạn lô bài, bạn đọc, sửa, đổi "CHỜ DUYỆT" thành "ĐÃ DUYỆT".
-- Cuối mỗi buổi làm việc, gõ "kết phiên" để Claude lưu điều mới học.
