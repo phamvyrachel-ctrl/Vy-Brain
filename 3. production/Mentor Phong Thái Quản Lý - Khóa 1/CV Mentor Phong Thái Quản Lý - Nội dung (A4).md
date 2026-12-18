@@ -11,7 +11,7 @@
 *Phát triển con người · Lãnh đạo đội nhóm · Kinh doanh là phụng sự*
 > "Con người phát triển thì con số đi theo."  *(đổi từ câu cũ "Một người phụ nữ hạnh phúc, ba thế hệ được nhờ", giữ câu cũ nếu Vy muốn thống nhất giữa các CV)*
 
-Zalo 0937 571 117 · phamvy.rachel@gmail.com
+Zalo 0937 571 117
 
 ## Về Vy
 Hơn 10 năm quản lý kinh doanh và phát triển đội nhóm, từ nhân viên telesale lên Team Leader, Supervisor, Area Sales Manager. Từng trực tiếp quản lý hơn 60 nhân sự; hiện dẫn dắt 10 team kinh doanh (~80 người). Từng là người "cái gì cũng sợ", Vy hiểu những rào cản vô hình khiến người giỏi không thấy tiềm năng của mình, không nhận ra vai trò đang cần mình làm gì và sức ảnh hưởng của mình lên đội nhóm. Vy đồng hành 1-1 cùng người làm quản lý bằng chính tình huống thật của họ: hỏi tới đâu, đáp tới đó.

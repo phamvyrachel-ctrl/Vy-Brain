@@ -38,6 +38,10 @@ Mỗi khi ingest một nguồn mới, AI có thể cần cập nhật nhiều tr
 - Đây là sản phẩm cuối được biên soạn TỪ wiki (lớp 2), không phải nguồn thô.
 - AI có thể tạo/sửa file trong đây khi được yêu cầu soạn nội dung xuất bản.
 
+## Lớp "nhân dạng" (thêm 17/12/2026)
+Trả lời "Vy là ai, nói thế nào, nghĩ thế nào": `nhan-hieu/`, `nao-bo/`, `ho-so/`, `tai-nguyen/`, `nhat-ky/`.
+Đọc `00-ban-do.md` trước để biết việc nào mở tệp nào. Bản gốc nằm trên Drive "Rachel Vy Pham 's Brain".
+
 ## Quy trình làm việc (Operations)
 
 **Ingest** — Khi có nguồn mới vào `1. raw/`:
