@@ -38,5 +38,5 @@ Hai lớp bổ sung nhau. Thông tin chi tiết (CV, hành trình, khách hàng,
 2. wiki có trang đánh dấu ⚠️ nhạy cảm (báo cáo gen). Không đưa vào bài đăng hay tài liệu cho người khác.
 
 ## Liên quan
-- Hiến chương trợ lý: CLAUDE.md - Hien chuong tro ly cua Vy (thư mục Tro-ly-Family-Wellness)
+- Hiến chương trợ lý: phần A của CLAUDE.md trong repo này (bản gốc: CLAUDE.md - Hien chuong tro ly cua Vy, thư mục Drive Tro-ly-Family-Wellness)
 - Second-brain việc hằng ngày: Tro-ly-Family-Wellness/second-brain
