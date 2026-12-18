@@ -95,8 +95,6 @@ cậu xây skill tự động đăng bài luôn đi, sau này tớ duyệt bài 
 
 **Sẽ thấy:** Skill chỉ hẹn giờ bài bạn đã ghi "ĐÃ DUYỆT", có công tắc BẬT/TẮT.
 
-> Có rủi ro cho tài khoản Facebook cá nhân, đọc mục Rủi ro trước khi làm.
-
 ## Bước 7. Nối tất cả thành một trợ lý
 
 ```text
@@ -110,20 +108,3 @@ tạo 1 agent nối tất cả các skill này lại, sau này tớ chỉ cần 
 - Nếu Claude mở "PR" trên GitHub, bấm Merge để skill vào repo chính.
 - Mỗi tuần: Claude soạn lô bài, bạn đọc, sửa, đổi "CHỜ DUYỆT" thành "ĐÃ DUYỆT".
 - Cuối mỗi buổi làm việc, gõ "kết phiên" để Claude lưu điều mới học.
-
-## Rủi ro khi tự đăng lên Facebook cá nhân
-
-- Trang cá nhân chỉ hẹn giờ được khi bật chế độ chuyên nghiệp. ([Meta Help](https://www.meta.com/help/subscriptions/1978812524283985/))
-- Công cụ bên ngoài không được tự đăng thẳng lên trang cá nhân. ([SocialBee Help](https://help.socialbee.com/hc/en-us/articles/38690492097943-How-to-schedule-posts-on-a-Facebook-personal-account))
-- Meta cấm dùng phương tiện tự động khi chưa được phép. Tài khoản có thể bị xác minh, hạn chế hoặc khóa. ([Meta](https://developers.facebook.com/docs/development/terms-and-policies/automated-data-collection/))
-
-## Cách an toàn
-
-- An toàn nhất: Claude soạn bài, bạn tự bấm hẹn giờ.
-- Nếu cho Claude hẹn giờ: chỉ bài ĐÃ DUYỆT, mỗi tuần một lần, trên máy bạn, bạn ngồi xem.
-- Không đưa mật khẩu cho Claude hay dịch vụ ngoài. Gặp CAPTCHA, cảnh báo thì dừng.
-- Muốn dừng: nói "tắt đăng bài". Bài đã hẹn giờ thì hủy trong Facebook.
-
-## Giữ riêng tư
-
-Để repo ở chế độ riêng tư. Không ghi email, số điện thoại, tên khách hay chuyện riêng vào repo. Cảm nhận, ảnh của khách chỉ đăng khi đã xin phép.
