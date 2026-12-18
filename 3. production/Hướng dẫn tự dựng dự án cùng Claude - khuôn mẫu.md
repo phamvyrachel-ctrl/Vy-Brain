@@ -85,6 +85,12 @@ Hãy đề xuất các phương án tối ưu tự động hóa, lập bảng ph
 triển khai đi. Làm chậm từng bước cho tớ biết skill agent tên gì ở đâu, sau này tớ nhân bản như thế nào?
 ```
 
+**Gộp nhanh:** Bước 5, 6, 7 có thể gộp thành 1 lệnh được không? Được. Dán câu dưới đây thay cho cả 3 bước. Gộp thì nhanh hơn, nhưng người mới nên làm từng bước để kịp hiểu mỗi skill làm gì.
+
+```text
+triển khai đi. Làm chậm từng bước cho tớ biết skill agent tên gì ở đâu, sau này tớ nhân bản như thế nào? Xây luôn skill tự động đăng bài, sau này tớ duyệt bài thì cứ auto đăng. Cuối cùng tạo 1 agent nối tất cả các skill này lại, sau này tớ chỉ cần nhắc tên agent đó là được.
+```
+
 **Sẽ thấy:** Claude làm từng bước, mỗi bước báo tên skill, nằm ở đâu, lịch chạy giờ nào. Cuối cùng ghi hướng dẫn nhân bản.
 
 ## Bước 6. Thêm skill đăng bài (tùy chọn)
