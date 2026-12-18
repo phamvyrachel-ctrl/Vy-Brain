@@ -2,6 +2,20 @@
 
 > 7 bước, mỗi bước chỉ cần dán một câu lệnh. Làm theo đúng thứ tự Vy đã làm. Khuôn mẫu chung để chia sẻ, đã bỏ thông tin riêng. Cập nhật 18/12/2026. Bản trình bày: artifact "Tự dựng dự án cùng Claude" trên claude.ai.
 
+Làm xong 7 bước, bạn có một trợ lý mỗi tuần tự soạn bài cho bạn duyệt, biết hẹn giờ, quét bình luận và báo cáo kết quả.
+
+## Những từ cần biết
+
+| Từ | Hiểu đơn giản |
+|---|---|
+| Dự án | Căn phòng làm việc riêng cho một việc lớn. Tài liệu và các cuộc trò chuyện của việc đó nằm chung một chỗ. |
+| Repo | Cuốn sổ tay trên GitHub, nơi Claude ghi nhớ lâu dài về bạn: giọng văn, quy tắc, công thức. |
+| Hiến chương | Bản nội quy Claude đọc đầu tiên (tệp CLAUDE.md): xưng hô, giọng văn, điều không bao giờ làm. |
+| Artifact | Trang web Claude làm ra để bạn xem và gửi link cho người khác. Trang bạn đang đọc là một artifact. |
+| Skill | Công thức nấu ăn: hướng dẫn từng bước cho một việc lặp lại, ví dụ soạn bài mỗi tuần. |
+| Lịch chạy | Đồng hồ hẹn giờ: đến giờ, Claude tự mở công thức ra làm. |
+| Agent (trợ lý) | Người quản gia thuộc hết các công thức. Bạn gọi tên, nó tự chọn công thức hợp với việc hôm nay. |
+
 Chữ tô màu như [CHỦ ĐỀ] là chỗ bạn thay bằng thông tin của mình. Bấm Chép, dán vào Claude, sửa chỗ tô màu rồi gửi. Đọc kết quả xong mới sang bước sau.
 
 ## Bước 1. Tạo dự án, nối repo và Drive
@@ -9,6 +23,8 @@ Chữ tô màu như [CHỦ ĐỀ] là chỗ bạn thay bằng thông tin của m
 - Trên Claude, bấm tạo dự án mới.
 - Thêm 2 repo: repo của dự án và repo "bộ não thứ hai" (nơi có hiến chương CLAUDE.md: Claude xưng gì, gọi bạn là gì, giọng văn, điều không bao giờ làm).
 - Liên kết thư mục Google Drive của dự án (nơi để tài liệu, và nơi Claude lưu bài).
+
+Ví dụ: dự án tên "Yoga cùng Lan", repo "lan-brain", thư mục Drive "Yoga - tư liệu".
 
 
 > Chưa có hiến chương thì gửi: "Hãy phỏng vấn tớ từng câu để viết hiến chương CLAUDE.md: tớ là ai, khách hàng, mục tiêu, cách nói chuyện, điều không bao giờ làm."
@@ -24,6 +40,15 @@ Chữ tô màu như [CHỦ ĐỀ] là chỗ bạn thay bằng thông tin của m
 4. Kết quả đầu ra: file artifact rõ lộ trình, sơ đồ, timeline, cách làm, đo lường, rút kinh nghiệm, phương án tự cải thiện.
 ```
 
+Ví dụ tưởng tượng:
+
+```text
+1. Tớ là ai: Tớ là Lan, đang dạy yoga cho các mẹ tại nhà. Trước giờ tớ dạy miễn phí cho bạn bè, giờ muốn mở lớp có phí.
+2. Tớ muốn: lên kế hoạch marketing lớp yoga trên Facebook cá nhân, tự động đăng bài, content đa dạng (hình ảnh, video, hình cuộn, bài viết ngắn/dài): câu chuyện tớ đến với yoga và yoga hữu ích cho ai, đúng trọng tâm tiếp cận các mẹ 28-40 tuổi hay đau lưng, thiếu ngủ.
+3. Nguồn: https://drive.google.com/... (thư mục Yoga - tư liệu) và https://drive.google.com/... (thư mục Yoga - ảnh lớp học).
+4. Kết quả đầu ra: file artifact rõ lộ trình, sơ đồ, timeline, cách làm, đo lường, rút kinh nghiệm, phương án tự cải thiện.
+```
+
 **Sẽ thấy:** Một trang kế hoạch có lộ trình, timeline từng tuần và bài mẫu tuần đầu.
 
 ## Bước 3. Trả lời câu Claude hỏi lại
@@ -34,6 +59,14 @@ Chữ tô màu như [CHỦ ĐỀ] là chỗ bạn thay bằng thông tin của m
 1. [trả lời câu 1]
 2. [trả lời câu 2]
 3. [trả lời câu 3]
+```
+
+Ví dụ tưởng tượng:
+
+```text
+1. Có, tớ nhận phí theo buổi, mức phí tớ tự chốt sau.
+2. Tớ tự duyệt bài, không cần ai khác.
+3. Lớp tối thứ Ba và thứ Năm, tập tại nhà tớ.
 ```
 
 **Sẽ thấy:** Claude sửa kế hoạch theo câu trả lời, không hỏi lại nữa.
