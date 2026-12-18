@@ -1,6 +1,6 @@
 # Tự dựng dự án cùng Claude
 
-> 7 bước, mỗi bước chỉ cần dán một câu lệnh. Làm theo đúng thứ tự Vy đã làm. Khuôn mẫu chung để chia sẻ, đã bỏ thông tin riêng. Cập nhật 18/12/2026. Bản trình bày: artifact "Tự dựng dự án cùng Claude" trên claude.ai.
+> 7 bước, mỗi bước chỉ cần dán một câu lệnh. Làm theo đúng thứ tự Vy đã làm. Nguồn: Rachel Vy Pham. Cập nhật 18/12/2026. Bản trình bày: artifact "Tự dựng dự án cùng Claude" trên claude.ai.
 
 Làm xong 7 bước, bạn có một trợ lý mỗi tuần tự soạn bài cho bạn duyệt, biết hẹn giờ, quét bình luận và báo cáo kết quả.
 
