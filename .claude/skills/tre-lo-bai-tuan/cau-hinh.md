@@ -63,7 +63,10 @@
 - Dưới câu chính: đường kẻ vàng #C8A45C có hình thoi, rồi tên "Rachel Vy Pham".
 - Dải sóng navy ở chân ảnh, luôn có 2 dòng: "TRE™ dành cho tất cả mọi người 🌱" và "Tension & Trauma Releasing Exercises".
 - Bài kể chuyện của Vy: ưu tiên kiểu có ảnh thật (ảnh ở trên, mép sóng, chữ ở dưới). Chọn ảnh đúng thời điểm bài kể. Chỉ cắt khung, không chỉnh gương mặt, không để chữ đè lên mặt.
-- Chỉ dùng ảnh có một mình Vy. Ảnh có người khác: báo Vy xin phép trước. Không dùng ảnh dạy 7 bài tập.
+- Từ lô 28/12/2026 (Vy dặn 22/12/2026): ưu tiên ảnh vui tươi, hồn nhiên, truyền cảm hứng của Vy; ảnh rất đời thường và cảnh buổi tập với khách thật. Vẫn đủ khung thương hiệu.
+- Ảnh có người khác: thấy rõ mặt thì che (hình mặt cười hoặc làm mờ) hoặc bỏ; góc nghiêng, từ sau lưng thì được. Làm mờ cả bảng tên. Không nêu tên. Không dùng ảnh dạy từng động tác 7 bài tập.
+- Bài và reel về tiếp đất: chân trần, không mang vớ. Không sửa ảnh để xóa vớ, đổi sang ảnh hoặc cảnh quay chân trần thật.
+- Câu mở cần gần đời thường và gợi hình hơn là gọi tên việc: Vy đổi "Rủ nhóm của bạn tập TRE™" thành "Cuối tuần, đổi kiểu hẹn hò"; "Quà Giáng sinh của Vy" thành "Quà này Vy không gói được!".
 
 ## Vy hay chỉnh thế nào (rút từ các bài Vy tự sửa trước khi đăng)
 Đọc mục này trước khi viết. Sau mỗi bài Vy đăng, so bản đăng với bản nháp rồi cập nhật tại đây.
