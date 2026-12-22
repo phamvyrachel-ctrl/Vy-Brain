@@ -39,6 +39,10 @@
 ## Quy tắc riêng của chủ đề (bảng soát)
 - Không viết "chữa, trị liệu, khỏi, hết đau, ngủ ngon chắc chắn". Thay đổi là cảm nhận của người kể.
 - Luôn viết TRE™. Kiến thức ghi "theo TS. David Berceli".
+- Trích nguồn (Vy dặn 22/12/2026): mọi câu nói TRE™ là gì, cơ chế, lợi ích, cách tập phải đối chiếu với sách "Các bài tập phục hồi sau chấn thương" của TS. David Berceli, ghi tên sách và số trang ngay trong bài. Viết lại bằng lời mình, không chép đoạn dài.
+- Không tìm thấy trong sách: bỏ câu đó, đổi thành trải nghiệm thật của Vy, hoặc ghi "cần hỏi chị Dung" ở phần ghi chú. Không bịa, không lấy từ YouTube hay trang không chính thống.
+- Mỗi bài giúp người chưa biết gì hiểu thêm một điều ("à, thì ra TRE™ là như vậy") và thấy Vy đồng hành với người tập ra sao, chỉ bằng chuyện có thật. Không chê các trang khác.
+- Phần ghi chú cho Vy liệt kê từng ý kiến thức kèm số trang.
 - Không đăng video dạy từng động tác của 7 bài tập. Reel cảnh buổi tập và phần grounding thì được.
 - Người tập: chỉ dùng khi đã đồng ý bằng văn bản; tên viết tắt; không địa chỉ; không cận mặt trẻ em.
 - Không trả giá trong bình luận; người hỏi giá thì nhắn riêng.
