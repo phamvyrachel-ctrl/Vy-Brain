@@ -1,6 +1,6 @@
 ---
 name: tre-lo-bai-tuan
-description: Soạn lô bài TRE™ cho tuần kế tiếp trên Facebook cá nhân của Vy (3 bài + câu chia sẻ fanpage + ảnh), theo timeline 13 tuần, đúng giọng Vy, rồi lưu vào Drive để Vy duyệt. Dùng khi lịch chạy thứ Sáu gọi, hoặc Vy nói "soạn lô bài tuần sau", "lô bài TRE", "bài TRE tuần này".
+description: Soạn lô bài TRE™ cho tuần kế tiếp trên Facebook cá nhân của Vy (3 bài gốc của Vy + ảnh), theo timeline 13 tuần, đúng giọng Vy, rồi lưu vào Drive để Vy duyệt. Dùng khi lịch chạy thứ Sáu gọi, hoặc Vy nói "soạn lô bài tuần sau", "lô bài TRE", "bài TRE tuần này".
 ---
 
 # Soạn lô bài TRE™ hằng tuần
@@ -13,7 +13,7 @@ Nếu `cau-hinh.md` ghi Trạng thái là TẮT: dừng, báo Vy một câu "B�
 
 ## 1. Xác định tuần cần soạn
 - Tuần cần soạn là tuần bắt đầu từ thứ Hai kế tiếp (giờ Việt Nam).
-- Mở timeline 13 tuần trong kế hoạch gốc (artifact ghi ở cấu hình). Lấy chủ đề tuần, 3 bài (ngày, thể loại, ý bài) và dòng ghi chú (chia sẻ fanpage, đánh giá).
+- Mở timeline 13 tuần trong kế hoạch gốc (artifact ghi ở cấu hình). Lấy chủ đề tuần, 3 bài (ngày, thể loại, ý bài) và dòng ghi chú (đánh giá). Có chia sẻ bài fanpage hay không: theo cấu hình.
 - Ngoài thời gian chạy kế hoạch: dừng, hỏi Vy có muốn lên kế hoạch quý mới không.
 - Đọc báo cáo thứ Hai gần nhất (nếu có, cùng thư mục Drive). Áp dụng "1 điều chỉnh" của tuần đó.
 
@@ -33,14 +33,16 @@ Khung mỗi bài (theo giong-van.md):
 
 Độ dài: bài dài 300-600 chữ; bài ngắn 80-150 chữ; caption ảnh 30-60 chữ; reel 30-60 giây lời nói.
 Reel/video: viết kịch bản quay (góc máy, lời nói, chữ trên video) + caption. Không tự dựng video.
-Ảnh quote, hình cuộn: dựng ảnh 1080x1350 bằng HTML + Playwright theo bộ màu trong cấu hình (nền kem, sóng navy ở chân, đường kẻ vàng có hình thoi, tiêu đề Cormorant Garamond, chữ Be Vietnam Pro). Hình cuộn: 5-7 ảnh, ảnh đầu là tiêu đề.
+Ảnh quote, hình cuộn, bìa reel: dựng bằng `dung-anh.js` theo mục "Mẫu ảnh chung" trong cấu hình, để mọi ảnh cùng một phong cách. Hình cuộn: 5-7 ảnh, ảnh đầu là tiêu đề.
 
 ## 4. Soát
 Chạy bảng soát trong cấu hình + nao-bo/dieu-khong-lam.md. Ghi kết quả soát ở cuối tệp.
 
 ## 5. Lưu vào Drive để Vy duyệt
-- Tạo Google Doc tên theo cấu hình trong thư mục Drive nhận lô bài (tải lên dạng text/markdown để Drive chuyển thành Doc).
-- Ảnh: tải lên dạng PNG, BẬT disableConversionToGoogleType (nếu không Drive sẽ đổi ảnh thành Doc).
+- Vy duyệt chữ và ảnh ở MỘT chỗ: một Google Doc cho cả tuần, tên theo cấu hình, trong thư mục Drive nhận lô bài. Soạn tệp markdown, dùng pandoc đổi sang .docx có nhúng ảnh, tải lên để Drive chuyển thành Doc.
+- Mỗi ngày là một khối, đúng thứ tự: tiêu đề (ngày, giờ, thể loại), dòng Trạng thái, ảnh, tên tệp ảnh, "Bài đăng" đầy đủ kèm nguồn và hashtag, rồi "Ghi chú cho Vy (không đăng)".
+- Đọc lại Doc sau khi tải lên, kiểm đủ ảnh. Sửa bài sau đó thì sửa ngay trong Doc cũ để giữ nguyên link.
+- Ảnh gốc để đăng: tải lên cùng thư mục dạng PNG, BẬT disableConversionToGoogleType (nếu không Drive sẽ đổi ảnh thành Doc).
 - Đầu tệp: bảng tóm tắt (ngày, giờ, thể loại, bài, Vy cần chuẩn bị gì).
 - Mỗi bài có 1 dòng trạng thái ngay dưới tiêu đề mục: `Trạng thái: CHỜ DUYỆT`.
   Vy duyệt bằng cách sửa thành `Trạng thái: ĐÃ DUYỆT`. Skill tre-dang-bai-facebook chỉ đăng bài có dòng này.
