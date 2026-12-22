@@ -15,7 +15,7 @@
 Ba màu ưu tiên: navy #004369, cam #F28C38, nền chính kem #F4EFE6. [CL]
 
 ## Ý nghĩa màu [S04]
-Mã màu do Vy chốt; phần ý nghĩa là lời AI gợi ý trong file, CHỜ VY DUYỆT.
+Mã màu do Vy chốt; phần ý nghĩa do AI gợi ý trong file, Vy đã duyệt cho dùng công khai ngày 22/12/2026.
 | Mã | Ý nghĩa |
 |---|---|
 | #004369 | trí tuệ, leadership |
