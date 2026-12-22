@@ -17,7 +17,7 @@
 | Chia sẻ bài fanpage | TẮT. Mọi bài là bài gốc của Vy (Vy dặn 22/12/2026). Bỏ qua các dòng "chia sẻ fanpage" còn sót trong kế hoạch gốc |
 | Tên chuỗi và nhãn trên ảnh | "TRE™ cùng Vy" (Vy chốt 22/12/2026), không dùng "TRE™ của Vy". Nhãn ảnh không ghi số kỳ, mọi bài dùng chung một nhãn |
 | Giọng văn | nhan-hieu/giong-van.md, nhan-hieu/tu-ngu.md, 1-2 bài trong nhan-hieu/bai-mau/ |
-| Cách gọi người đọc | Người đọc là cả nam lẫn nữ: gọi "bạn" khi hỏi hoặc nói với từng người, "mọi người" hoặc "các bạn" khi nói chung; Vy xưng "Vy". Không gọi "chị em", "các chị" (Vy dặn 22/12/2026). Áp dụng cho bài, chữ trên ảnh, caption và câu chia sẻ |
+| Cách gọi người đọc | Người đọc là cả nam lẫn nữ: gọi "bạn" khi hỏi hoặc nói với từng người, "cả nhà" hoặc "các bạn" khi nói chung; Vy xưng "Vy". Không gọi "mọi người ơi", dùng "cả nhà ơi" (Vy dặn 22/12/2026); riêng câu "TRE™ dành cho tất cả mọi người" giữ nguyên. Không gọi "chị em", "các chị" (Vy dặn 22/12/2026). Áp dụng cho bài, chữ trên ảnh, caption và câu chia sẻ |
 | Màu, phông ảnh | nhan-hieu/bang-mau.md (bộ màu gốc của Vy), theo mục "Mẫu ảnh chung" bên dưới |
 | Hashtag mỗi bài | #TREcùngVy #TREcungVy #rachelvypham #TREVietnam #TREforEveryone #SelfandCollectivecare #GiaiToaCangThang #TensionAndTraumaReleasingExercises |
 | Chữ ký cuối bài | Dòng 1: 🌱🌱🌸. Dòng 2: Rachel Vy Pham - Chọn đúng mảnh đất, gieo đúng hạt mầm. Đặt trước cụm hashtag, ngay sau câu về TRE™ |
@@ -52,6 +52,8 @@
 - Chọn kiểu ảnh theo loại bài (Vy dặn 22/12/2026): bài kiến thức và bài hỏi có lựa chọn dùng hình hoạt hình đúng ý của hook, không dùng ảnh mặt Vy; bài kể chuyện, cảm nhận và lời mời tập dùng ảnh thật của Vy; lời chúc, câu hỏi ngắn và bìa reel dùng mẫu chữ. Xen kẽ để các bài liền nhau không giống nhau.
 - Ảnh thật cũng phải có khung thương hiệu: nền xanh đậm dần, nhãn cam "TRE™ cùng Vy", câu mở chữ to khớp với bài, "Rachel Vy Pham" và 2 dòng chân ảnh. Không đăng ảnh trần (Vy nhắc 22/12/2026). Nếu phần dưới ảnh có thứ cần thấy (món ăn, bàn chân), đặt chữ sang một bên thay vì đè lên.
 - Bìa bài tặng quà hoặc mời tập dịp lễ có thêm chút không khí quà. Mẫu Vy chọn 22/12/2026: hai hộp quà có nơ ở góc trái phía trên câu mở, một dây đèn nhỏ ở mép trên. Không che mặt Vy, không đè lên chữ.
+- Ảnh bài hỏi tương tác phải nổi bật, tương phản cao (Vy dặn 22/12/2026): nền đậm hoặc rực (cam, vàng, xanh đậm), không dùng nền kem nhạt; câu hỏi chữ to, dùng hết khung, không chừa khoảng trống lớn; có chỗ gợi người đọc trả lời (ô trống để điền, hoặc đánh số để thả con số) và một dòng mời bình luận.
+- Khi kể TRE™ dành cho ai, dùng đủ 10 nhóm và đúng tên song ngữ trong bộ ảnh A3 kỷ niệm 10 năm: Giáo viên (Teachers), Người chăm sóc (Caregivers), Trẻ em (Children), Gia đình (Families), Người nước ngoài (Expats), Sinh viên (Students), Doanh nghiệp (Businesses), Cộng đồng khuyết tật (Disability community), Tổ chức phi chính phủ (NGOs), Cơ quan nhà nước (Government agencies).
 - Hình hoạt hình: tự vẽ bằng SVG, phẳng, ấm, đủ sáng, một nhân vật chính lớn; hook chữ to trên nền navy ở dưới, nhãn "TRE™ cùng Vy" ở góc phải trên. Không lấy hình của người khác.
 - Dòng nhỏ của mẫu chữ mở đầu bằng "TRE™ cùng Vy", ví dụ "TRE™ cùng Vy · Sáng Chủ nhật".
 - Dựng bằng `node dung-anh.js <tep-ra.png> "<dòng nhỏ>" "<câu chính, *chữ nhấn*, | để xuống dòng>" [reel | ảnh-thật.jpg] ["vị trí cắt"]`, mẫu nằm ở [mau-anh.html](mau-anh.html). Không tự vẽ lại bố cục.
