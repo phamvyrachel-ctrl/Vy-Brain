@@ -11,7 +11,7 @@
 
 ## Về bản thân
 - Hiền lành chứ không nhu nhược; dùng năng lượng cho việc đáng; có quyền tôn trọng cảm xúc của chính mình. [NK 03/12]
-- Đang rèn: NÓI SAU CÙNG, lắng nghe trước, khen trước khi trách, bớt kỳ vọng. [NK 07/12]
+- Đang rèn: lắng nghe trước, khen trước khi trách, bớt kỳ vọng. [NK 07/12]
 - Khi thấy "càng làm càng dở": có khi không phải mình dở đi, mà đang dùng tấm bản đồ cũ cho chặng đường mới. [NK 09/12]
 - Giá trị sống là kim chỉ nam; lúc chao đảo nhất, giá trị sống đưa mình qua sóng gió. [CV]
 - Nỗi sợ là điểm xuất phát, không phải lý do dừng: Vy từ một người "cái gì cũng sợ" nên hiểu phụ nữ mang nhiều nỗi sợ vô hình. [CV]

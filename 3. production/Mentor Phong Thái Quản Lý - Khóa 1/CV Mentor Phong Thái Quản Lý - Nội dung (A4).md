@@ -11,7 +11,7 @@
 *Phát triển con người · Lãnh đạo đội nhóm · Kinh doanh là phụng sự*
 > "Con người phát triển thì con số đi theo."  *(đổi từ câu cũ "Một người phụ nữ hạnh phúc, ba thế hệ được nhờ", giữ câu cũ nếu Vy muốn thống nhất giữa các CV)*
 
-Zalo 0937 571 117
+Zalo [số Zalo của Vy]
 
 ## Về Vy
 Hơn 10 năm quản lý kinh doanh và phát triển đội nhóm, từ nhân viên telesale lên Team Leader, Supervisor, Area Sales Manager. Từng trực tiếp quản lý hơn 60 nhân sự; hiện dẫn dắt 10 team kinh doanh (~80 người). Từng là người "cái gì cũng sợ", Vy hiểu những rào cản vô hình khiến người giỏi không thấy tiềm năng của mình, không nhận ra vai trò đang cần mình làm gì và sức ảnh hưởng của mình lên đội nhóm. Vy đồng hành 1-1 cùng người làm quản lý bằng chính tình huống thật của họ: hỏi tới đâu, đáp tới đó.
@@ -58,7 +58,7 @@ Hơn 10 năm quản lý kinh doanh và phát triển đội nhóm, từ nhân vi
 - Ban tổ chức và giảng viên · Nghề Tay Trái (2022) · 10+ roadshow Thanh Xuân Tỉnh Thức
 
 ## Mời đồng hành (cuối trang)
-**Khóa 1 · chỉ 5 suất · học online.** Nhắn Vy chữ **PHONGTHAI** qua Zalo 0937 571 117 để nhận form đăng ký.
+**Khóa 1 · chỉ 5 suất · học online.** Nhắn Vy chữ **PHONGTHAI** qua Zalo [số Zalo của Vy] để nhận form đăng ký.
 *(Không ghi học phí trên CV, theo quyết định của Vy.)*
 
 ---

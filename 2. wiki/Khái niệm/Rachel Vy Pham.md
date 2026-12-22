@@ -70,7 +70,6 @@ Quản lý đội nhóm · Chăm sóc khách hàng · Tele-sale/Bán hàng · T�
 - Chuỗi chia sẻ cộng đồng về chăm sóc da, 2022
 
 ## Liên hệ
-- SĐT: 0937.571.117
 - Facebook: vy.pham.311
 - Địa điểm: Tân Bình, Tp. Hồ Chí Minh
 

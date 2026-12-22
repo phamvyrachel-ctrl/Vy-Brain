@@ -18,6 +18,8 @@
 - Không để nguyên văn nói thô ("À mình bổ sung thêm..."). [QT]
 
 ## Chất giọng
+- Trí tuệ của chuyên gia, ngôn ngữ của đại chúng. Thái độ mềm mại, nguyên tắc thẳng thắn; tĩnh và trầm ấm, không ồn ào. [BV]
+- Kể chuyện và truyền cảm hứng là chính; không phán xét. [BV]
 - Thật thà về điểm yếu của mình, không tâng mình. [10B] [FB2]
 - Ấm, gần, từ đời thường: "á", "nha", "nhé", "nè". [10B] [CAP]
 - Đưa bằng chứng bằng lời người khác nói về mình, không tự khen ("hãy để cộng sự nói về bạn"). [FB3]
