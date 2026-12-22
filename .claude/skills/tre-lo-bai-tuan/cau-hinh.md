@@ -35,6 +35,10 @@
 - Mỗi bài có một câu ngắn về TRE™ ngay trước chữ ký, mở đầu bằng 💚 (Vy dặn 22/12/2026). Không lặp lại một câu trong cùng một lô.
 - Chỉ lấy ý từ sách của TS. David Berceli hoặc tài liệu TRE™ gốc. Viết lại bằng lời dễ hiểu, giữ đúng nghĩa, không để trong ngoặc kép như trích nguyên văn, và ghi "(Ý từ sách của TS. David Berceli, tr. N)".
 - Không chọn câu hứa chữa lành.
+- Mỗi tuần MỘT lần, ở bài tối hợp ý nhất, thay câu ngắn bằng câu song ngữ dưới đây (Vy chốt 22/12/2026). Tiếng Việt ở trên (in đậm trong bản duyệt), tiếng Anh nguyên văn ở dưới, không sửa chữ:
+  - Khả năng phục hồi không được định nghĩa bởi những gì ta nhìn thấy; nó có sẵn trong mỗi người, và TRE™ mở ra một con đường để nối lại với khả năng nội tại ấy.
+  - Resilience is not defined by what we see. It exists within every person. TRE provides a pathway to reconnect with this inner capacity.
+  - Câu này chưa có nguồn xuất bản và cần người nói đồng ý trước khi đăng: hỏi Vy, ghi ở phần ghi chú, không nêu tên trong bài. Chưa được đồng ý thì dùng câu ngắn có nguồn sách.
 - Đã dùng trong lô 23-27/12/2026: ý ở tr. 23-24, 24, 28, 33, 34, 35 (hai câu), 36, 37, 39.
 
 ## Lời mời tập miễn phí (chỉ đến hết 31/12/2026)
@@ -96,6 +100,7 @@ Rút từ bài mở đầu chuỗi, 22/12/2026:
 | run hay rung | Nói về TRE™: luôn viết "rung". Tả linh dương, hoặc người run vì sợ, hồi hộp: "run". Không trộn hai chữ cho cùng một ý | Sách dùng cả hai: "rung, rung lắc" nhiều hơn "run, run rẩy"; đoạn linh dương ở tr. 35 |
 | release tension | giải tỏa căng thẳng | Bìa trong của sách; slide "Hướng dẫn TRE cho cộng đồng" |
 | self-regulation | tự điều chỉnh | "Các khái niệm chính của TRE" |
+| resilience | khả năng phục hồi; không dùng "nội lực" | Sách tr. 5 ("khả năng phục hồi hữu cơ"); bài fanpage TRE Việt Nam 29/10/2026 ("khả năng phục hồi tự thân") |
 | psoas | cơ thắt lưng chậu | Sách; "Các khái niệm chính của TRE" |
 | facilitator | Hướng dẫn viên | "Câu hỏi và trả lời cho HDV TRE cộng đồng" |
 
