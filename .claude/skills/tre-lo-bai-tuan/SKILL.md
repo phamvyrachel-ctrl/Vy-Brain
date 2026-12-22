@@ -39,8 +39,10 @@ Reel/video: viết kịch bản quay (góc máy, lời nói, chữ trên video) 
 Chạy bảng soát trong cấu hình + nao-bo/dieu-khong-lam.md. Ghi kết quả soát ở cuối tệp.
 
 ## 5. Lưu vào Drive để Vy duyệt
-- Tạo Google Doc tên theo cấu hình trong thư mục Drive nhận lô bài (tải lên dạng text/markdown để Drive chuyển thành Doc).
-- Ảnh: tải lên dạng PNG, BẬT disableConversionToGoogleType (nếu không Drive sẽ đổi ảnh thành Doc).
+- Vy duyệt chữ và ảnh ở MỘT chỗ: một Google Doc cho cả tuần, tên theo cấu hình, trong thư mục Drive nhận lô bài. Soạn tệp markdown, dùng pandoc đổi sang .docx có nhúng ảnh, tải lên để Drive chuyển thành Doc.
+- Mỗi ngày là một khối, đúng thứ tự: tiêu đề (ngày, giờ, thể loại), dòng Trạng thái, ảnh, tên tệp ảnh, "Bài đăng" đầy đủ kèm nguồn và hashtag, rồi "Ghi chú cho Vy (không đăng)".
+- Đọc lại Doc sau khi tải lên, kiểm đủ ảnh. Sửa bài sau đó thì sửa ngay trong Doc cũ để giữ nguyên link.
+- Ảnh gốc để đăng: tải lên cùng thư mục dạng PNG, BẬT disableConversionToGoogleType (nếu không Drive sẽ đổi ảnh thành Doc).
 - Đầu tệp: bảng tóm tắt (ngày, giờ, thể loại, bài, Vy cần chuẩn bị gì).
 - Mỗi bài có 1 dòng trạng thái ngay dưới tiêu đề mục: `Trạng thái: CHỜ DUYỆT`.
   Vy duyệt bằng cách sửa thành `Trạng thái: ĐÃ DUYỆT`. Skill tre-dang-bai-facebook chỉ đăng bài có dòng này.
