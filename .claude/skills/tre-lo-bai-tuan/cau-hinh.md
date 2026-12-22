@@ -18,7 +18,7 @@
 | Giọng văn | nhan-hieu/giong-van.md, nhan-hieu/tu-ngu.md, 1-2 bài trong nhan-hieu/bai-mau/ |
 | Cách gọi người đọc | Người đọc là cả nam lẫn nữ: gọi "bạn" khi hỏi hoặc nói với từng người, "mọi người" hoặc "các bạn" khi nói chung; Vy xưng "Vy". Không gọi "chị em", "các chị" (Vy dặn 22/12/2026). Áp dụng cho bài, chữ trên ảnh, caption và câu chia sẻ |
 | Màu, phông ảnh | nhan-hieu/bang-mau.md (bộ màu gốc của Vy), theo mục "Mẫu ảnh chung" bên dưới |
-| Hashtag mỗi bài | #TREcùngVy #TREcungVy #rachelvypham #kinhdoanhlaphungsu #5P #TREVietnam #TREforEveryone #SelfandCollectivecare #GiaiToaCangThang #TensionAndTraumaReleasingExercises |
+| Hashtag mỗi bài | #TREcùngVy #TREcungVy #rachelvypham #TREVietnam #TREforEveryone #SelfandCollectivecare #GiaiToaCangThang #TensionAndTraumaReleasingExercises |
 | Câu ký tên | Chọn đúng mảnh đất, gieo đúng hạt mầm. 🌱 |
 | Kho ảnh thật của Vy | Drive, thư mục TRE › "5. Hình Vy vs TRE", chia theo từng đợt học (link nằm ở bản riêng, không để trong repo công khai) |
 | Người duyệt | Vy (bài kiến thức TRE không cần chị Dung duyệt, Vy chốt 18/12/2026) |
@@ -26,6 +26,7 @@
 ## Cụm hashtag
 - Mọi bài, kể cả caption reel, dùng nguyên cụm "Hashtag mỗi bài", đúng thứ tự.
 - Đặt cả cụm liền nhau thành khối cuối cùng của bài, sau câu ký tên. Không rải hashtag trong thân bài.
+- Không dùng #kinhdoanhlaphungsu và #5P trong bài TRE™: chuỗi này là mảng riêng về TRE™ (Vy dặn 22/12/2026).
 - #TREcùngVy là hashtag riêng để gom bài TRE™ trên trang cá nhân, luôn đứng đầu, đi kèm bản không dấu #TREcungVy.
 - Bài về 10 năm TRE Việt Nam: thêm #HanhTrinh10NamTRE #10YearsOfTRE vào cuối cụm.
 
