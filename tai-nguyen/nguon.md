@@ -29,3 +29,7 @@ Mỗi điều trong Brain có mã [..] trỏ về nguồn dưới đây.
 | [WIKI Mentor] | 2. wiki/Sản phẩm/Mentor 1-1 Phong Thái Quản Lý (Khóa 1).md | Brain | (link Drive riêng, không đưa lên GitHub) |
 | [CAP] | 3. production/.../Caption Facebook - Khóa 1.md | Brain | (link Drive riêng, không đưa lên GitHub) |
 | [POSTER] | 3. production/.../_poster/build_poster.py (màu, phông poster Khóa 1) | Brain | (link Drive riêng, không đưa lên GitHub) |
+| [BV] | Câu hỏi phân tích Brand Voice - Kết quả 1 Vy.docx | thư mục NHÂN HIỆU | (link Drive riêng, không đưa lên GitHub) |
+| [S04] | S04 - Màu thương hiệu - Vy.docx | thư mục NHÂN HIỆU | (link Drive riêng, không đưa lên GitHub) |
+| [CL] | Câu lệnh Chat GPT của Vy.docx | thư mục NHÂN HIỆU | (link Drive riêng, không đưa lên GitHub) |
+| [TC] | 4. CÂY TRỤ CỘT NỘI DUNG Vy Pham 13.03.2026.docx | thư mục NHÂN HIỆU | (link Drive riêng, không đưa lên GitHub) |
