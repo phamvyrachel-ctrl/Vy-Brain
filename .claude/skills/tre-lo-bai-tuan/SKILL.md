@@ -1,6 +1,6 @@
 ---
 name: tre-lo-bai-tuan
-description: Soạn lô bài TRE™ cho tuần kế tiếp trên Facebook cá nhân của Vy (3 bài + câu chia sẻ fanpage + ảnh), theo timeline 13 tuần, đúng giọng Vy, rồi lưu vào Drive để Vy duyệt. Dùng khi lịch chạy thứ Sáu gọi, hoặc Vy nói "soạn lô bài tuần sau", "lô bài TRE", "bài TRE tuần này".
+description: Soạn lô bài TRE™ cho tuần kế tiếp trên Facebook cá nhân của Vy (3 bài gốc của Vy + ảnh), theo timeline 13 tuần, đúng giọng Vy, rồi lưu vào Drive để Vy duyệt. Dùng khi lịch chạy thứ Sáu gọi, hoặc Vy nói "soạn lô bài tuần sau", "lô bài TRE", "bài TRE tuần này".
 ---
 
 # Soạn lô bài TRE™ hằng tuần
@@ -13,7 +13,7 @@ Nếu `cau-hinh.md` ghi Trạng thái là TẮT: dừng, báo Vy một câu "B�
 
 ## 1. Xác định tuần cần soạn
 - Tuần cần soạn là tuần bắt đầu từ thứ Hai kế tiếp (giờ Việt Nam).
-- Mở timeline 13 tuần trong kế hoạch gốc (artifact ghi ở cấu hình). Lấy chủ đề tuần, 3 bài (ngày, thể loại, ý bài) và dòng ghi chú (chia sẻ fanpage, đánh giá).
+- Mở timeline 13 tuần trong kế hoạch gốc (artifact ghi ở cấu hình). Lấy chủ đề tuần, 3 bài (ngày, thể loại, ý bài) và dòng ghi chú (đánh giá). Có chia sẻ bài fanpage hay không: theo cấu hình.
 - Ngoài thời gian chạy kế hoạch: dừng, hỏi Vy có muốn lên kế hoạch quý mới không.
 - Đọc báo cáo thứ Hai gần nhất (nếu có, cùng thư mục Drive). Áp dụng "1 điều chỉnh" của tuần đó.
 

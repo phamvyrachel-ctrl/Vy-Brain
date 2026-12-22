@@ -13,6 +13,7 @@
 | Thư mục Drive nhận lô bài | TRE › "4. TRE - claude" › "Facebook cá nhân - Lô bài TRE hằng tuần" |
 | Tên tệp lô bài | Lô bài TRE tuần N (dd-dd.mm.yyyy) |
 | Nguồn kiến thức được dùng | sách TS. David Berceli (bản dịch Võ Đại Quyền, Mai Thị Dung); các bài fanpage TRE Việt Nam đã chốt; wiki "TRE - Flow 1 Buổi Tập" |
+| Chia sẻ bài fanpage | TẮT. Mọi bài là bài gốc của Vy (Vy dặn 22/12/2026). Bỏ qua các dòng "chia sẻ fanpage" còn sót trong kế hoạch gốc |
 | Giọng văn | nhan-hieu/giong-van.md, nhan-hieu/tu-ngu.md, 1-2 bài trong nhan-hieu/bai-mau/ |
 | Cách gọi người đọc | Người đọc là cả nam lẫn nữ: gọi "bạn" khi hỏi hoặc nói với từng người, "mọi người" hoặc "các bạn" khi nói chung; Vy xưng "Vy". Không gọi "chị em", "các chị" (Vy dặn 22/12/2026). Áp dụng cho bài, chữ trên ảnh, caption và câu chia sẻ |
 | Màu, phông ảnh | nhan-hieu/bang-mau.md (bộ màu gốc của Vy), theo mục "Mẫu ảnh chung" bên dưới |
@@ -22,7 +23,7 @@
 | Người duyệt | Vy (bài kiến thức TRE không cần chị Dung duyệt, Vy chốt 18/12/2026) |
 
 ## Cụm hashtag
-- Mọi bài, kể cả câu chia sẻ fanpage và caption reel, dùng nguyên cụm "Hashtag mỗi bài", đúng thứ tự.
+- Mọi bài, kể cả caption reel, dùng nguyên cụm "Hashtag mỗi bài", đúng thứ tự.
 - Đặt cả cụm liền nhau thành khối cuối cùng của bài, sau câu ký tên. Không rải hashtag trong thân bài.
 - #TREcùngVy là hashtag riêng để gom bài TRE™ trên trang cá nhân, luôn đứng đầu, đi kèm bản không dấu #TREcungVy.
 - Bài về 10 năm TRE Việt Nam: thêm #HanhTrinh10NamTRE #10YearsOfTRE vào cuối cụm.
