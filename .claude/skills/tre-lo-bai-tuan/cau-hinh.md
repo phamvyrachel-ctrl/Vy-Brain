@@ -37,6 +37,18 @@
 - Bài kể chuyện của Vy: ưu tiên kiểu có ảnh thật (ảnh ở trên, mép sóng, chữ ở dưới). Chọn ảnh đúng thời điểm bài kể. Chỉ cắt khung, không chỉnh gương mặt, không để chữ đè lên mặt.
 - Chỉ dùng ảnh có một mình Vy. Ảnh có người khác: báo Vy xin phép trước. Không dùng ảnh dạy 7 bài tập.
 
+## Vy hay chỉnh thế nào (rút từ các bài Vy tự sửa trước khi đăng)
+Đọc mục này trước khi viết. Sau mỗi bài Vy đăng, so bản đăng với bản nháp rồi cập nhật tại đây.
+
+Rút từ bài mở đầu chuỗi, 22/12/2026:
+- Vy giữ: dòng đầu, đoạn mở kể một cảnh cụ thể, chỗ tự trào, câu hỏi ❓, câu chốt ‼️, câu hỏi cuối bài, cụm hashtag, ảnh.
+- Vy cắt: phần giải thích cơ chế và trích sách trong bài kể chuyện. Bài kể chuyện chỉ cần 1 câu TRE™ là gì; cơ chế và số trang sách để dành cho bài kiến thức riêng.
+- Vy cắt: câu rào trước đón sau, câu giải thích Vy làm việc thế nào, câu hẹn trước nội dung kỳ sau. Kết bằng một lời mời ngắn.
+- Vy thêm: ai đã đưa mình đến và lúc đó mình nghĩ gì. Thiếu chi tiết này thì hỏi Vy ở phần ghi chú, không tự điền.
+- Vy thêm: TRE™ có ý nghĩa gì với cộng đồng và vì sao Vy muốn lan tỏa, không chỉ chuyện của riêng Vy.
+- Vy gom câu liền ý vào một cụm 2-4 dòng, cách nhau bằng dòng có emoji. Đừng tách mỗi câu một đoạn.
+- Câu nói về tác dụng ("hiệu quả TRE™ mang lại...") vẫn theo quy tắc trích nguồn bên dưới: viết thành cảm nhận của riêng Vy, hoặc dẫn sách.
+
 ## Quy tắc riêng của chủ đề (bảng soát)
 - Không viết "chữa, trị liệu, khỏi, hết đau, ngủ ngon chắc chắn". Thay đổi là cảm nhận của người kể.
 - Luôn viết TRE™. Kiến thức ghi "theo TS. David Berceli".
