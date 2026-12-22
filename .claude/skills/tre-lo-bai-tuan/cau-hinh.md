@@ -9,17 +9,18 @@
 | Trang đăng | Facebook cá nhân "Vy Pham (Rachel Phạm)", facebook.com/vy.pham.311 |
 | Kế hoạch gốc (timeline 13 tuần) | Artifact "TRE cùng Vy trên Facebook" trên claude.ai, mục Timeline 13 tuần |
 | Thời gian chạy kế hoạch | 22/12/2026 → 21/03/2027 |
-| Lịch đăng | Thứ Ba 20:30, thứ Năm 20:30, Chủ nhật 09:00 (giờ Việt Nam) |
+| Lịch đăng | Thứ Ba 20:30, thứ Năm 20:30, Chủ nhật 09:00 (giờ Việt Nam). Riêng 23-31/12/2026: mỗi ngày 2 bài, bài phụ 12:00 và bài chính 20:30; xem mục "Thử giờ đăng" |
+| Nhịp duyệt | Lô tuần sau soạn xong trước Chủ nhật; Chủ nhật nhắc Vy duyệt MỘT LẦN cả lô (Vy dặn 22/12/2026) |
 | Thư mục Drive nhận lô bài | TRE › "4. TRE - claude" › "Facebook cá nhân - Lô bài TRE hằng tuần" |
 | Tên tệp lô bài | Lô bài TRE tuần N (dd-dd.mm.yyyy) |
-| Nguồn kiến thức được dùng | sách TS. David Berceli (bản dịch Võ Đại Quyền, Mai Thị Dung); các bài fanpage TRE Việt Nam đã chốt; wiki "TRE - Flow 1 Buổi Tập" |
+| Nguồn kiến thức được dùng | sách TS. David Berceli (bản dịch Võ Đại Quyền, Mai Thị Dung); slide và tài liệu TRE™ gốc trong Drive của Vy; các bài fanpage TRE Việt Nam đã chốt; wiki "TRE - Flow 1 Buổi Tập" |
 | Chia sẻ bài fanpage | TẮT. Mọi bài là bài gốc của Vy (Vy dặn 22/12/2026). Bỏ qua các dòng "chia sẻ fanpage" còn sót trong kế hoạch gốc |
 | Tên chuỗi và nhãn trên ảnh | "TRE™ cùng Vy" (Vy chốt 22/12/2026), không dùng "TRE™ của Vy". Nhãn ảnh không ghi số kỳ, mọi bài dùng chung một nhãn |
 | Giọng văn | nhan-hieu/giong-van.md, nhan-hieu/tu-ngu.md, 1-2 bài trong nhan-hieu/bai-mau/ |
 | Cách gọi người đọc | Người đọc là cả nam lẫn nữ: gọi "bạn" khi hỏi hoặc nói với từng người, "mọi người" hoặc "các bạn" khi nói chung; Vy xưng "Vy". Không gọi "chị em", "các chị" (Vy dặn 22/12/2026). Áp dụng cho bài, chữ trên ảnh, caption và câu chia sẻ |
 | Màu, phông ảnh | nhan-hieu/bang-mau.md (bộ màu gốc của Vy), theo mục "Mẫu ảnh chung" bên dưới |
 | Hashtag mỗi bài | #TREcùngVy #TREcungVy #rachelvypham #TREVietnam #TREforEveryone #SelfandCollectivecare #GiaiToaCangThang #TensionAndTraumaReleasingExercises |
-| Câu ký tên | Chọn đúng mảnh đất, gieo đúng hạt mầm. 🌱 |
+| Chữ ký cuối bài | Dòng 1: 🌱🌱🌸. Dòng 2: Rachel Vy Pham - Chọn đúng mảnh đất, gieo đúng hạt mầm. Đặt trước cụm hashtag, ngay sau câu về TRE™ |
 | Kho ảnh thật của Vy | Drive, thư mục TRE › "5. Hình Vy vs TRE", chia theo từng đợt học (link nằm ở bản riêng, không để trong repo công khai) |
 | Người duyệt | Vy (bài kiến thức TRE không cần chị Dung duyệt, Vy chốt 18/12/2026) |
 
@@ -30,7 +31,26 @@
 - #TREcùngVy là hashtag riêng để gom bài TRE™ trên trang cá nhân, luôn đứng đầu, đi kèm bản không dấu #TREcungVy.
 - Bài về 10 năm TRE Việt Nam: thêm #HanhTrinh10NamTRE #10YearsOfTRE vào cuối cụm.
 
+## Câu về TRE™ trước chữ ký
+- Mỗi bài có một câu ngắn về TRE™ ngay trước chữ ký, mở đầu bằng 💚 (Vy dặn 22/12/2026). Không lặp lại một câu trong cùng một lô.
+- Chỉ lấy ý từ sách của TS. David Berceli hoặc tài liệu TRE™ gốc. Viết lại bằng lời dễ hiểu, giữ đúng nghĩa, không để trong ngoặc kép như trích nguyên văn, và ghi "(Ý từ sách của TS. David Berceli, tr. N)".
+- Không chọn câu hứa chữa lành.
+- Đã dùng trong lô 23-27/12/2026: ý ở tr. 23-24, 24, 28, 33, 34, 35 (hai câu), 36, 37, 39.
+
+## Lời mời tập miễn phí (chỉ đến hết 31/12/2026)
+- Nhóm 3 đến 10 người. Đặt lịch bằng cách nhắn Vy trên Facebook chữ "TẬP TRE". Ưu tiên tập trực tiếp ở TP.HCM; miền Trung, miền Bắc thì Vy trao đổi trước khi nhận.
+- Không ghi hạn chốt cứng, không ghi giới hạn số nhóm. Kèm câu nhắc ai đang có vấn đề sức khỏe thì hỏi bác sĩ và nói Vy biết trước.
+- Sau 31/12/2026: bỏ mục này, hỏi Vy lời mời mới.
+
+## Thử giờ đăng
+- 28 và 30/12/2026: đổi ngược, bài chính 12:00, bài phụ 20:30, để tách ảnh hưởng của giờ khỏi loại bài.
+- 05-14/01/2027: thứ Ba 05/01 12:00, thứ Năm 07/01 20:30, thứ Ba 12/01 20:30, thứ Năm 14/01 12:00. Chủ nhật giữ 09:00.
+- Sau đó chọn giờ theo số liệu của chính trang Vy (skill tre-bao-cao-tuan).
+
 ## Mẫu ảnh chung (chuẩn: ảnh quote Giáng sinh 24/12/2026, bản có dòng tiếng Anh)
+- Chọn kiểu ảnh theo loại bài (Vy dặn 22/12/2026): bài kiến thức và bài hỏi có lựa chọn dùng hình hoạt hình đúng ý của hook, không dùng ảnh mặt Vy; bài kể chuyện, cảm nhận và lời mời tập dùng ảnh thật của Vy; lời chúc, câu hỏi ngắn và bìa reel dùng mẫu chữ. Xen kẽ để các bài liền nhau không giống nhau.
+- Hình hoạt hình: tự vẽ bằng SVG, phẳng, ấm, đủ sáng, một nhân vật chính lớn; hook chữ to trên nền navy ở dưới, nhãn "TRE™ cùng Vy" ở góc phải trên. Không lấy hình của người khác.
+- Dòng nhỏ của mẫu chữ mở đầu bằng "TRE™ cùng Vy", ví dụ "TRE™ cùng Vy · Sáng Chủ nhật".
 - Dựng bằng `node dung-anh.js <tep-ra.png> "<dòng nhỏ>" "<câu chính, *chữ nhấn*, | để xuống dòng>" [reel | ảnh-thật.jpg] ["vị trí cắt"]`, mẫu nằm ở [mau-anh.html](mau-anh.html). Không tự vẽ lại bố cục.
 - Khổ: bài đăng 1080x1350; bìa reel 1080x1920 (thêm `reel`).
 - Nền kem #F4EFE6, chữ căn trái, lá xanh, cam, vàng ở góc phải trên.
@@ -59,7 +79,24 @@ Rút từ bài mở đầu chuỗi, 22/12/2026:
 - Không tìm thấy trong sách: bỏ câu đó, đổi thành trải nghiệm thật của Vy, hoặc ghi "cần hỏi chị Dung" ở phần ghi chú. Không bịa, không lấy từ YouTube hay trang không chính thống.
 - Mỗi bài giúp người chưa biết gì hiểu thêm một điều ("à, thì ra TRE™ là như vậy") và thấy Vy đồng hành với người tập ra sao, chỉ bằng chuyện có thật. Không chê các trang khác.
 - Phần ghi chú cho Vy liệt kê từng ý kiến thức kèm số trang.
+- Thuật ngữ TRE™ (Vy dặn 22/12/2026): trước khi dùng, luôn đối chiếu cả sách lẫn slide, tài liệu TRE™ gốc, rồi dùng đúng chữ trong bảng dưới. Từ chưa có trong bảng: tra, ghi nguồn, thêm vào bảng. Không tự đặt từ mới.
+- Đọc sách bằng công cụ đọc của Drive chỉ ra tới trang 72; muốn chắc một từ không có trong sách thì tìm trong trình xem PDF (140 trang).
 - Không đăng video dạy từng động tác của 7 bài tập. Reel cảnh buổi tập và phần grounding thì được.
 - Người tập: chỉ dùng khi đã đồng ý bằng văn bản; tên viết tắt; không địa chỉ; không cận mặt trẻ em.
 - Không trả giá trong bình luận; người hỏi giá thì nhắn riêng.
 - Chặng Kể chuyện và bài trải nghiệm: không chèn lời bán.
+
+## Bảng thuật ngữ TRE™
+| Từ gốc | Dùng trong bài | Nguồn |
+|---|---|---|
+| grounding (tên kỹ thuật) | tiếp đất; lần đầu trong bài ghi "tiếp đất (grounding)" (Vy chốt 22/12/2026) | "Câu hỏi và trả lời cho HDV TRE cộng đồng", câu 10 và 11. Sách không có từ này |
+| grounded (tả cảm giác) | vững chãi (Vy chốt 22/12/2026) | Slide "Kỹ năng hướng dẫn nhóm tập TRE"; "Câu hỏi và trả lời", câu 10 và 11 |
+| stay grounded (lời nhắc khi tập) | kết nối với mặt đất | "Hướng dẫn tự tập TRE tại nhà", bản Anh và Việt |
+| natural shaking mechanism | cơ chế rung tự nhiên, cơn rung | Slide "Hướng dẫn TRE cho cộng đồng"; sách tr. 34-37 |
+| run hay rung | Nói về TRE™: luôn viết "rung". Tả linh dương, hoặc người run vì sợ, hồi hộp: "run". Không trộn hai chữ cho cùng một ý | Sách dùng cả hai: "rung, rung lắc" nhiều hơn "run, run rẩy"; đoạn linh dương ở tr. 35 |
+| release tension | giải tỏa căng thẳng | Bìa trong của sách; slide "Hướng dẫn TRE cho cộng đồng" |
+| self-regulation | tự điều chỉnh | "Các khái niệm chính của TRE" |
+| psoas | cơ thắt lưng chậu | Sách; "Các khái niệm chính của TRE" |
+| facilitator | Hướng dẫn viên | "Câu hỏi và trả lời cho HDV TRE cộng đồng" |
+
+Không dùng "bám rễ" cho grounding: không có trong sách hay tài liệu TRE™.
