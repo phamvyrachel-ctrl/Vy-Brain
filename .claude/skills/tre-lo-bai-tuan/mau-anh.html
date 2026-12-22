@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mẫu ảnh TRE™ cùng Vy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=block">
+<style>
+  :root { --navy: #004369; --xanh: #4F6F63; --cam: #F28C38; --vang: #C8A45C; --kem: #F4EFE6; }
+  * { margin: 0; box-sizing: border-box; }
+  body { width: 1080px; height: 1350px; background: var(--kem); overflow: hidden; }
+  body.reel { height: 1920px; }
+  /* Khung 4:5 nằm giữa ảnh reel 9:16, nên khi Facebook cắt ảnh bìa vẫn giống ảnh bài đăng */
+  #khung { position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; }
+  .reel #khung { top: 285px; }
+  svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1640px; overflow: visible; }
+  #nhan, #cau, #ten, #chan { position: absolute; left: 110px; }
+  #nhan { top: 148px; font: 600 30px/1.4 'Be Vietnam Pro'; color: var(--xanh); }
+  #cau { top: 250px; width: 850px; font: 600 84px/1.11 'Cormorant Garamond'; color: var(--navy); text-wrap: pretty; white-space: pre-line; font-variant-numeric: lining-nums; }
+  #cau em { color: var(--cam); font-style: italic; }
+  #ten { top: 948px; font: italic 600 48px/1.3 'Cormorant Garamond'; color: var(--navy); }
+  #chan { top: 1220px; font: 600 30px/1.4 'Be Vietnam Pro'; color: #fff; }
+  #chan small { display: block; margin-top: 5px; font-weight: 500; font-size: 24px; color: #C3CFD6; }
+  /* Kiểu có ảnh thật: ảnh nằm trên, mép sóng, chữ ở dưới nên không đè lên mặt */
+  #anh { display: none; position: absolute; left: 0; top: 0; width: 1080px; height: 720px; object-fit: cover; clip-path: path('M0 0H1080V670C620 780 330 610 0 700Z'); }
+  #mep { display: none; }
+  .co-anh #anh, .co-anh #mep { display: block; }
+  .co-anh #la { display: none; }
+  .co-anh #ke { transform: translateY(136px); }
+  .co-anh #nhan { top: 742px; }
+  .co-anh #cau { top: 796px; font-size: 68px; }
+  .co-anh #ten { top: 1060px; font-size: 42px; }
+</style>
+</head>
+<body>
+<div id="khung">
+  <img id="anh" alt="">
+  <svg viewBox="0 0 1080 1640" aria-hidden="true">
+    <path d="M0 1170C330 1080 620 1250 1080 1140V1640H0Z" fill="#004369"/>
+    <path d="M0 1170C330 1080 620 1250 1080 1140" fill="none" stroke="#C8A45C" stroke-width="3"/>
+    <path id="mep" d="M0 700C330 610 620 780 1080 670" fill="none" stroke="#C8A45C" stroke-width="3"/>
+    <g id="ke">
+      <path d="M110 901H370" stroke="#C8A45C" stroke-width="2"/>
+      <path d="M239 890l10 10-10 10-10-10z" fill="#C8A45C"/>
+    </g>
+    <g id="la">
+      <ellipse cx="926" cy="117" rx="57" ry="22" transform="rotate(-31 926 117)" fill="#4F6F63"/>
+      <ellipse cx="957" cy="183" rx="52" ry="20" transform="rotate(18 957 183)" fill="#4F6F63"/>
+      <ellipse cx="978" cy="92" rx="30" ry="15" transform="rotate(40 978 92)" fill="#C8A45C"/>
+      <ellipse cx="887" cy="170" rx="41" ry="17" transform="rotate(-61 887 170)" fill="#F28C38"/>
+    </g>
+  </svg>
+  <div id="nhan"></div>
+  <div id="cau"></div>
+  <div id="ten">Rachel Vy Pham</div>
+  <div id="chan">TRE™ dành cho tất cả mọi người 🌱<small>Tension &amp; Trauma Releasing Exercises</small></div>
+</div>
+<script>
+  // Tham số: nhan = dòng nhỏ phía trên; cau = câu chính, *chữ nhấn* thành cam nghiêng, | = xuống dòng; kho = reel (9:16)
+  // anh = địa chỉ ảnh thật; vitri = phần ảnh giữ lại khi cắt, ví dụ "50% 30%"
+  const thamSo = new URLSearchParams(location.search);
+  document.body.classList.toggle('reel', thamSo.get('kho') === 'reel');
+  document.getElementById('nhan').textContent = thamSo.get('nhan') || '';
+  if (thamSo.get('anh')) {
+    const anh = document.getElementById('anh');
+    anh.src = thamSo.get('anh');
+    anh.style.objectPosition = thamSo.get('vitri') || '50% 30%';
+    document.body.classList.add('co-anh');
+  }
+  const cau = document.getElementById('cau');
+  (thamSo.get('cau') || '').replaceAll('|', '\n').split('*').forEach((doan, i) => {
+    const nut = document.createElement(i % 2 ? 'em' : 'span');
+    nut.textContent = doan;
+    cau.append(nut);
+  });
+</script>
+</body>
+</html>

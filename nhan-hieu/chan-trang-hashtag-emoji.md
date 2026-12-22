@@ -24,6 +24,7 @@ Mỗi bài: hashtag cá nhân + bộ của mảng bài đó.
 - STVW: #weareone #sieuthivietwise #kinhdoanhlaphungsu #kinhdoanh6wins
 - TRE: #TREVietnam #TREforEveryone #SelfandCollectivecare #GiaiToaCangThang #TensionAndTraumaReleasingExercises
   - Bài về sự kiện 10 năm TRE thì thêm: #HanhTrinh10NamTRE #10YearsOfTRE
+  - Bài TRE trên trang cá nhân Vy: đặt #TREcùngVy #TREcungVy đứng đầu cụm, trước bộ cá nhân (thêm 22/12/2026, tên hashtag chờ Vy duyệt)
 - Viba: #viba #khoangtuoiviba #đẹpthậtđẹpkhỏeđẹpbền #depthatdepkhoedepben #selfcare (Vy duyệt thêm bản không dấu 17/12)
 
 Ghi chú:

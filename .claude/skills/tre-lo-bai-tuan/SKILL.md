@@ -33,7 +33,7 @@ Khung mỗi bài (theo giong-van.md):
 
 Độ dài: bài dài 300-600 chữ; bài ngắn 80-150 chữ; caption ảnh 30-60 chữ; reel 30-60 giây lời nói.
 Reel/video: viết kịch bản quay (góc máy, lời nói, chữ trên video) + caption. Không tự dựng video.
-Ảnh quote, hình cuộn: dựng ảnh 1080x1350 bằng HTML + Playwright theo bộ màu trong cấu hình (nền kem, sóng navy ở chân, đường kẻ vàng có hình thoi, tiêu đề Cormorant Garamond, chữ Be Vietnam Pro). Hình cuộn: 5-7 ảnh, ảnh đầu là tiêu đề.
+Ảnh quote, hình cuộn, bìa reel: dựng bằng `dung-anh.js` theo mục "Mẫu ảnh chung" trong cấu hình, để mọi ảnh cùng một phong cách. Hình cuộn: 5-7 ảnh, ảnh đầu là tiêu đề.
 
 ## 4. Soát
 Chạy bảng soát trong cấu hình + nao-bo/dieu-khong-lam.md. Ghi kết quả soát ở cuối tệp.

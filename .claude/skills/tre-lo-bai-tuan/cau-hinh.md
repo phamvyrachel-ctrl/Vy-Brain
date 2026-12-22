@@ -14,10 +14,27 @@
 | Tên tệp lô bài | Lô bài TRE tuần N (dd-dd.mm.yyyy) |
 | Nguồn kiến thức được dùng | sách TS. David Berceli (bản dịch Võ Đại Quyền, Mai Thị Dung); các bài fanpage TRE Việt Nam đã chốt; wiki "TRE - Flow 1 Buổi Tập" |
 | Giọng văn | nhan-hieu/giong-van.md, nhan-hieu/tu-ngu.md, 1-2 bài trong nhan-hieu/bai-mau/ |
-| Màu, phông ảnh | nhan-hieu/bang-mau.md (bộ màu gốc của Vy) |
-| Hashtag mỗi bài | #rachelvypham #kinhdoanhlaphungsu #5P #TREVietnam #TREforEveryone #SelfandCollectivecare #GiaiToaCangThang #TensionAndTraumaReleasingExercises |
+| Màu, phông ảnh | nhan-hieu/bang-mau.md (bộ màu gốc của Vy), theo mục "Mẫu ảnh chung" bên dưới |
+| Hashtag mỗi bài | #TREcùngVy #TREcungVy #rachelvypham #kinhdoanhlaphungsu #5P #TREVietnam #TREforEveryone #SelfandCollectivecare #GiaiToaCangThang #TensionAndTraumaReleasingExercises |
 | Câu ký tên | Chọn đúng mảnh đất, gieo đúng hạt mầm. 🌱 |
+| Kho ảnh thật của Vy | Drive, thư mục TRE › "5. Hình Vy vs TRE", chia theo từng đợt học (link nằm ở bản riêng, không để trong repo công khai) |
 | Người duyệt | Vy (bài kiến thức TRE không cần chị Dung duyệt, Vy chốt 18/12/2026) |
+
+## Cụm hashtag
+- Mọi bài, kể cả câu chia sẻ fanpage và caption reel, dùng nguyên cụm "Hashtag mỗi bài", đúng thứ tự.
+- Đặt cả cụm liền nhau thành khối cuối cùng của bài, sau câu ký tên. Không rải hashtag trong thân bài.
+- #TREcùngVy là hashtag riêng để gom bài TRE™ trên trang cá nhân, luôn đứng đầu, đi kèm bản không dấu #TREcungVy.
+- Bài về 10 năm TRE Việt Nam: thêm #HanhTrinh10NamTRE #10YearsOfTRE vào cuối cụm.
+
+## Mẫu ảnh chung (chuẩn: ảnh quote Giáng sinh 24/12/2026, bản có dòng tiếng Anh)
+- Dựng bằng `node dung-anh.js <tep-ra.png> "<dòng nhỏ>" "<câu chính, *chữ nhấn*, | để xuống dòng>" [reel | ảnh-thật.jpg] ["vị trí cắt"]`, mẫu nằm ở [mau-anh.html](mau-anh.html). Không tự vẽ lại bố cục.
+- Khổ: bài đăng 1080x1350; bìa reel 1080x1920 (thêm `reel`).
+- Nền kem #F4EFE6, chữ căn trái, lá xanh, cam, vàng ở góc phải trên.
+- Dòng nhỏ: Be Vietnam Pro, xanh #4F6F63. Câu chính: Cormorant Garamond, navy #004369, tối đa 5 dòng, chỉ 1 cụm nhấn màu cam #F28C38 chữ nghiêng.
+- Dưới câu chính: đường kẻ vàng #C8A45C có hình thoi, rồi tên "Rachel Vy Pham".
+- Dải sóng navy ở chân ảnh, luôn có 2 dòng: "TRE™ dành cho tất cả mọi người 🌱" và "Tension & Trauma Releasing Exercises".
+- Bài kể chuyện của Vy: ưu tiên kiểu có ảnh thật (ảnh ở trên, mép sóng, chữ ở dưới). Chọn ảnh đúng thời điểm bài kể. Chỉ cắt khung, không chỉnh gương mặt, không để chữ đè lên mặt.
+- Chỉ dùng ảnh có một mình Vy. Ảnh có người khác: báo Vy xin phép trước. Không dùng ảnh dạy 7 bài tập.
 
 ## Quy tắc riêng của chủ đề (bảng soát)
 - Không viết "chữa, trị liệu, khỏi, hết đau, ngủ ngon chắc chắn". Thay đổi là cảm nhận của người kể.
