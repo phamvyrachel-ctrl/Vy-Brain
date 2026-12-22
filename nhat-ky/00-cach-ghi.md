@@ -24,3 +24,5 @@ Mẫu một dòng:
 - 17/12/2026 | #5P = Công thức Thịnh vượng 5Ps; thêm #depthatdepkhoedepben | [5P] [VY 17/12] | nhan-hieu/gia-tri-cot-loi.md, nhan-hieu/chan-trang-hashtag-emoji.md
 - 17/12/2026 | Mức chịu rủi ro 3 tình huống | [VY 17/12] | nao-bo/nguyen-tac-quyet-dinh.md
 - 17/12/2026 | Duyệt danh sách chủ đề không đăng; đức tin Công giáo được đăng | [VY 17/12] | nao-bo/dieu-khong-lam.md
+- 22/12/2026 | Bổ sung chất giọng, Vy không phải là ai, ý nghĩa màu (chờ duyệt), 3 trụ cột nội dung | [BV] [S04] [CL] [TC] | nhan-hieu/
+- 22/12/2026 | Gỡ số điện thoại của Vy khỏi repo công khai | Vy yêu cầu | 2. wiki, 3. production

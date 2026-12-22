@@ -120,7 +120,7 @@ h2{{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:21px;color:
 
 <div class="foot">
  <div><div class="n">Rachel Vy Pham</div><div class="s">KHAI MỞ TIỀM NĂNG · KIẾN TẠO GIÁ TRỊ · SỐNG TỰ DO</div></div>
- <div class="c"><b>Zalo</b> 0937 571 117</div>
+ <div class="c"><b>Zalo</b> [số Zalo của Vy]</div>
 </div>
 </body></html>'''
 open(TMP + "/cv.html", "w", encoding="utf-8").write(html)

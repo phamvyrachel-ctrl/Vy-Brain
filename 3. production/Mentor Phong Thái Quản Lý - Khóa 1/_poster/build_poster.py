@@ -102,7 +102,7 @@ li:before{{content:"";position:absolute;left:0;top:11px;width:13px;height:13px;b
   <div class="name">Rachel Vy Pham</div>
   <div class="tl">Chọn đúng mảnh đất - gieo đúng hạt mầm</div>
   <div class="cta">Khóa có phí. Thông tin chi tiết trong form đăng ký.</div>
-  <div class="cta2">Quét mã QR hoặc nhắn Vy chữ <b>PHONGTHAI</b><br>Zalo 0937 571 117</div>
+  <div class="cta2">Quét mã QR hoặc nhắn Vy chữ <b>PHONGTHAI</b><br>Zalo [số Zalo của Vy]</div>
  </div>
  <div class="qrbox"><img src="data:image/png;base64,{qr}"><span>Quét để đăng ký</span></div>
 </div>

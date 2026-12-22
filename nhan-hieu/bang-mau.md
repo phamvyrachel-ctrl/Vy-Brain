@@ -12,6 +12,19 @@
 | Mảng nền phụ | Beige | #E6D3A3 |
 | Nền | Cream | #F4EFE6 |
 
+Ba màu ưu tiên: navy #004369, cam #F28C38, nền chính kem #F4EFE6. [CL]
+
+## Ý nghĩa màu [S04]
+Mã màu do Vy chốt; phần ý nghĩa là lời AI gợi ý trong file, CHỜ VY DUYỆT.
+| Mã | Ý nghĩa |
+|---|---|
+| #004369 | trí tuệ, leadership |
+| #4F6F63 | hiểu con người, chiều sâu |
+| #F28C38 | đánh thức, hành động |
+| #C8A45C | giá trị, thịnh vượng |
+| #E6D3A3 | mềm hóa, nữ tính |
+| #F4EFE6 | bình yên |
+
 Mã đo trên ảnh đã in (lệch nhẹ do nén ảnh, dùng để đối chiếu): navy #00315A, cam #F16E1D, vàng đồng #C99B58, kem #FDF8F2. [COVER] [BĐ]
 Quy tắc: khi làm mới, DÙNG BỘ GỐC ở bảng trên.
 
