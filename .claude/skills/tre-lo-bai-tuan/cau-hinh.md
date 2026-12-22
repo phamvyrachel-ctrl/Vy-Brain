@@ -35,7 +35,7 @@
 - Mỗi bài có một câu ngắn về TRE™ ngay trước chữ ký, mở đầu bằng 💚 (Vy dặn 22/12/2026). Không lặp lại một câu trong cùng một lô.
 - Chỉ lấy ý từ sách của TS. David Berceli hoặc tài liệu TRE™ gốc. Viết lại bằng lời dễ hiểu, giữ đúng nghĩa, không để trong ngoặc kép như trích nguyên văn, và ghi "(Ý từ sách của TS. David Berceli, tr. N)".
 - Không chọn câu hứa chữa lành.
-- Mỗi tuần MỘT lần, ở bài tối hợp ý nhất, thay câu ngắn bằng câu song ngữ về khả năng phục hồi (Vy chốt 22/12/2026). Nguyên văn nằm ở bản riêng: nhật ký TRE™ trong Drive và bộ nhớ dự án, chưa để trong repo công khai. Tiếng Việt ở trên, tiếng Anh ở dưới, không sửa chữ. Chưa có xác nhận được phép đăng thì dùng câu ngắn có nguồn sách.
+- Mỗi tuần MỘT lần, ở bài tối hợp ý nhất, thay câu ngắn bằng câu song ngữ về khả năng phục hồi (Vy chốt 22/12/2026). Nguyên văn nằm ở bản riêng: nhật ký TRE™ trong Drive và bộ nhớ dự án, chưa để trong repo công khai. Tiếng Việt ở trên, tiếng Anh ở dưới, không sửa chữ. Không nêu tên người viết câu này trong bài.
 - Đã dùng trong lô 23-27/12/2026: ý ở tr. 23-24, 24, 28, 33, 34, 35 (hai câu), 36, 37, 39.
 
 ## Lời mời tập miễn phí (chỉ đến hết 31/12/2026)
