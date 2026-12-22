@@ -8,12 +8,13 @@
 | Chủ đề | TRE™ (Tension and Trauma Releasing Exercises) |
 | Trang đăng | Facebook cá nhân "Vy Pham (Rachel Phạm)", facebook.com/vy.pham.311 |
 | Kế hoạch gốc (timeline 13 tuần) | Artifact "TRE cùng Vy trên Facebook" trên claude.ai, mục Timeline 13 tuần |
-| Thời gian chạy kế hoạch | 21/12/2026 → 21/03/2027 |
+| Thời gian chạy kế hoạch | 22/12/2026 → 21/03/2027 |
 | Lịch đăng | Thứ Ba 20:30, thứ Năm 20:30, Chủ nhật 09:00 (giờ Việt Nam) |
 | Thư mục Drive nhận lô bài | TRE › "4. TRE - claude" › "Facebook cá nhân - Lô bài TRE hằng tuần" |
 | Tên tệp lô bài | Lô bài TRE tuần N (dd-dd.mm.yyyy) |
 | Nguồn kiến thức được dùng | sách TS. David Berceli (bản dịch Võ Đại Quyền, Mai Thị Dung); các bài fanpage TRE Việt Nam đã chốt; wiki "TRE - Flow 1 Buổi Tập" |
 | Giọng văn | nhan-hieu/giong-van.md, nhan-hieu/tu-ngu.md, 1-2 bài trong nhan-hieu/bai-mau/ |
+| Cách gọi người đọc | Người đọc là cả nam lẫn nữ: gọi "bạn" khi hỏi hoặc nói với từng người, "mọi người" hoặc "các bạn" khi nói chung; Vy xưng "Vy". Không gọi "chị em", "các chị" (Vy dặn 22/12/2026). Áp dụng cho bài, chữ trên ảnh, caption và câu chia sẻ |
 | Màu, phông ảnh | nhan-hieu/bang-mau.md (bộ màu gốc của Vy), theo mục "Mẫu ảnh chung" bên dưới |
 | Hashtag mỗi bài | #TREcùngVy #TREcungVy #rachelvypham #kinhdoanhlaphungsu #5P #TREVietnam #TREforEveryone #SelfandCollectivecare #GiaiToaCangThang #TensionAndTraumaReleasingExercises |
 | Câu ký tên | Chọn đúng mảnh đất, gieo đúng hạt mầm. 🌱 |
