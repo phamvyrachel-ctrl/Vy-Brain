@@ -50,6 +50,8 @@
 
 ## Mẫu ảnh chung (chuẩn: ảnh quote Giáng sinh 24/12/2026, bản có dòng tiếng Anh)
 - Chọn kiểu ảnh theo loại bài (Vy dặn 22/12/2026): bài kiến thức và bài hỏi có lựa chọn dùng hình hoạt hình đúng ý của hook, không dùng ảnh mặt Vy; bài kể chuyện, cảm nhận và lời mời tập dùng ảnh thật của Vy; lời chúc, câu hỏi ngắn và bìa reel dùng mẫu chữ. Xen kẽ để các bài liền nhau không giống nhau.
+- Ảnh thật cũng phải có khung thương hiệu: nền xanh đậm dần, nhãn cam "TRE™ cùng Vy", câu mở chữ to khớp với bài, "Rachel Vy Pham" và 2 dòng chân ảnh. Không đăng ảnh trần (Vy nhắc 22/12/2026). Nếu phần dưới ảnh có thứ cần thấy (món ăn, bàn chân), đặt chữ sang một bên thay vì đè lên.
+- Bìa bài tặng quà hoặc mời tập dịp lễ có thêm chút không khí quà. Mẫu Vy chọn 22/12/2026: hai hộp quà có nơ ở góc trái phía trên câu mở, một dây đèn nhỏ ở mép trên. Không che mặt Vy, không đè lên chữ.
 - Hình hoạt hình: tự vẽ bằng SVG, phẳng, ấm, đủ sáng, một nhân vật chính lớn; hook chữ to trên nền navy ở dưới, nhãn "TRE™ cùng Vy" ở góc phải trên. Không lấy hình của người khác.
 - Dòng nhỏ của mẫu chữ mở đầu bằng "TRE™ cùng Vy", ví dụ "TRE™ cùng Vy · Sáng Chủ nhật".
 - Dựng bằng `node dung-anh.js <tep-ra.png> "<dòng nhỏ>" "<câu chính, *chữ nhấn*, | để xuống dòng>" [reel | ảnh-thật.jpg] ["vị trí cắt"]`, mẫu nằm ở [mau-anh.html](mau-anh.html). Không tự vẽ lại bố cục.

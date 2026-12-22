@@ -25,9 +25,9 @@ Skill này đăng nhân danh Vy lên tài khoản cá nhân thật. Mỗi quy t�
 Facebook tự đăng đúng giờ, máy Vy không cần mở lúc đăng.
 1. Mở trang cá nhân trong cấu hình, bấm ô "Bạn đang nghĩ gì?".
 2. Dán caption. Chụp màn hình kiểm dấu tiếng Việt và emoji. Sai: bôi đen, dán lại.
-3. Ảnh: dùng công cụ tải tệp nếu có (file_upload với đường dẫn ảnh trên máy). Nếu chỉ có upload_image: mở ảnh ở tab riêng đúng kích thước gốc, chụp, rồi tải lên. Kiểm ảnh hiện đúng, không bị cắt.
-4. Bấm "Tiếp" → tùy chọn lên lịch → chọn ngày giờ trong lô bài (giờ Việt Nam). Không thấy tùy chọn lên lịch: chế độ chuyên nghiệp chưa bật, DỪNG và báo Vy.
-5. Bấm Lên lịch. Mở mục quản lý bài viết đã lên lịch, xác nhận bài có đúng ngày giờ.
+3. Ảnh (cách đã chạy tốt 22/12/2026, giữ nguyên chất lượng): mở `https://drive.google.com/thumbnail?id=<id ảnh>&sz=w1080` ở tab riêng, vẽ ảnh ra canvas rồi chép vào bộ nhớ tạm bằng `navigator.clipboard.write`, quay lại ô viết bài và nhấn Ctrl+V. Không được thì dùng công cụ tải tệp. Kiểm bản xem trước: đúng ảnh, không bị cắt.
+4. Bấm "Lên lịch" → chọn ngày, gõ giờ trong lô bài (giờ Việt Nam) → "Xong". Nút xanh phải đổi thành "Lên lịch đăng bài" và hiện đúng ngày giờ; nếu còn ghi "Đăng" thì KHÔNG bấm. Không thấy tùy chọn lên lịch: chế độ chuyên nghiệp chưa bật, DỪNG và báo Vy.
+5. Bấm "Lên lịch đăng bài". Mở mục quản lý bài viết đã lên lịch, xác nhận bài có đúng ngày giờ.
 6. Sửa dòng trạng thái trong Doc thành `Trạng thái: ĐÃ HẸN GIỜ dd/mm hh:mm`.
 
 ## 3. Chế độ B (chỉ khi cấu hình ghi "Chế độ: B"): đăng ngay đúng giờ
