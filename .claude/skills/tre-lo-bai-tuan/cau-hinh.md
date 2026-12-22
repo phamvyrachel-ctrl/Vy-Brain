@@ -14,6 +14,7 @@
 | Tên tệp lô bài | Lô bài TRE tuần N (dd-dd.mm.yyyy) |
 | Nguồn kiến thức được dùng | sách TS. David Berceli (bản dịch Võ Đại Quyền, Mai Thị Dung); các bài fanpage TRE Việt Nam đã chốt; wiki "TRE - Flow 1 Buổi Tập" |
 | Chia sẻ bài fanpage | TẮT. Mọi bài là bài gốc của Vy (Vy dặn 22/12/2026). Bỏ qua các dòng "chia sẻ fanpage" còn sót trong kế hoạch gốc |
+| Tên chuỗi và nhãn trên ảnh | "TRE™ cùng Vy" (Vy chốt 22/12/2026), không dùng "TRE™ của Vy". Nhãn ảnh không ghi số kỳ, mọi bài dùng chung một nhãn |
 | Giọng văn | nhan-hieu/giong-van.md, nhan-hieu/tu-ngu.md, 1-2 bài trong nhan-hieu/bai-mau/ |
 | Cách gọi người đọc | Người đọc là cả nam lẫn nữ: gọi "bạn" khi hỏi hoặc nói với từng người, "mọi người" hoặc "các bạn" khi nói chung; Vy xưng "Vy". Không gọi "chị em", "các chị" (Vy dặn 22/12/2026). Áp dụng cho bài, chữ trên ảnh, caption và câu chia sẻ |
 | Màu, phông ảnh | nhan-hieu/bang-mau.md (bộ màu gốc của Vy), theo mục "Mẫu ảnh chung" bên dưới |
