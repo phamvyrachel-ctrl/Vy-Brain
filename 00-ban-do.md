@@ -13,6 +13,7 @@ Hai lớp bổ sung nhau. Thông tin chi tiết (CV, hành trình, khách hàng,
 | Việc | Đọc |
 |---|---|
 | Viết bài đăng, caption, kịch bản | nhan-hieu/giong-van.md, nhan-hieu/tu-ngu.md, nhan-hieu/chan-trang-hashtag-emoji.md, 1-2 bài trong nhan-hieu/bai-mau/ |
+| Chọn chủ đề, lên lịch nội dung nhân hiệu | nhan-hieu/tru-cot-noi-dung.md |
 | Bài giới thiệu bản thân, lên sân khấu | nhan-hieu/cau-chuyen.md, nhan-hieu/gia-tri-cot-loi.md; thêm 2. wiki/Khái niệm/Hành Trình Cuộc Đời Vy Pham.md |
 | Làm ảnh, slide, banner, poster | nhan-hieu/bang-mau.md |
 | Bài quan điểm, câu chốt, slogan | nao-bo/dieu-tin.md, nao-bo/cach-nghi.md |
@@ -27,7 +28,7 @@ Hai lớp bổ sung nhau. Thông tin chi tiết (CV, hành trình, khách hàng,
 
 ## Cây thư mục lớp nhân dạng
 - 00-ban-do.md: tệp này
-- nhan-hieu/: giọng văn, bảng màu và phông, từ ngữ, chân trang và hashtag, câu chuyện, giá trị cốt lõi và 6-WINs
+- nhan-hieu/: giọng văn, bảng màu và phông, từ ngữ, chân trang và hashtag, câu chuyện, giá trị cốt lõi và 6-WINs, trụ cột nội dung
 - nhan-hieu/bai-mau/: 3 bài Facebook Vy chọn + 3 bài Vườn Game Học
 - nao-bo/: cách nghĩ, nguyên tắc quyết định, điều tin, điều không làm
 - ho-so/: vai trò hiện tại, khách mục tiêu của nhân hiệu

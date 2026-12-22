@@ -30,6 +30,10 @@ Cách Vy tự nói [FB1]: "Vy không nghĩ mình là người mang cơ hội đ�
 ## Tôi là ai [BĐ]
 Người gieo hạt giống leadership cho phụ nữ, giúp họ tỏa sáng bằng thế mạnh và sống một cuộc đời xứng đáng.
 
+## Vy KHÔNG phải là ai [BV]
+- Không phải leader MLM chộp giật.
+- Không xây đội nhóm chỉ để chạy theo doanh số.
+
 ## Khác biệt [BĐ]
 - Không tạo follower, tôi tạo leader
 - Nhìn người rất sâu, đặt đúng người đúng vai
