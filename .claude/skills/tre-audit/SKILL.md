@@ -30,6 +30,7 @@ Mở bằng chứng của từng lỗi NẶNG và VỪA. Sai thì ghi "báo sai"
 Mỗi lỗi một dòng: mã (A-001...) | ngày | tiêu chí | mức | phát hiện | cách sửa | trạng thái | kiểm lại ngày.
 Trạng thái: CHỜ VY → ĐÃ CHỌN SỬA → ĐÃ SỬA → ĐÃ HẾT (chỉ lần audit sau mới được ghi). Ngoài ra: VY BỎ QUA (kèm lý do), TÁI PHÁT, BÁO SAI.
 Lưu bản audit đầy đủ cạnh sổ, tên `audit-yyyy-mm-dd.md`.
+Backup lên Drive theo hiến chương (CLAUDE.md, mục 5): bản audit và sổ audit của ngày đó, vào `ket-qua-agent/tre-audit/`.
 
 ## 5. Báo Vy
 Một tin ngắn: kết luận, việc gấp kèm hạn, tối đa 5 lỗi có đánh số, 1 cải tiến nên làm trước. Vy trả lời "sửa 1, 3" hoặc "bỏ 2". Lô sạch lỗi thì báo đúng một câu.
