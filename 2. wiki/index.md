@@ -9,6 +9,7 @@
 - [5P - Công thức Thịnh vượng](Khái%20niệm/5P%20-%20Công%20thức%20Thịnh%20vượng.md) — 5 chữ P (Purpose, People, Principles, Performance, Prosperity) của Má Hồng, cách STVW vận hành đội nhóm; nền cho kế hoạch content + khóa coaching 5P của Vy. *(nguồn: kho Siêu thị Vietwise + chat 07/12/2026)*
 
 ## Quy trình
+- [Tạo trợ lý tự đăng bài cho dự án bất kỳ](../.claude/skills/tao-agent-dang-bai/SKILL.md) — skill khuôn mẫu dùng chung: soạn lô bài, chủ dự án duyệt, hẹn giờ bài đã duyệt, kiểm mỗi tối, báo cáo tuần. Không chứa thông tin riêng.
 - [Tạo agent audit cho dự án bất kỳ](../.claude/skills/tao-agent-audit/SKILL.md) — skill khuôn mẫu dùng chung: agent chỉ đọc, bảng tiêu chí (phần chung + phần riêng), sổ lỗi, lịch chạy. Không chứa thông tin riêng.
 - [TRE - Flow 1 Buổi Tập](Quy%20trình/TRE%20-%20Flow%201%20Buổi%20Tập.md) — Flow buổi tập TRE: mở đầu, 6 bài khởi động, bài 7 nằm rung 5–15 phút, kết thúc; nguyên tắc an toàn; khác biệt người mới và người đã tập (tự điều chỉnh). *(nguồn: sách Berceli bản tiếng Việt + cách team dẫn tập 03/11/2026)*
 - [Bộ tự động hóa nội dung Facebook - cách dùng và nhân bản](Quy%20trình/Bộ%20tự%20động%20hóa%20nội%20dung%20Facebook%20-%20cách%20dùng%20và%20nhân%20bản.md) — "Trợ lý TRE" (agent + skill điều phối) nối skill tre-lo-bai-tuan, tre-dang-bai-facebook, tuong-tac-facebook, tre-bao-cao-tuan; agent audit độc lập tre-audit; lịch chạy, bật/tắt, rủi ro và cách nhân bản cho chủ đề khác. *(nguồn: phiên 18/12/2026)*
