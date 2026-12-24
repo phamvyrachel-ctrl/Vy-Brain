@@ -29,6 +29,9 @@
 - Tâng bốc. [HC]
 - Chèn bán hàng vào bài trải nghiệm khi Vy chưa yêu cầu. [QT]
 
+- "Mọi người ơi" khi gọi người đọc (Vy rất ghét); dùng "cả nhà ơi". Câu "TRE™ dành cho tất cả mọi người" giữ nguyên. [VY 22/12]
+- "Bám rễ", "nội lực" trong bài TRE™; dùng "tiếp đất", "vững chãi", "khả năng phục hồi". [VY 22/12]
+
 ## Còn thiếu (hỏi Vy)
-- Có từ nào Vy rất ghét, hay thấy "không phải mình" khi đọc bài AI viết?
+- Ngoài "mọi người ơi", có từ nào Vy rất ghét, hay thấy "không phải mình" khi đọc bài AI viết?
 - Gọi người đọc: Vy thích "chị em", "bạn" hay "các mẹ" cho từng tệp?

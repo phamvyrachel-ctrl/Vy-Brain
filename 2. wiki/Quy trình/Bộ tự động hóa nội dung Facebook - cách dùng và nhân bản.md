@@ -16,7 +16,7 @@ Hai loại "đồ nghề":
 
 | Tên | Loại | Nằm ở đâu | Làm gì | Chạy ở đâu |
 |---|---|---|---|---|
-| tre-lo-bai-tuan | Skill | `.claude/skills/tre-lo-bai-tuan/` (SKILL.md + cau-hinh.md) | Soạn 3 bài + ảnh cho tuần sau, lưu Drive, trạng thái CHỜ DUYỆT | Đám mây (lịch thứ Sáu) hoặc bất kỳ phiên Claude nào |
+| tre-lo-bai-tuan | Skill | `.claude/skills/tre-lo-bai-tuan/` (SKILL.md + cau-hinh.md) | Soạn bài + ảnh cho tuần sau, bỏ qua ngày đã có bài, lưu Drive, trạng thái CHỜ DUYỆT | Đám mây (lịch thứ Sáu) hoặc bất kỳ phiên Claude nào |
 | TRE - soạn lô bài thứ Sáu | Lịch chạy | Dự án TRE cùng Vy | 08:47 thứ Sáu gọi skill trên | Đám mây |
 | tre-dang-bai-facebook | Skill | `.claude/skills/tre-dang-bai-facebook/` | Hẹn giờ trên Facebook các bài ĐÃ DUYỆT | Máy Vy, cần Claude trong Chrome |
 | tre-bao-cao-tuan | Skill | `.claude/skills/tre-bao-cao-tuan/` | Báo cáo 5 dòng + 1 điều chỉnh từ ảnh số liệu Vy gửi | Bất kỳ phiên Claude nào |
@@ -26,7 +26,7 @@ Hai loại "đồ nghề":
 
 ## Vòng một tuần
 1. Thứ Sáu sáng: lịch chạy gọi `tre-lo-bai-tuan`, lô bài vào Drive (TRE › 4. TRE - claude › Facebook cá nhân - Lô bài TRE hằng tuần).
-2. Vy đọc, sửa, đổi `Trạng thái: CHỜ DUYỆT` thành `Trạng thái: ĐÃ DUYỆT` ở từng bài, trước thứ Bảy 12:00.
+2. Vy đọc, sửa, đổi `Trạng thái: CHỜ DUYỆT` thành `Trạng thái: ĐÃ DUYỆT` ở từng bài. Hạn duyệt theo dòng "Nhịp duyệt" trong `cau-hinh.md`.
 3. Vy mở Claude trên máy có Chrome, nói "hẹn giờ lô bài". Skill `tre-dang-bai-facebook` hẹn giờ từng bài bằng tính năng của Facebook.
 4. Facebook tự đăng đúng giờ. Reel Vy tự đăng.
 

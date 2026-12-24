@@ -14,7 +14,7 @@ Bản đầy đủ: "Câu chuyện của Vy.docx" [CV]; mốc chi tiết: 2. wik
 5. Sứ mệnh rõ dần: từ tự ti, đến yêu bản thân, rồi muốn kết nối phụ nữ với cơ hội. [CV] [FB1]
 6. Hiện tại: Giám đốc kinh doanh (co-founder) STVW; TRE; cộng đồng "Đánh thức tiềm năng phụ nữ hạnh phúc". [HC] [VY 17/12]
 
-7. Đến với TRE: Vy học TRE khoảng 09/2023 (Vy chưa chắc là 2023 hay 2024). Lúc đó Vy thấy chênh vênh, thiếu vững vàng: thị trường có vẻ bão hòa, nhiều cạnh tranh không lành mạnh, tâm trí hướng ra ngoài. Học thấy hữu ích, nhận được từ khóa GROUNDING (bám rễ, vững lại), nên muốn thành người lan tỏa TRE, tập cho nhiều người. [VY 17/12]
+7. Đến với TRE: Vy học TRE lần đầu tháng 09/2024 (Vy xác nhận 22/12/2026). Lúc đó Vy thấy chênh vênh, thiếu vững vàng: thị trường có vẻ bão hòa, nhiều cạnh tranh không lành mạnh, tâm trí hướng ra ngoài. Học thấy hữu ích, nhận được từ khóa GROUNDING (tiếp đất, vững chãi), nên muốn thành người lan tỏa TRE, tập cho nhiều người. [VY 17/12]
    Khi viết: không nói "trị liệu, chữa", chỉ kể trải nghiệm của Vy; ghi năm là "khoảng 2023" cho tới khi Vy chốt.
 
 ## Câu chốt

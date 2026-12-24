@@ -10,7 +10,7 @@
 | Kế hoạch gốc (timeline 13 tuần) | Artifact "TRE cùng Vy trên Facebook" trên claude.ai, mục Timeline 13 tuần |
 | Thời gian chạy kế hoạch | 22/12/2026 → 21/03/2027 |
 | Lịch đăng | Thứ Ba 20:30, thứ Năm 20:30, Chủ nhật 09:00 (giờ Việt Nam). Riêng 23-31/12/2026: mỗi ngày 2 bài, bài phụ 12:00 và bài chính 20:30; xem mục "Thử giờ đăng" |
-| Nhịp duyệt | Lô tuần sau soạn xong trước Chủ nhật; Chủ nhật nhắc Vy duyệt MỘT LẦN cả lô (Vy dặn 22/12/2026) |
+| Nhịp duyệt | Lô tuần sau soạn xong trước Chủ nhật; Chủ nhật nhắc Vy duyệt MỘT LẦN cả lô (Vy dặn 22/12/2026). Tuần có bài thứ Hai: nhắc từ thứ Bảy để kịp hẹn giờ. Đây là nơi duy nhất ghi hạn duyệt |
 | Thư mục Drive nhận lô bài | TRE › "4. TRE - claude" › "Facebook cá nhân - Lô bài TRE hằng tuần" |
 | Tên tệp lô bài | Lô bài TRE tuần N (dd-dd.mm.yyyy) |
 | Nguồn kiến thức được dùng | sách TS. David Berceli (bản dịch Võ Đại Quyền, Mai Thị Dung); slide và tài liệu TRE™ gốc trong Drive của Vy; các bài fanpage TRE Việt Nam đã chốt; wiki "TRE - Flow 1 Buổi Tập" |
