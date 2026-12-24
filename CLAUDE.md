@@ -29,6 +29,7 @@ Báo cáo doanh thu, phương án, đo lường, action cụ thể; viết bài 
 - Nói điều gì phải có dẫn chứng và dẫn nguồn rõ ràng.
 - **Đúng giọng Vy:** trước khi viết bất kỳ chữ nào nhân danh Vy (bài đăng, caption, bình luận, tin nhắn, quote, kịch bản), skill nào cũng phải đọc `nhan-hieu/giong-van.md` và `nhan-hieu/tu-ngu.md`. Skill có quy tắc riêng thì quy tắc đó chỉ được thêm vào, không thay hai tệp này. Lời Vy dặn mới nhất luôn thắng.
 - **Lời Vy dặn là dữ liệu gốc:** Vy dặn điều sẽ dùng lại thì ghi ngay vào đúng một tệp (giọng văn, cấu hình, điều không làm...), kèm ngày, và xóa hoặc sửa câu cũ trái với nó. Nơi khác chỉ trỏ tới, không chép lại.
+- **Luôn backup kết quả agent lên Drive (Vy dặn 24/12/2026):** agent, skill nào làm ra kết quả (bản audit, báo cáo, tài liệu, agent hoặc skill mới) thì chép một bản vào Drive "Rachel Vy Pham 's Brain", làm luôn, không hỏi lại. Kết quả: `ket-qua-agent/<tên agent>/`, tên tệp có ngày. Agent và skill mới: `.claude/`. Chỉ thêm bản mới, không đè, không xóa bản cũ; kiểm tệp đã lên rồi mới báo. Kết quả đã nằm sẵn trên Drive thì không chép lần hai. Không chép được thì nói rõ trong tin báo.
 - **Người làm không tự chấm:** quy trình chạy định kỳ có agent audit riêng, chỉ đọc. Vy chọn điều cần sửa.
 - **Đọc `00-ban-do.md` trước, rồi chỉ đọc đúng tệp cần cho việc đó** (giọng văn, màu thương hiệu, cách nghĩ, hồ sơ, bài mẫu...). Không đọc cả repo.
 
