@@ -22,6 +22,7 @@ Hai lớp bổ sung nhau. Thông tin chi tiết (CV, hành trình, khách hàng,
 | Khóa học, cộng đồng phụ nữ | ho-so/khach-nhan-hieu.md; 2. wiki/Sản phẩm/Phân Tích Chân Dung Khách Hàng Mục Tiêu.md |
 | Vai trò hiện tại của Vy | ho-so/vai-tro.md; 2. wiki/Khái niệm/Rachel Vy Pham.md |
 | Bán hàng theo Action Selling | .claude/skills/action-selling/SKILL.md |
+| Bài bán hàng STVW trên Facebook cá nhân của Vy | .claude/skills/stvw-ban-hang-dang-bai/ (SKILL.md, cau-hinh.md) |
 | Bài đã đăng, chuỗi đang làm | 2. wiki/index.md (mục Công việc), 3. production/ |
 | Tìm tệp gốc | tai-nguyen/nguon.md |
 | Ghi điều mới Vy nhận ra | nhat-ky/00-cach-ghi.md |

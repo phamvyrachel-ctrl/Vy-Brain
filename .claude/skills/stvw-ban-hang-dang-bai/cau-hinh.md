@@ -1,0 +1,63 @@
+# Cấu hình Trợ lý Bán Hàng STVW
+
+| Mục | Giá trị |
+|---|---|
+| Công tắc hẹn giờ | TẮT |
+| Chủ đề, người đọc, mục tiêu | Sản phẩm xanh, lành ở Siêu thị Vietwise và chuyện thật của Vy khi chọn, dùng, bán. Cho người thích đồ an toàn cho cả nhà, muốn mua nhanh mà vẫn yên tâm. Để người đọc bấm vào cửa hàng số 16 của Vy và nhắn hỏi Vy |
+| Kênh đăng | Facebook cá nhân của Vy https://www.facebook.com/vy.pham.311 |
+| Lịch đăng | Thứ Tư và thứ Bảy, 20:30, giờ Việt Nam (đề xuất, chờ Vy chốt). Từ 02/01/2027 vì tới hết 31/12 trang đã có 2 bài TRE mỗi ngày. Không trùng ngày bài TRE (thứ Ba, thứ Năm, Chủ nhật) |
+| Nhịp duyệt | Soạn xong thứ Sáu, Vy duyệt trước 21:00 Chủ nhật (đề xuất) |
+| Người duyệt | Vy |
+| Nơi để bản duyệt | Thư mục "Lô bài" trong Drive dự án "STVW - MKT bán hàng Vy", kèm một bản trong thư mục dự án trên máy Vy |
+| Giọng văn | `nhan-hieu/giong-van.md`, `nhan-hieu/tu-ngu.md`, bài mẫu trong `nhan-hieu/bai-mau/`. Lời Vy dặn mới nhất luôn thắng |
+| Cách gọi người đọc | Theo hai tệp giọng văn. Xưng "Vy" hoặc "mình"; gọi "bạn", "cả nhà ơi", bài cho phụ nữ gọi "chị em" |
+| Nguồn sự thật | Xem mục "Nguồn sự thật" bên dưới |
+| Ảnh | Ảnh thật của Vy, ưu tiên ảnh có sản phẩm. Khổ 1080x1350, dựng bằng `dung-anh.js` cùng thư mục. Xem mục "Ảnh" |
+| Kết bài | Một câu hỏi hoặc lời mời nhẹ, dòng "Link Vy để ở bình luận đầu tiên", khối thông tin bắt buộc, chữ ký và hashtag theo `nhan-hieu/chan-trang-hashtag-emoji.md` |
+| Cách đưa ảnh lên đã chạy được | CHƯA THỬ |
+
+## Chỗ đặt link
+Link sản phẩm để ở **bình luận đầu tiên**, Vy ghim lên. Thân bài ghi "Link Vy để ở bình luận đầu tiên".
+- Vì sao: báo chuyên ngành đưa tin Facebook đang giới hạn 2 bài có link mỗi tháng với trang chuyên nghiệp không trả phí, còn bình luận thì không giới hạn ([Social Media Examiner, 05/02/2026](https://www.socialmediaexaminer.com/what-facebooks-new-link-rules-mean-for-your-2026-strategy/)). Đây không phải tài liệu của Meta, và chưa kiểm trên trang của Vy.
+- Về luật: trong các điều đã đọc (Luật Quảng cáo sửa đổi 75/2025 Điều 23, Nghị định 342/2025 Điều 4) không thấy quy định link phải nằm ở đâu. Điều phải có là dấu hiệu nhận ra bài quảng cáo, đủ thông tin mỹ phẩm, và trang mà link dẫn tới cũng phải đúng luật. Đây không phải tư vấn pháp lý.
+
+## Cổng chọn sản phẩm
+Bốn điều đều đạt mới viết:
+1. Còn bán, còn hàng ở cửa hàng số 16. Ghi link, giá và ngày xem.
+2. Mỹ phẩm: phiếu công bố còn hạn (phiếu ghi giá trị 5 năm từ ngày cấp) và đúng tên sản phẩm đang bán. Chưa thấy phiếu còn hạn thì không viết.
+3. Công dụng định viết có trong phiếu công bố hoặc giấy tờ sản phẩm. Trang web nói quá phiếu thì theo phiếu, và báo Vy để sửa trang.
+4. Có ảnh thật phù hợp.
+
+Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md` trong thư mục "Trợ lý Bán Hàng STVW (bản backup)" trên Drive dự án. Không chép vào repo này vì repo công khai.
+
+## Nguồn sự thật
+- Giá, tình trạng hàng: trang cửa hàng số 16 của Vy, https://sieuthivietwise.vn/16/cham-soc-da-mat.html
+- Công dụng, đơn vị công bố: phiếu công bố trong hồ sơ sản phẩm của siêu thị (repo siêu thị, chỉ đọc).
+- Câu chuyện Siêu thị Vietwise: kho tài liệu STVW trên Drive (thư mục Vy đã cho phép) và fanpage https://www.facebook.com/sieuthivietwise (tham khảo, không chép bài).
+- Chuyện của Vy: `ho-so/`, bài tạp chí Sống Có Hiếu số 02, và lời Vy kể. Không có thì hỏi, không tự nghĩ ra.
+
+## Ảnh
+- Nguồn đang được phép: thư mục ảnh "VY PHẠM - GDKD Siêu Thị Vietwise". Thư mục khác phải hỏi Vy từng lần.
+- Kiểu `phu`: ảnh dọc có khoảng trống phía trên, chữ nằm ở khoảng trống đó. Kiểu `khung`: ảnh ở trên, chữ ở dưới.
+- Chỉ cắt khung và thêm chữ. Không chỉnh mặt, da, dáng người. Chữ không đè lên mặt.
+- Không ghép Vy với sản phẩm mà Vy không chụp cùng.
+- Repo công khai nên không đẩy ảnh lên đây, ảnh nằm ở Drive và máy Vy.
+
+## Dòng công khai (chờ Vy duyệt câu chữ)
+- Dưới tiêu đề: "(Bài có giới thiệu sản phẩm Vy đang kinh doanh)"
+- Cuối bài, sản phẩm Viba: "Vy là Giám đốc Kinh doanh Siêu thị Vietwise, cũng là nhà cung cấp Viba cho siêu thị."
+- Cuối bài, sản phẩm khác: "Vy là Giám đốc Kinh doanh Siêu thị Vietwise."
+
+## Bảng soát từng bài
+- Đúng giọng, đúng cách gọi người đọc.
+- Mọi con số, giá, công dụng có trong nguồn sự thật; ghi nguồn ở phần ghi chú.
+- Câu mở, ảnh, thân bài cùng một ý.
+- Có dòng báo bài giới thiệu sản phẩm ngay dưới tiêu đề, và dòng nói rõ vai trò của Vy ở cuối bài. Hai dòng này nằm trong thân bài, không đẩy xuống bình luận.
+- Mỹ phẩm: đủ tên sản phẩm, công dụng đúng chữ trong phiếu công bố, tên và địa chỉ đơn vị công bố, lưu ý khi dùng.
+- Cảm nhận chỉ là của Vy và Vy đã xác nhận. Vy chưa xác nhận thì ghi câu hỏi vào ghi chú.
+- Có chữ bình luận đầu tiên, link đúng cửa hàng số 16 (địa chỉ có `/16/`).
+- Đủ kết bài. Không trùng ý với bài liền trước.
+- Không có điều trong danh sách không được viết: theo `nao-bo/dieu-khong-lam.md`. Thêm cho bài bán hàng: không nói mỹ phẩm như thuốc (trị, chữa, đặc trị, hết mụn), không "tốt nhất", "an toàn tuyệt đối", không khan hiếm giả, không dùng hình hay lời bác sĩ, không đưa giá nhập hay chiết khấu nội bộ ra ngoài
+
+## Chủ dự án hay chỉnh thế nào
+(Ghi sau mỗi lần Vy sửa bài: ngày, câu nháp, câu đã sửa, điều rút ra.)
