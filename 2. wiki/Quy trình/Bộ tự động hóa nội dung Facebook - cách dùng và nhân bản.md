@@ -21,12 +21,21 @@ Hai loại "đồ nghề":
 | tre-dang-bai-facebook | Skill | `.claude/skills/tre-dang-bai-facebook/` | Hẹn giờ trên Facebook các bài ĐÃ DUYỆT | Máy Vy, cần Claude trong Chrome |
 | tre-bao-cao-tuan | Skill | `.claude/skills/tre-bao-cao-tuan/` | Báo cáo 5 dòng + 1 điều chỉnh từ ảnh số liệu Vy gửi | Bất kỳ phiên Claude nào |
 | tuong-tac-facebook | Skill (có từ 06/10) | `.claude/skills/tuong-tac-facebook/` | Quét và trả lời bình luận | Máy Vy, cần Claude trong Chrome |
+| tre-audit | Skill + agent (24/12) | `.claude/skills/tre-audit/` (SKILL.md + bang-tieu-chi.md) và `.claude/agents/tre-audit.md` | Chấm độc lập lô bài và cả quy trình, ghi sổ audit, đề xuất cải tiến chờ Vy chọn | Đám mây (lịch thứ Bảy) hoặc bất kỳ phiên Claude nào |
+| TRE - audit độc lập thứ Bảy | Lịch chạy | Dự án TRE cùng Vy | 09:41 thứ Bảy gọi skill trên, trước khi Vy duyệt lô | Đám mây |
 
 ## Vòng một tuần
 1. Thứ Sáu sáng: lịch chạy gọi `tre-lo-bai-tuan`, lô bài vào Drive (TRE › 4. TRE - claude › Facebook cá nhân - Lô bài TRE hằng tuần).
 2. Vy đọc, sửa, đổi `Trạng thái: CHỜ DUYỆT` thành `Trạng thái: ĐÃ DUYỆT` ở từng bài, trước thứ Bảy 12:00.
 3. Vy mở Claude trên máy có Chrome, nói "hẹn giờ lô bài". Skill `tre-dang-bai-facebook` hẹn giờ từng bài bằng tính năng của Facebook.
 4. Facebook tự đăng đúng giờ. Reel Vy tự đăng.
+
+## Audit và cải tiến liên tục (thêm 24/12/2026)
+- Ba vai tách nhau: agent `tre-audit` chấm, Vy quyết, Trợ lý TRE sửa. Agent audit không sửa gì.
+- Thước đo là `bang-tieu-chi.md`, 6 nhóm: an toàn và sự thật; đúng ý Vy; lịch và duyệt; máy chạy; người đọc và khách; đo và học.
+- Vy trả lời "sửa 1, 3" hoặc "bỏ 2". Lần audit sau kiểm lại rồi mới đóng lỗi. Mỗi tuần chỉ đổi một thứ trong quy trình.
+- Sổ audit và bản audit để ở kho tệp của dự án, không để trong repo công khai.
+- Tắt: tạm dừng lịch chạy thứ Bảy.
 
 ## Bật / tắt
 - Tắt cả bộ soạn: trong `tre-lo-bai-tuan/cau-hinh.md` sửa Trạng thái thành TẮT, hoặc tạm dừng lịch chạy trong dự án.
