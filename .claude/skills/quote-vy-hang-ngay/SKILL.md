@@ -34,6 +34,8 @@ Vy yêu cầu (23/10/2026): dữ liệu quote phải được lưu ngược lạ
 
 ## Giọng Vy (rút từ kho quote và wiki — cập nhật khi có thêm dữ liệu)
 
+Đọc `nhan-hieu/giong-van.md` và `nhan-hieu/tu-ngu.md` trước; phần dưới chỉ thêm cho quote.
+
 - **Cấu trúc hay gặp:** "Khi [hành động bên trong của mình] thì [kết quả tốt đẹp] dần hiện rõ / đến" — điều kiện → hệ quả, nhẹ nhàng, không ép buộc.
 - **Từ khoá quen thuộc:** sắp xếp lại ưu tiên, thịnh vượng, bình an, giá trị thật, hiện diện, đúng môi trường, gieo hạt, thuận dòng – thong dong – đong đầy.
 - **Tính chất:** một câu duy nhất (10–25 chữ), động từ nhẹ như "dần", "hiện rõ", "nở ra", "trở về"; nói về việc bên trong người đọc trước, bên ngoài sau.

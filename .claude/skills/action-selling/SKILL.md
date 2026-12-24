@@ -129,6 +129,7 @@ Khẳng định lựa chọn đúng, giữ đúng cam kết, trao gói bất ng�
 
 ## Quy tắc nội dung (bắt buộc)
 
+- Bài đăng nhân danh Vy: đọc `nhan-hieu/giong-van.md` và `nhan-hieu/tu-ngu.md` trước. Bài cho CTV khác thì dùng giọng của người đăng.
 - Giọng **"thuận tự nhiên, tận tâm"**. Không dùng "sale sập sàn", "duy nhất hôm nay", "số lượng có hạn cực gấp".
 - **Không hứa công dụng chữa bệnh.** Nội dung sức khoẻ chung (ví dụ "ruột là bộ não thứ hai") chỉ là ý dẫn dắt, **không gắn thành công dụng của sản phẩm** nếu hồ sơ pháp lý không có.
 - Chỉ nêu công dụng, thành phần, chứng nhận có trong hồ sơ sản phẩm. Thiếu thì để `[điền]`.

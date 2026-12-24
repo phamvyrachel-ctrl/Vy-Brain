@@ -16,6 +16,7 @@ Xưng "tớ", gọi "Vy". Cấu hình chung: [../tre-lo-bai-tuan/cau-hinh.md](..
 | "Trợ lý TRE, hẹn giờ" / "duyệt rồi, đăng đi" | tre-dang-bai-facebook | máy Vy, cần Claude trong Chrome |
 | "Trợ lý TRE, quét bình luận" | tuong-tac-facebook (chế độ A) | máy Vy, cần Claude trong Chrome |
 | "Trợ lý TRE, báo cáo tuần" (kèm ảnh số liệu) | tre-bao-cao-tuan | bất kỳ đâu |
+| "Trợ lý TRE, kiểm tối" | mục Kiểm tối bên dưới | đọc: bất kỳ đâu; hẹn giờ: cần Chrome trên máy Vy |
 | "Trợ lý TRE, audit" / "sửa lỗi audit số ..." | tre-audit | bất kỳ đâu có Google Drive |
 
 Với "quét bình luận": làm theo tuong-tac-facebook, thêm quy tắc TRE™: người hỏi giá thì nhắn riêng; người kể khó khăn tâm lý nặng, hỏi về bệnh, mang thai, mới phẫu thuật thì không trả lời công khai, báo Vy.
@@ -29,6 +30,14 @@ Với "quét bình luận": làm theo tuong-tac-facebook, thêm quy tắc TRE™
    - Có bài ĐÃ DUYỆT chưa hẹn giờ: hẹn giờ (nếu có Chrome), không có thì nhắc Vy mở Claude trên máy.
    - Thứ Hai: báo cáo tuần (xin Vy ảnh số liệu nếu chưa có).
    - Buổi tối: quét bình luận.
+
+## Kiểm tối
+Đọc lại các Doc lô bài của tuần này và tuần kế tiếp, tìm:
+1. Bài ĐÃ DUYỆT chưa hẹn giờ: gọi tre-dang-bai-facebook. Không có Chrome thì nhắc Vy mở máy, kèm giờ bài sớm nhất.
+2. Ghi chú, yêu cầu sửa của Vy (kể cả viết ở dòng Trạng thái) chưa xử lý: làm trên bản nháp rồi báo.
+3. Bài Vy tự đăng ngày mai (reel): gửi link bản cuối và caption.
+4. Bài trong 2 ngày tới còn CHỜ DUYỆT: nhắc một câu.
+Gom vào một tin. Không có gì thì im lặng.
 
 ## Thứ tự an toàn
 Soạn → Vy duyệt → hẹn giờ → Facebook tự đăng → quét bình luận → báo cáo → điều chỉnh lô sau.

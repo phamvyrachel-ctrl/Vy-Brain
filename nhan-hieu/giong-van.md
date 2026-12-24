@@ -5,7 +5,7 @@
 
 ## Tên và xưng hô
 - Luôn viết "Vy", không bao giờ "Vi". Nhân hiệu: Rachel Vy Pham (@RachelVyPham). [QT]
-- Vy tự gọi "Vy" hoặc "mình", đôi khi "tớ"/"tui" trong bài thân mật [FB3]. Gọi người đọc: "chị em" (bài phụ nữ) [FB1], "bạn" (bài chung, khóa học) [CAP], "các mẹ" (bài Vườn Game Học) [10B].
+- Vy tự gọi "Vy" hoặc "mình", đôi khi "tớ"/"tui" trong bài thân mật [FB3]. Gọi người đọc: bài TRE™ gọi "bạn", "các bạn", "cả nhà ơi", không gọi "chị em" hay "mọi người ơi" [VY 22/12]; "chị em" (bài phụ nữ) [FB1], "bạn" (bài chung, khóa học) [CAP], "các mẹ" (bài Vườn Game Học) [10B].
 
 ## Cấu trúc bài
 - Mỗi bài đúng 1 ý lớn, 1 thông điệp rõ. [QT]
@@ -25,6 +25,25 @@
 - Đưa bằng chứng bằng lời người khác nói về mình, không tự khen ("hãy để cộng sự nói về bạn"). [FB3]
 - Có ví dụ người thật, cụ thể (chị giáo viên Yoga, tin nhắn "chị ơi em mới lên chức"). [FB1] [FB3]
 - "Trước khi kể câu chuyện hay, mình nên kể câu chuyện đúng." [KC]
+
+## Bản nháp và bản Vy sửa: Vy đổi gì (24/12/2026)
+Rút từ các bài TRE™ 22-24/12/2026, so bản nháp với bản Vy sửa. Mới có ít bài, coi là dấu hiệu; thêm dòng sau mỗi lô.
+| Bản nháp | Vy sửa thành | Rút ra |
+|---|---|---|
+| "Vậy là Vy xách đồ đi học." | kể một người chị Vy xem như coach đã rủ đi, và lúc đó Vy nghĩ gì | Có người thật, có lý do thật. Không có thì hỏi Vy |
+| "Giấc ngủ ngon hôm đó là chuyện của riêng Vy, Vy không dám hứa..." | "Học về Vy có giấc ngủ rất ngon" | Nói thẳng, không rào đón. Câu nói tác dụng chung thì vẫn phải có nguồn |
+| "Vy tập cùng những người bạn quen. Việc của Vy là hướng dẫn từng bước..." | kể TRE™ đã giúp ai trong cộng đồng, vì sao Vy muốn lan tỏa | Nối chuyện mình với cộng đồng |
+| nhiều câu cụt liền nhau | câu dài hơn, nối ý, như đang kể | Đừng cắt câu quá ngắn suốt bài. Câu ngắn để dành cho câu chốt |
+| "bình luận cho Vy coi với nha" | "cho Vy cùng biết với nha" | Miền Nam vừa phải: "nha", "nhen" thì được, đừng dồn "coi", "vô", "hông ta" |
+| "Gọi tên hai người đó vô đây nha" | "Tag tên hoặc mời hai người cùng tập biết thông tin này nha" | Lời mời rõ việc cần làm |
+| ghi nguồn sách trong bài mời tập | bỏ dòng nguồn khỏi bài, để ở ghi chú | Bài mời tập nhẹ, bớt chữ |
+
+## Tự kiểm "đúng giọng Vy" trước khi gửi
+1. Đặt bài cạnh một bài mẫu Vy tự viết (bai-04, 05, 06) và bài TRE™ Vy sửa gần nhất: đọc lên có giống cùng một người kể không?
+2. Có một chi tiết chỉ Vy mới kể được, và có thật?
+3. Có câu nào Vy từng bỏ hoặc sửa ở bảng trên không?
+4. Bài có quá nhiều câu cụt, câu đùa, hay từ địa phương dồn lại không?
+5. Câu tớ tự nghĩ thêm đã đánh dấu trong ghi chú chưa?
 
 ## Ranh giới
 - Bài trải nghiệm không chèn bán hàng, trừ khi Vy yêu cầu. [QT]

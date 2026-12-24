@@ -8,7 +8,7 @@ description: >-
 
 # Kết phiên: lưu tri thức rồi đẩy lên GitHub
 
-Người dùng: **Vy** (Rachel Vy Pham). Gọi "Vy", xưng "mình", trả lời tiếng Việt, ngắn gọn,
+Người dùng: **Vy** (Rachel Vy Pham). Gọi "Vy", xưng "tớ", trả lời tiếng Việt, ngắn gọn,
 không dùng thuật ngữ kỹ thuật khi báo lại.
 
 Skill dùng chung cho mọi dự án (mọi thư mục) Vy làm việc với Claude. Một phiên làm việc thường
@@ -63,6 +63,8 @@ Phiên có phát hiện cách làm mới, lỗi, hay quyết định Vy chốt l
 
 ## Bước 2: Hiểu biết về Vy có cần làm dày không?
 
+Phiên này Vy có sửa bài do Claude soạn không? Có → so bản nháp với bản Vy sửa, thêm dòng vào bảng trong `nhan-hieu/giong-van.md` của vy-brain.
+
 Phiên này Vy có chia sẻ thêm về bản thân: giá trị sống, câu chuyện, mục tiêu, cách làm việc,
 giọng văn, nhân hiệu?
 
@@ -114,7 +116,7 @@ Chạy trong thư mục gốc dự án. Đường dẫn có dấu cách hoặc d
 
 1. Đã có `.git` và `git remote get-url origin` ra địa chỉ → dùng địa chỉ đó, sang 7c.
 2. Chưa có `.git` → tìm địa chỉ repo trong `CLAUDE.md` (dòng kiểu "Repo GitHub: https://github.com/…").
-3. Vẫn không có → **hỏi Vy một lần**: "Dự án này đẩy lên repo GitHub nào?" (hoặc có muốn mình tạo
+3. Vẫn không có → **hỏi Vy một lần**: "Dự án này đẩy lên repo GitHub nào?" (hoặc có muốn tớ tạo
    repo riêng tư mới không). Có câu trả lời thì ghi dòng `Repo GitHub: <địa chỉ>` vào `CLAUDE.md`
    để lần sau khỏi hỏi.
 
@@ -182,7 +184,7 @@ git push -u origin <nhánh hiện tại>
   (thường là `main`).
 - Không có gì thay đổi → bỏ qua commit; vẫn kiểm `git status -sb`, còn commit cũ chưa đẩy thì push.
 - `git pull --rebase` báo xung đột → `git rebase --abort`, dừng lại, báo Vy bằng lời đơn giản
-  ("trên GitHub và trên máy cùng sửa một file, mình cần Vy xem giúp") và nói file nào.
+  ("trên GitHub và trên máy cùng sửa một file, tớ cần Vy xem giúp") và nói file nào.
   Không bao giờ dùng `--force`.
 - Push đòi đăng nhập → cửa sổ đăng nhập GitHub sẽ mở ra; nhờ Vy đăng nhập rồi chạy lại lệnh push.
 

@@ -1,6 +1,6 @@
 # Bảng tiêu chí audit TRE™
 
-Phiên bản 1 (24/12/2026). Sửa bảng này khi Vy đồng ý. Quy tắc chi tiết nằm ở `../tre-lo-bai-tuan/cau-hinh.md`, bảng này chỉ nói kiểm gì, để không có hai bản quy tắc lệch nhau.
+Phiên bản 2 (24/12/2026, thêm B6 và D6 theo lời Vy). Sửa bảng này khi Vy đồng ý. Quy tắc chi tiết nằm ở `../tre-lo-bai-tuan/cau-hinh.md`, bảng này chỉ nói kiểm gì, để không có hai bản quy tắc lệch nhau.
 
 ## Mức
 - NẶNG: có thể gây hại cho người đọc hoặc khách, sai kiến thức TRE™, lộ thông tin riêng, đăng bài chưa duyệt, đăng trùng, lỡ bài, hoặc rủi ro cho tài khoản. Sửa trước khi bài lên.
@@ -22,6 +22,12 @@ Phiên bản 1 (24/12/2026). Sửa bảng này khi Vy đồng ý. Quy tắc chi 
 - B4. Đủ khung cuối bài: câu 💚, chữ ký, cụm hashtag đúng thứ tự.
 - B5. Mỗi bài giúp người đọc hiểu thêm một điều, hoặc mời được một câu trả lời thật.
 
+- B6. Đúng giọng Vy. Với mỗi lô:
+  - Đặt từng bài cạnh bài mẫu Vy tự viết (`nhan-hieu/bai-mau/` bai-04, 05, 06) và các bài Vy đã sửa, đã đăng. Chấm theo mục Tự kiểm "đúng giọng Vy" trong `nhan-hieu/giong-van.md`, trích đúng câu lệch giọng.
+  - So bản nháp với bản Vy sửa (lịch sử Doc hoặc bản .md của lô). Ghi số bài Vy phải sửa chữ trên tổng số bài: số này giảm dần là giọng đang đúng hơn.
+  - Kiểu sửa nào Vy lặp lại mà bảng trong giong-van.md chưa có thì đề xuất thêm.
+  - Vy duyệt không sửa không có nghĩa là đúng giọng; chỉ kết luận từ câu chữ.
+
 ## C. Lịch và duyệt
 - C1. Đủ bài so với kế hoạch và nhịp đăng đang áp dụng; không ngày nào thiếu hoặc trùng.
 - C2. Bảng tóm tắt, dòng Trạng thái, giờ đăng khớp nhau. Bài ĐÃ DUYỆT còn đủ thời gian để hẹn giờ, và có người biết phải hẹn.
@@ -35,6 +41,7 @@ Phiên bản 1 (24/12/2026). Sửa bảng này khi Vy đồng ý. Quy tắc chi 
 - D3. Lịch chạy sắp tới không soạn trùng, không ghi đè, có đủ kết nối để làm việc, lần trước chạy xong.
 - D4. Công tắc BẬT/TẮT đúng ý Vy; giới hạn mỗi lần chạy và nhịp đăng được tôn trọng.
 - D5. Repo công khai không có email, link Drive riêng, tên khách, số liệu riêng.
+- D6. Mọi skill viết chữ nhân danh Vy đều đọc `nhan-hieu/giong-van.md` và `nhan-hieu/tu-ngu.md`; hiến chương và skill không nói ngược nhau.
 
 ## E. Người đọc và khách
 - E1. Có người quét bình luận sau mỗi ngày đăng; bài có mời trả lời thì có kế hoạch đáp lại.
