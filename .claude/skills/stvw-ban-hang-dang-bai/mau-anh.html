@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mẫu ảnh bài bán hàng STVW trên trang của Vy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=block">
+<style>
+  :root { --navy: #004369; --cam: #F28C38; --vang: #C8A45C; --kem: #F4EFE6; --xanh: #4F6F63; }
+  * { margin: 0; box-sizing: border-box; }
+  body { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: var(--kem); }
+  #anh { position: absolute; left: 0; top: 0; width: 1080px; object-fit: cover; }
+  #chu { position: absolute; }
+  #cau { font: 600 76px/1.1 'Cormorant Garamond'; white-space: pre-line; font-variant-numeric: lining-nums; }
+  #cau em { font-style: italic; color: var(--cam); }
+  #nhan { font: 600 27px/1.4 'Be Vietnam Pro'; }
+
+  /* phu: ảnh phủ kín, chữ nằm ở khoảng trống phía trên đầu */
+  .phu #anh { height: 1350px; }
+  .phu #chu { left: 70px; right: 70px; top: 28px; text-align: center; }
+  .phu #cau { color: var(--kem); font-size: 68px; line-height: 1.06; }
+  .phu #nhan { color: #E6D3A3; margin-bottom: 4px; }
+
+  /* khung: ảnh ở trên, chữ ở dưới */
+  .khung #anh { height: 860px; border-bottom: 5px solid var(--vang); }
+  .khung #chu { left: 80px; right: 80px; top: 910px; }
+  .khung #cau { color: var(--navy); font-size: 84px; }
+  .khung #nhan { color: var(--xanh); margin-bottom: 12px; }
+  .khung #ten { position: absolute; left: 80px; bottom: 58px; font: italic 600 42px/1.2 'Cormorant Garamond'; color: var(--navy); }
+  .phu #ten { display: none; }
+</style>
+</head>
+<body>
+<img id="anh" alt="">
+<div id="chu"><div id="nhan"></div><div id="cau"></div></div>
+<div id="ten">Rachel Vy Pham</div>
+<script>
+  // Tham số: kieu = phu | khung; nhan = dòng nhỏ; cau = câu chính, *chữ nhấn*, | = xuống dòng; anh; vitri = phần ảnh giữ lại
+  const thamSo = new URLSearchParams(location.search);
+  document.body.className = thamSo.get('kieu');
+  document.getElementById('nhan').textContent = thamSo.get('nhan');
+  const anh = document.getElementById('anh');
+  anh.src = thamSo.get('anh');
+  anh.style.objectPosition = thamSo.get('vitri');
+  const cau = document.getElementById('cau');
+  thamSo.get('cau').replaceAll('|', '\n').split('*').forEach((doan, i) => {
+    const nut = document.createElement(i % 2 ? 'em' : 'span');
+    nut.textContent = doan;
+    cau.append(nut);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+// Dựng ảnh bài bán hàng từ mau-anh.html, khổ 1080x1350.
+// Cách dùng: node dung-anh.js <tep-ra.png> <phu|khung> <anh-that.jpg> "<dòng nhỏ>" "<câu chính, *chữ nhấn*, | để xuống dòng>" ["vị trí cắt, ví dụ 50% 30%"]
+const path = require('path');
+const { pathToFileURL } = require('url');
+const { chromium } = require('playwright');
+
+(async () => {
+  const [tepRa, kieu, anh, nhan, cau, vitri = '50% 50%'] = process.argv.slice(2);
+  if (!cau || !['phu', 'khung'].includes(kieu)) throw new Error('Thiếu tham số, xem cách dùng ở đầu tệp');
+  const url = pathToFileURL(path.join(__dirname, 'mau-anh.html'));
+  url.search = new URLSearchParams({ kieu, nhan, cau, vitri, anh: pathToFileURL(path.resolve(anh)).href });
+
+  const trinhDuyet = await chromium.launch();
+  try {
+    const trang = await trinhDuyet.newPage({ viewport: { width: 1080, height: 1350 } });
+    await trang.goto(url.href, { waitUntil: 'networkidle' });
+    const loi = await trang.evaluate(async (kieu) => {
+      await document.fonts.ready;
+      if (!document.getElementById('anh').naturalWidth) return 'Không mở được ảnh thật';
+      const phong = [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family);
+      if (new Set(phong).size < 2) return 'Chưa tải được phông chữ';
+      const day = document.getElementById('chu').getBoundingClientRect().bottom;
+      return day > (kieu === 'phu' ? 230 : 1230) ? 'Câu chính quá dài' : '';
+    }, kieu);
+    if (loi) throw new Error(loi);
+    await trang.screenshot({ path: tepRa });
+  } finally {
+    await trinhDuyet.close();
+  }
+})().catch((loi) => {
+  console.error(loi.message);
+  process.exit(1);
+});
