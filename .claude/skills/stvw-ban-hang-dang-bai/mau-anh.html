@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Mẫu ảnh bài bán hàng STVW trên trang của Vy</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=block">
 <style>
   :root { --navy: #004369; --cam: #F28C38; --vang: #C8A45C; --kem: #F4EFE6; --xanh: #4F6F63; }
   * { margin: 0; box-sizing: border-box; }
@@ -28,6 +28,12 @@
   .khung #ten { position: absolute; left: 80px; bottom: 58px; font: italic 600 42px/1.2 'Cormorant Garamond'; color: var(--navy); }
   .phu #ten { display: none; }
 
+  /* khung cao: thêm vào khung khi cần chỗ cho cả đầu lẫn món đang cầm */
+  .khung.cao #anh { height: 1060px; }
+  .khung.cao #chu { top: 1080px; }
+  .khung.cao #cau { font-size: 70px; }
+  .khung.cao #ten { left: auto; right: 80px; bottom: 28px; font-size: 36px; }
+
   /* the: thẻ chữ không có ảnh. xanh = nền xanh đậm cho VƯỜN GAME HỌC, kem = nền kem cho bài kể chuyện */
   .the #anh { display: none; }
   .the #chu { left: 100px; right: 100px; top: 50%; transform: translateY(-54%); }
@@ -38,14 +44,34 @@
   .the.xanh { background: var(--navy); border-color: var(--kem); }
   .the.xanh #cau, .the.xanh #ten { color: var(--kem); }
   .the.xanh #nhan { color: #E6D3A3; }
+
+  /* noi: mẫu nổi. Nền navy, chữ đậm ở trên, ảnh trong khung kem có viền cam lệch */
+  .noi { background: var(--navy); }
+  .noi #nen { position: absolute; left: 94px; top: 384px; width: 942px; height: 920px; background: var(--cam); border-radius: 40px; }
+  .noi #anh { left: 56px; top: 350px; width: 948px; height: 924px; border: 10px solid var(--kem); border-radius: 40px; }
+  .noi #chu { left: 64px; right: 64px; top: 56px; }
+  .noi #nhan { display: inline-block; font-size: 29px; font-weight: 700; line-height: 1; color: var(--navy); background: var(--cam); padding: 18px 30px; border-radius: 50px; text-transform: uppercase; margin-bottom: 22px; }
+  .noi #cau { font: 800 68px/1.18 'Be Vietnam Pro'; letter-spacing: -1.5px; color: #fff; }
+  .noi #cau em { font-style: normal; }
+  .noi #ten { position: absolute; right: 64px; top: 76px; font: italic 600 42px/1 'Cormorant Garamond'; color: #E6D3A3; }
+
+  /* noi the: thẻ chữ cùng kiểu, không có ảnh. Chữ navy trên thẻ kem, viền cam lệch */
+  .noi.the { border: 0; box-shadow: none; }
+  .noi.the #nen { top: 214px; height: 1090px; }
+  .noi.the #chu { left: 56px; right: auto; width: 948px; top: 180px; height: 1094px; transform: none; background: var(--kem); border-radius: 40px; padding: 0 76px; display: flex; align-items: center; }
+  .noi.the #nhan { position: absolute; left: 8px; top: -124px; margin: 0; }
+  .noi.the #cau { font-size: 80px; line-height: 1.24; color: var(--navy); }
+  .noi.the #cau em { color: #C85A0A; }
+  .noi.the #ten { left: auto; bottom: auto; }
 </style>
 </head>
 <body>
+<div id="nen"></div>
 <img id="anh" alt="">
 <div id="chu"><div id="nhan"></div><div id="cau"></div></div>
 <div id="ten">Rachel Vy Pham</div>
 <script>
-  // Tham số: kieu = phu | khung | the kem | the xanh; nhan = dòng nhỏ; cau = câu chính, *chữ nhấn*, | = xuống dòng; anh; vitri = phần ảnh giữ lại
+  // Tham số: kieu = phu | khung | khung cao | the kem | the xanh | noi | noi the; nhan = dòng nhỏ; cau = câu chính, *chữ nhấn*, | = xuống dòng; anh; vitri = phần ảnh giữ lại
   const thamSo = new URLSearchParams(location.search);
   document.body.className = thamSo.get('kieu');
   document.getElementById('nhan').textContent = thamSo.get('nhan');
