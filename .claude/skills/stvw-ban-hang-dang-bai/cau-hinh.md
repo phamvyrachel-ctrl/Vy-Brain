@@ -132,7 +132,9 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Kiểu `phu`: ảnh dọc có khoảng trống tối màu phía trên, chữ nằm ở đó; nền sáng thì chữ khó đọc, dùng `khung`. Kiểu `khung`: ảnh ở trên, chữ ở dưới. Kiểu `the kem` (bài kể chuyện) và `the xanh` (VƯỜN GAME HỌC): thẻ chữ, dùng khi không có ảnh thật hợp.
 - Chỉ cắt khung và thêm chữ. Không chỉnh mặt, da, dáng người. Chữ không đè lên mặt.
 - **Luôn chừa khoảng trống phía trên đầu, không cắt vào tóc hay đầu (Vy dặn 25/12/2026).** Chỉnh "vị trí cắt" rồi nhìn lại từng ảnh có người trước khi đưa vào bản duyệt. Ảnh dài mà cần thấy cả món đang cầm thì dùng `khung cao` hoặc `noi`.
-- **Ảnh phải nổi, không nhạt, không chìm (Vy dặn 25/12/2026).** Dùng màu nhân hiệu với tương phản mạnh: navy, cam, kem; chữ đậm. Kiểu `noi` và `noi the` làm theo hướng này, đang CHỜ VY CHỌN trong 3 mẫu; Vy chọn mẫu nào thì ghi lại ở đây.
+- **Ảnh phải nổi, không nhạt, không chìm (Vy dặn 25/12/2026).** Dùng màu nhân hiệu với tương phản mạnh: navy, cam, kem; chữ đậm. **Vy đã chọn mẫu A, kiểu `noi`** (nền navy, chữ ở trên, ảnh trong khung kem viền cam lệch). Dùng `noi` cho mọi bài bán hàng, không dùng các kiểu cũ trừ khi Vy bảo.
+- **Không làm ảnh chỉ có chữ (Vy dặn 25/12/2026: "tối nghĩa quá, nhìn vào thiếu sự hình dung").** Bài nào cũng có ảnh thật hoặc hình vẽ minh họa đặt trong khung của kiểu `noi`. Không có ảnh thật hợp ý thì vẽ bằng `ve-minh-hoa.py` (xuất SVG, chụp thành PNG có phông Be Vietnam Pro, rồi đưa vào `dung-anh.js`). Người trong hình vẽ là nhân vật chung, không vẽ giống Vy hay người thật.
+- **Câu trên ảnh và câu mở bài phải "nghe là trúng tim đen ngay" (Vy dặn 25/12/2026).** Nói đúng một cảnh người đọc đang gặp hoặc một điều họ đang nghĩ mà chưa nói ra, bằng chữ hằng ngày. Che thân bài lại, chỉ nhìn ảnh 2 giây mà không hiểu bài nói gì thì viết lại. Ví dụ đạt: "Cấm chơi thì con khóc, cho chơi thì mẹ lo", "Con đi học cả ngày, mình chỉ hỏi mấy điểm". Ví dụ chưa đạt: "Mình rủ con học, học qua game" đứng một mình.
 - Không ghép Vy với sản phẩm mà Vy không chụp cùng.
 - Repo công khai nên không đẩy ảnh lên đây, ảnh nằm ở Drive. Ảnh nặng quá không tải được thì tìm bản nhẹ hơn trên Drive hoặc dùng ảnh khác.
 
@@ -164,5 +166,6 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 | 25/12/2026 | "Bạn ghé coi cho vui cũng được nhen" | "Bạn ghé coi trước, khi nào có món cần dùng thì nhớ tới Vy nhen" | Lời mời vẫn nhẹ, nhưng nói rõ khi cần thì nhớ tới Vy |
 | 25/12/2026 | "Vy là Giám đốc Kinh doanh Siêu thị Vietwise." | "Rachel Vy Pham, Co-founder & Đại diện Phát triển Kinh doanh Siêu thị Vietwise" | Dùng tên đầy đủ và chức danh này ở cuối bài |
 | 25/12/2026 | Hai dòng phiếu công bố và lưu ý khi dùng ở bài mặt nạ | Bỏ cả hai | Bài đăng không ghi giấy tờ, người mua hỏi mới gửi |
+| 25/12/2026 | Thẻ chỉ có chữ, câu nói bóng gió | Hình minh họa kèm câu đúng nỗi lòng | Lướt qua phải hình dung được liền |
 | 25/12/2026 | "Chị Nguyễn Ngân", người sáng lập Lá Mori | "Ngân Nguyễn" | Ngân nhỏ tuổi hơn Vy: gọi "Ngân" hoặc "Ngân Nguyễn", không gọi "chị" |
 | 25/12/2026 | Bài mặt nạ mở bằng cảnh mệt rồi vào sản phẩm ngay giữa bài | Vy muốn kể chuyện từ những ngày đầu làm Viba | Chuyện thật là chính, sản phẩm chỉ nhắc nhẹ ở cuối, có bài không bán gì |
