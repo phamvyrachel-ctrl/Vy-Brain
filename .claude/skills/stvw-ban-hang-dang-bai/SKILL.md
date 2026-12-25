@@ -20,7 +20,7 @@ Gọi tên mà không kèm việc: báo bảng ngắn gồm bài nào CHỜ DUY�
 ## 1. Soạn lô bài
 1. Tuần cần soạn tính từ thứ Hai đến hết Chủ nhật. Mở các bản duyệt đang có, liệt kê ngày đã có bài. Chỉ soạn ngày còn thiếu, không tạo bản thứ hai.
 2. Đọc giọng văn, mục "Chủ dự án hay chỉnh thế nào", và điều chỉnh trong báo cáo gần nhất.
-3. Chọn sản phẩm: làm đủ mục "Cổng chọn sản phẩm" trong cấu hình trước khi viết. Không qua cổng thì đổi sản phẩm khác.
+3. Chọn sản phẩm: mở các danh mục trong mục "Ưu tiên chọn sản phẩm" để lấy danh sách mới, rồi làm đủ mục "Cổng chọn sản phẩm" trong cấu hình trước khi viết. Không qua cổng thì đổi sản phẩm khác.
    Viết bài. Mỗi giá, con số, công dụng, câu chuyện phải có trong nguồn sự thật. Không có thì bỏ, hoặc để trống và hỏi trong ghi chú. Không bịa lời khách.
 4. Làm hoặc chọn ảnh. Câu mở, chữ trên ảnh và thân bài phải cùng một ý. Ảnh thấy rõ mặt người khác thì cần họ đồng ý.
 5. Soát TỪNG bài theo bảng soát trong cấu hình.

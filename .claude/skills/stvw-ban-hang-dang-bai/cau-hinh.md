@@ -29,6 +29,23 @@ Chỗ nào gắn link bán hàng (bình luận đầu tiên hay thân bài) thì
 ## Tag trang Siêu thị Vietwise
 Mọi bài liên quan Siêu thị Vietwise đều tag trang https://www.facebook.com/sieuthivietwise trong thân bài (Vy dặn 25/12/2026). Trong bản nháp viết `@Siêu thị Vietwise`, mặc định ở dòng tên và vai trò của Vy cuối bài. Tag một lần mỗi bài.
 
+## Ưu tiên chọn sản phẩm
+Vy dặn 25/12/2026. Mỗi lần soạn lô bài, mở lại các danh mục dưới đây ở cửa hàng số 16, vì tên và sản phẩm đổi theo tháng, theo dịp. Chọn theo thứ tự:
+1. Sản phẩm, set hợp với sự kiện, lễ, Tết gần nhất tính từ **ngày bài lên**, không phải ngày soạn.
+2. Set quà theo dịp (tháng 12 là "Set quà Noel 2026"): https://sieuthivietwise.vn/16/qua-tang-theo-dip.html
+3. Ưu đãi tháng hiện tại (tháng 12 là "Ưu đãi tháng 12 2026"): https://sieuthivietwise.vn/16/combo-set-qua-tang.html . Danh mục có nhiều trang, bấm "XEM THÊM" tới hết.
+4. Vườn Game-học: https://sieuthivietwise.vn/16/game.html
+5. Sản phẩm khác.
+
+- Ghi hạn của ưu đãi vào ghi chú. Ưu đãi hết hạn trước ngày bài lên thì không dùng. Các set Viba Giáng Sinh ghi áp dụng tới 30/12/2026 hoặc khi hết hàng.
+- Trong một tuần không để cả hai bài cùng một nhãn hàng, trừ khi Vy muốn.
+- Được ưu tiên vẫn phải qua đủ "Cổng chọn sản phẩm" bên dưới.
+
+## Cách ghi giá
+- **Mặt nạ Viba (Vy dặn 25/12/2026):** không bao giờ chỉ ghi giá 1 miếng. Luôn ghi cả hai: "79.000đ một miếng, combo 5 miếng 299.000đ".
+- Trước khi hẹn giờ, xem cửa hàng số 16 đã có combo 5 miếng chưa (ngày 25/12/2026 chưa có). Chưa có thì trong bài mời khách nhắn Vy để đặt combo. Có rồi thì gắn link combo.
+- Giá Vy vừa nói khác giá trên web thì theo Vy, và báo Vy chỗ lệch.
+
 ## Cổng chọn sản phẩm
 Bốn điều đều đạt mới viết:
 1. Còn bán, còn hàng ở cửa hàng số 16. Ghi link, giá và ngày xem.
@@ -65,6 +82,8 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Cảm nhận chỉ là của Vy và Vy đã xác nhận. Vy chưa xác nhận thì ghi câu hỏi vào ghi chú.
 - Có chữ bình luận đầu tiên, link đúng cửa hàng số 16 (địa chỉ có `/16/`), dưới link có nguyên văn dòng Vy dặn.
 - Có `@Siêu thị Vietwise` trong thân bài.
+- Bài có mặt nạ Viba: đủ giá 1 miếng và giá combo 5 miếng.
+- Ưu đãi, set theo dịp còn hạn vào ngày bài lên.
 - Đủ kết bài. Không trùng ý với bài liền trước.
 - Không có điều trong danh sách không được viết: theo `nao-bo/dieu-khong-lam.md`. Thêm cho bài bán hàng: không nói mỹ phẩm như thuốc (trị, chữa, đặc trị, hết mụn), không "tốt nhất", "an toàn tuyệt đối", không khan hiếm giả, không dùng hình hay lời bác sĩ, không đưa giá nhập hay chiết khấu nội bộ ra ngoài
 
