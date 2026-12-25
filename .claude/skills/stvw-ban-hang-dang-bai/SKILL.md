@@ -46,16 +46,18 @@ Trang chậm thì chờ và chụp lại, không bấm lặp. Video, reel: gửi
 Kênh không có tính năng lên lịch: gửi Vy chữ, ảnh, giờ; không tự bấm đăng.
 
 ### Bình luận đầu tiên có link
-Hẹn giờ bài không kèm được bình luận (chưa thử trên trang của Vy, kiểm ở lần hẹn thử). Nên với mỗi bài:
-1. Trước giờ đăng, gửi Vy đúng chữ bình luận đã duyệt để Vy dán và ghim ngay khi bài lên.
-2. Vy đã cho phép trợ lý dán thay thì chỉ dán đúng chữ đã duyệt, dưới đúng bài đó, một lần. Chưa cho phép thì chỉ nhắc.
-3. Tối đó kiểm: bài đã có bình luận link chưa, bấm link ra đúng sản phẩm ở cửa hàng số 16 chưa.
+Hẹn giờ bài không kèm được bình luận. Vy cho phép trợ lý dán và ghim (26/12/2026). Với mỗi bài:
+1. Vài phút sau giờ đăng, mở trang của Vy qua Chrome, tìm đúng bài theo câu mở đầu. Chưa có bài thì báo Vy, không tự đăng bù.
+2. Bài chưa có bình luận link thì dán đúng nguyên văn chữ đã duyệt, một lần, rồi ghim. Không ghim được thì báo Vy.
+3. Kiểm lại: bình luận hiện dưới đúng bài, link có `/16/` hoặc đúng trang học thử.
+4. Không có Chrome, trang bắt đăng nhập hay có cảnh báo: dừng, gửi Vy chữ bình luận để tự dán.
 
 ## 3. Kiểm mỗi tối
 1. Ghi chú của Vy chưa xử lý, kể cả viết ngay ở dòng Trạng thái: sửa bản nháp rồi báo. Luôn làm bước này trước khi hẹn giờ.
 2. Bài ĐÃ DUYỆT chưa hẹn giờ: công tắc BẬT thì làm mục 2; không có Chrome thì nhắc Vy mở máy, kèm giờ của bài sớm nhất. Công tắc TẮT thì bỏ qua bước này.
 3. Bài ĐÃ HẸN GIỜ mà giờ đã qua: xem được trang thì xác nhận bài đã lên và ghi `ĐÃ ĐĂNG`; không xem được thì để nguyên.
 4. Bài trong 2 ngày tới còn CHỜ DUYỆT: nhắc một câu.
+5. Đọc bình luận mới dưới các bài bán hàng. Soạn sẵn câu trả lời theo giọng Vy, gửi Vy duyệt; Vy gật mới đăng. Chuyện sức khỏe, giá riêng, quan điểm của Vy thì để Vy tự trả lời.
 Gom vào một tin. Không có gì thì im lặng.
 
 ## 4. Báo cáo tuần
@@ -67,6 +69,6 @@ Gom vào một tin. Không có gì thì im lặng.
 
 ## Không bao giờ
 - Không đăng, hẹn giờ bài chưa ĐÃ DUYỆT. Không ghi ĐÃ DUYỆT thay Vy.
-- Không sửa, xóa, ẩn bài cũ. Không đổi cài đặt hay quyền riêng tư. Không đọc hay trả lời tin nhắn riêng. Không trả lời bình luận nếu Vy chưa cho phép.
+- Không sửa, xóa, ẩn bài cũ. Không đổi cài đặt hay quyền riêng tư. Không đọc hay trả lời tin nhắn riêng. Không trả lời bình luận nếu Vy chưa gật câu trả lời đó; riêng bình luận đầu tiên có link đã duyệt thì được dán và ghim.
 - Không gắn thẻ ai khác ngoài trang Siêu thị Vietwise (Vy dặn luôn tag, 25/12/2026), không đăng vào nhóm hay trang ngoài cấu hình.
 - Không ghi thông tin khách, email, link riêng vào nơi công khai.

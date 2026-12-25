@@ -2,7 +2,7 @@
 
 | Mục | Giá trị |
 |---|---|
-| Công tắc hẹn giờ | TẮT. Đã hẹn thử thành công 2 bài Vy duyệt ngày 25/12/2026. Mỗi lô chỉ hẹn bài Vy đã duyệt |
+| Công tắc hẹn giờ | BẬT cho lô 26/12/2026 đến 03/01/2027: đã hẹn đủ 27 bài (Vy nhắn "đăng hết" 26/12/2026). Lô sau chỉ hẹn bài Vy đã duyệt |
 | Chủ đề, người đọc, mục tiêu | Sản phẩm xanh, lành ở Siêu thị Vietwise và chuyện thật của Vy khi chọn, dùng, bán. Cho người thích đồ an toàn cho cả nhà, muốn mua nhanh mà vẫn yên tâm. Để người đọc bấm vào cửa hàng số 16 của Vy và nhắn hỏi Vy |
 | Kênh đăng | Facebook cá nhân của Vy https://www.facebook.com/vy.pham.311 |
 | Lịch đăng | 3 bài bán hàng mỗi ngày từ 26/12/2026 (Vy chốt 25/12/2026), ngoài bài TRE. Giờ Việt Nam: 07:00, 15:00, 18:00. Phải qua mục "Tránh trùng lịch TRE" |
@@ -18,7 +18,7 @@
 | Cách đưa ảnh lên đã chạy được | Xem mục "Cách hẹn giờ đã chạy được" |
 
 ## Chỗ đặt link
-Link sản phẩm để ở **bình luận đầu tiên**, Vy ghim lên. Thân bài ghi "Link Vy để ở bình luận đầu tiên".
+Link sản phẩm để ở **bình luận đầu tiên**, trợ lý dán và ghim khi bài lên (Vy cho phép 26/12/2026). Thân bài ghi "Link Vy để ở bình luận đầu tiên".
 - Vì sao: báo chuyên ngành đưa tin Facebook đang giới hạn 2 bài có link mỗi tháng với trang chuyên nghiệp không trả phí, còn bình luận thì không giới hạn ([Social Media Examiner, 05/02/2026](https://www.socialmediaexaminer.com/what-facebooks-new-link-rules-mean-for-your-2026-strategy/)). Đây không phải tài liệu của Meta, và chưa kiểm trên trang của Vy.
 - Về luật: trong các điều đã đọc (Luật Quảng cáo sửa đổi 75/2025 Điều 23, Nghị định 342/2025 Điều 4) không thấy quy định link phải nằm ở đâu. Điều phải có là dấu hiệu nhận ra bài quảng cáo, đủ thông tin mỹ phẩm, và trang mà link dẫn tới cũng phải đúng luật. Đây không phải tư vấn pháp lý.
 
@@ -107,7 +107,16 @@ Trước khi hẹn cả lô:
 - Mỗi bài: nhìn ảnh trong khung xem trước, đối chiếu chữ với bản duyệt, chọn đúng gợi ý trang Siêu thị Vietwise, kiểm ngày giờ. Nút phải ghi "Lên lịch đăng bài".
 - Ngày đăng phải bấm chọn trong ô lịch, gõ chữ vào ô ngày không ăn.
 
-Bình luận đầu tiên không hẹn giờ được: Vy dán và ghim khi bài lên.
+Lỗi đã gặp:
+- Gõ một mạch bài dài, Facebook có thể tự đổi chữ "Pham" ở chữ ký thành thẻ một nhóm lạ, hoặc nuốt dấu xuống dòng trước hashtag. Bài dài thì gõ làm vài đoạn, nghỉ vài giây trước chữ ký, rồi đối chiếu cả chữ lẫn số dòng trước khi lên lịch.
+- Từ tháng 1 trở đi phải bấm mũi tên chuyển tháng trong ô lịch; nút ghi dạng "3 Tháng 1, 2027 lúc 07:00".
+- Sửa bài đã hẹn: mở lịch, bấm ô bài, "Chỉnh sửa", sửa chữ, "Lưu". Giờ hẹn giữ nguyên. Chỉ sửa khi Vy đã nói rõ.
+
+## Bình luận: dán link, ghim, trả lời
+Vy cho phép 26/12/2026:
+- **Dán và ghim:** vài phút sau khi mỗi bài bán hàng của lô này lên (07:00, 15:00, 18:00), dán đúng nguyên văn bình luận đầu tiên đã duyệt rồi ghim. Mỗi bài một lần; bài đã có bình luận đó thì không dán nữa. Bài kể chuyện không có bình luận thì bỏ qua. Cần máy và Chrome của Vy đang mở; không làm được thì báo Vy, kèm chữ để Vy tự dán.
+- **Mỗi tối:** đọc bình luận mới dưới các bài bán hàng, soạn sẵn câu trả lời theo giọng Vy, gửi Vy một tin. **Vy gật mới đăng.** Chuyện sức khỏe, giá riêng, quan điểm của Vy: nêu ra để Vy tự trả lời. Không có bình luận mới thì không nhắn.
+- Nút ghim: CHƯA THỬ. Thử lần đầu xong thì ghi kết quả vào đây.
 
 ## Cách ghi giá
 - **Mặt nạ Viba (Vy dặn 25/12/2026):** không bao giờ chỉ ghi giá 1 miếng. Luôn ghi cả hai: "79.000đ một miếng, combo 5 miếng 299.000đ".
@@ -149,7 +158,8 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Repo công khai nên không đẩy ảnh lên đây, ảnh nằm ở Drive. Ảnh nặng quá không tải được thì tìm bản nhẹ hơn trên Drive hoặc dùng ảnh khác.
 
 ## Dòng công khai
-- Dưới tiêu đề: "(Bài có giới thiệu sản phẩm Vy đang kinh doanh)"
+- Bỏ hẳn dòng "(Bài có giới thiệu sản phẩm Vy đang kinh doanh)" dưới tiêu đề (Vy dặn 26/12/2026).
+- Thay bằng câu "Đây là sản phẩm Vy đang kinh doanh tại Siêu thị Vietwise." và chỉ xen kẽ ở vài bài, khoảng mỗi ngày một bài. Chọn bài bán rõ, có giá hoặc link; đặt ngay sau dòng giá. Bài kể chuyện không ghi.
 - Cuối bài, theo câu Vy tự sửa 25/12/2026: "Rachel Vy Pham, Co-founder & Đại diện Phát triển Kinh doanh @Siêu thị Vietwise"
 - Sản phẩm Viba thì thêm một câu: "Vy cũng là nhà cung cấp Viba cho siêu thị."
 
@@ -158,7 +168,7 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Giờ đăng không trùng bài TRE (đã xem lịch thật), ghi trong ghi chú đã xem ở đâu, ngày nào.
 - Mọi con số, giá, công dụng có trong nguồn sự thật; ghi nguồn ở phần ghi chú.
 - Câu mở, ảnh, thân bài cùng một ý.
-- Có dòng báo bài giới thiệu sản phẩm ngay dưới tiêu đề, và dòng nói rõ vai trò của Vy ở cuối bài. Hai dòng này nằm trong thân bài, không đẩy xuống bình luận.
+- Không còn dòng trong ngoặc dưới tiêu đề. Câu "Đây là sản phẩm Vy đang kinh doanh..." xen kẽ đúng mục "Dòng công khai". Bài bán hàng luôn có dòng chức danh của Vy ở cuối bài.
 - Mỹ phẩm: đủ tên sản phẩm, công dụng đúng chữ trong phiếu công bố. Số phiếu, tên và địa chỉ đơn vị công bố, câu "đọc kỹ hướng dẫn", "ngưng dùng" KHÔNG đưa vào bài (Vy dặn 25/12/2026). Chỉ gửi khi người mua hỏi. Vẫn phải kiểm phiếu trước khi viết, và ghi số phiếu ở phần ghi chú cho Vy.
 - Cảm nhận chỉ là của Vy và Vy đã xác nhận. Vy chưa xác nhận thì ghi câu hỏi vào ghi chú.
 - Có chữ bình luận đầu tiên, link đúng cửa hàng số 16 (địa chỉ có `/16/`), dưới link có nguyên văn dòng Vy dặn.
@@ -178,4 +188,5 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 | 25/12/2026 | Hai dòng phiếu công bố và lưu ý khi dùng ở bài mặt nạ | Bỏ cả hai | Bài đăng không ghi giấy tờ, người mua hỏi mới gửi |
 | 25/12/2026 | Thẻ chỉ có chữ, câu nói bóng gió | Hình minh họa kèm câu đúng nỗi lòng | Lướt qua phải hình dung được liền |
 | 25/12/2026 | "Chị Nguyễn Ngân", người sáng lập Lá Mori | "Ngân Nguyễn" | Ngân nhỏ tuổi hơn Vy: gọi "Ngân" hoặc "Ngân Nguyễn", không gọi "chị" |
+| 26/12/2026 | Bài nào cũng có dòng "(Bài có giới thiệu...)" | Bỏ, thay bằng "Đây là sản phẩm Vy đang kinh doanh tại Siêu thị Vietwise." ở vài bài | Không lặp một câu ở mọi bài, xen kẽ cho tự nhiên |
 | 25/12/2026 | Bài mặt nạ mở bằng cảnh mệt rồi vào sản phẩm ngay giữa bài | Vy muốn kể chuyện từ những ngày đầu làm Viba | Chuyện thật là chính, sản phẩm chỉ nhắc nhẹ ở cuối, có bài không bán gì |
