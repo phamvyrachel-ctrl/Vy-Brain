@@ -24,7 +24,7 @@ Gọi tên mà không kèm việc: báo bảng ngắn gồm bài nào CHỜ DUY�
    Viết bài. Mỗi giá, con số, công dụng, câu chuyện phải có trong nguồn sự thật. Không có thì bỏ, hoặc để trống và hỏi trong ghi chú. Không bịa lời khách.
 4. Làm hoặc chọn ảnh. Câu mở, chữ trên ảnh và thân bài phải cùng một ý. Ảnh thấy rõ mặt người khác thì cần họ đồng ý.
 5. Soát TỪNG bài theo bảng soát trong cấu hình.
-6. Lưu MỘT bản duyệt cho cả tuần. Mỗi bài một khối: ngày giờ, dòng `Trạng thái: CHỜ DUYỆT`, ảnh, chữ đăng nguyên văn, chữ bình luận đầu tiên có link, ghi chú (không đăng). Mở lại, nhìn thấy từng ảnh hiện ra; có tên tệp chưa phải là có ảnh.
+6. Lưu MỘT bản duyệt cho cả tuần. Mỗi bài một khối: ngày giờ, dòng `Trạng thái: CHỜ DUYỆT`, ảnh, chữ đăng nguyên văn, chữ bình luận đầu tiên có link và dòng luôn kèm link (nguyên văn trong cấu hình), ghi chú (không đăng). Mở lại, nhìn thấy từng ảnh hiện ra; có tên tệp chưa phải là có ảnh.
 7. Báo Vy một tin: link, số bài, hạn duyệt, việc cần Vy chuẩn bị.
 
 ## 2. Hẹn giờ bài đã duyệt

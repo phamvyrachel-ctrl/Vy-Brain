@@ -21,6 +21,11 @@ Link sản phẩm để ở **bình luận đầu tiên**, Vy ghim lên. Thân b
 - Vì sao: báo chuyên ngành đưa tin Facebook đang giới hạn 2 bài có link mỗi tháng với trang chuyên nghiệp không trả phí, còn bình luận thì không giới hạn ([Social Media Examiner, 05/02/2026](https://www.socialmediaexaminer.com/what-facebooks-new-link-rules-mean-for-your-2026-strategy/)). Đây không phải tài liệu của Meta, và chưa kiểm trên trang của Vy.
 - Về luật: trong các điều đã đọc (Luật Quảng cáo sửa đổi 75/2025 Điều 23, Nghị định 342/2025 Điều 4) không thấy quy định link phải nằm ở đâu. Điều phải có là dấu hiệu nhận ra bài quảng cáo, đủ thông tin mỹ phẩm, và trang mà link dẫn tới cũng phải đúng luật. Đây không phải tư vấn pháp lý.
 
+## Dòng luôn kèm link bán hàng
+Chỗ nào gắn link bán hàng (bình luận đầu tiên hay thân bài) thì kèm nguyên văn dòng này ngay dưới link (Vy dặn 25/12/2026):
+
+> Cần hỏi món nào, bạn nhắn Vy nhen. Rất vui khi được bạn đọc qua bài post, chắc chắn thuận duyên cho Vy cơ hội được làm cầu nối cho những sản phẩm tử tế đến tay bạn và gia đình nhé.
+
 ## Tag trang Siêu thị Vietwise
 Mọi bài liên quan Siêu thị Vietwise đều tag trang https://www.facebook.com/sieuthivietwise trong thân bài (Vy dặn 25/12/2026). Trong bản nháp viết `@Siêu thị Vietwise`, mặc định ở dòng tên và vai trò của Vy cuối bài. Tag một lần mỗi bài.
 
@@ -58,7 +63,7 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Có dòng báo bài giới thiệu sản phẩm ngay dưới tiêu đề, và dòng nói rõ vai trò của Vy ở cuối bài. Hai dòng này nằm trong thân bài, không đẩy xuống bình luận.
 - Mỹ phẩm: đủ tên sản phẩm, công dụng đúng chữ trong phiếu công bố, tên và địa chỉ đơn vị công bố, lưu ý khi dùng.
 - Cảm nhận chỉ là của Vy và Vy đã xác nhận. Vy chưa xác nhận thì ghi câu hỏi vào ghi chú.
-- Có chữ bình luận đầu tiên, link đúng cửa hàng số 16 (địa chỉ có `/16/`).
+- Có chữ bình luận đầu tiên, link đúng cửa hàng số 16 (địa chỉ có `/16/`), dưới link có nguyên văn dòng Vy dặn.
 - Có `@Siêu thị Vietwise` trong thân bài.
 - Đủ kết bài. Không trùng ý với bài liền trước.
 - Không có điều trong danh sách không được viết: theo `nao-bo/dieu-khong-lam.md`. Thêm cho bài bán hàng: không nói mỹ phẩm như thuốc (trị, chữa, đặc trị, hết mụn), không "tốt nhất", "an toàn tuyệt đối", không khan hiếm giả, không dùng hình hay lời bác sĩ, không đưa giá nhập hay chiết khấu nội bộ ra ngoài
@@ -70,4 +75,3 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 |---|---|---|---|
 | 25/12/2026 | "Bạn ghé coi cho vui cũng được nhen" | "Bạn ghé coi trước, khi nào có món cần dùng thì nhớ tới Vy nhen" | Lời mời vẫn nhẹ, nhưng nói rõ khi cần thì nhớ tới Vy |
 | 25/12/2026 | "Vy là Giám đốc Kinh doanh Siêu thị Vietwise." | "Rachel Vy Pham, Co-founder & Đại diện Phát triển Kinh doanh Siêu thị Vietwise" | Dùng tên đầy đủ và chức danh này ở cuối bài |
-| 25/12/2026 | Bình luận đầu tiên kết bằng "Cần hỏi món nào, bạn nhắn Vy nhen." | Thêm "Rất vui khi được bạn đọc qua bài post, và chắc chắn thuận duyên cho Vy cơ hội được làm cầu nối cho những sản phẩm tử tế đến tay bạn và gia đình nhé." | Bình luận có link cũng có lời cảm ơn, Vy là cầu nối cho sản phẩm tử tế |
