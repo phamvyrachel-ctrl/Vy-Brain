@@ -78,7 +78,7 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Mọi con số, giá, công dụng có trong nguồn sự thật; ghi nguồn ở phần ghi chú.
 - Câu mở, ảnh, thân bài cùng một ý.
 - Có dòng báo bài giới thiệu sản phẩm ngay dưới tiêu đề, và dòng nói rõ vai trò của Vy ở cuối bài. Hai dòng này nằm trong thân bài, không đẩy xuống bình luận.
-- Mỹ phẩm: đủ tên sản phẩm, công dụng đúng chữ trong phiếu công bố, tên và địa chỉ đơn vị công bố, lưu ý khi dùng.
+- Mỹ phẩm: đủ tên sản phẩm, công dụng đúng chữ trong phiếu công bố. Số phiếu, tên và địa chỉ đơn vị công bố, câu "đọc kỹ hướng dẫn", "ngưng dùng" KHÔNG đưa vào bài (Vy dặn 25/12/2026). Chỉ gửi khi người mua hỏi. Vẫn phải kiểm phiếu trước khi viết, và ghi số phiếu ở phần ghi chú cho Vy.
 - Cảm nhận chỉ là của Vy và Vy đã xác nhận. Vy chưa xác nhận thì ghi câu hỏi vào ghi chú.
 - Có chữ bình luận đầu tiên, link đúng cửa hàng số 16 (địa chỉ có `/16/`), dưới link có nguyên văn dòng Vy dặn.
 - Có `@Siêu thị Vietwise` trong thân bài.
@@ -94,3 +94,4 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 |---|---|---|---|
 | 25/12/2026 | "Bạn ghé coi cho vui cũng được nhen" | "Bạn ghé coi trước, khi nào có món cần dùng thì nhớ tới Vy nhen" | Lời mời vẫn nhẹ, nhưng nói rõ khi cần thì nhớ tới Vy |
 | 25/12/2026 | "Vy là Giám đốc Kinh doanh Siêu thị Vietwise." | "Rachel Vy Pham, Co-founder & Đại diện Phát triển Kinh doanh Siêu thị Vietwise" | Dùng tên đầy đủ và chức danh này ở cuối bài |
+| 25/12/2026 | Hai dòng phiếu công bố và lưu ý khi dùng ở bài mặt nạ | Bỏ cả hai | Bài đăng không ghi giấy tờ, người mua hỏi mới gửi |
