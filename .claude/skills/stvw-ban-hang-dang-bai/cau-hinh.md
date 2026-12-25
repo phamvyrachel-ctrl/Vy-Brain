@@ -9,7 +9,7 @@
 | Cỡ lô tuần | 14 bài, thứ Hai đến Chủ nhật. Không đủ chuyện thật, ảnh thật hoặc sản phẩm qua cổng thì soạn ít hơn và báo Vy còn thiếu gì, không viết cho đủ số |
 | Nhịp duyệt | Soạn xong thứ Sáu, Vy duyệt trước 21:00 Chủ nhật (đề xuất) |
 | Người duyệt | Vy |
-| Nơi để bản duyệt | Thư mục "Lô bài" trong Drive dự án "STVW - MKT bán hàng Vy", kèm một bản trong thư mục dự án trên máy Vy |
+| Nơi để bản duyệt | Thư mục "Lô bài" trong Drive dự án "STVW - MKT bán hàng Vy". Bài và kết quả về Viba để ở thư mục "VIBA - CONTENT". Drive là nơi lưu chính, không chép vào ổ E trên máy Vy trừ khi thật cần, không nhờ Vy chép vào đó (Vy dặn 25/12/2026) |
 | Giọng văn | `nhan-hieu/giong-van.md`, `nhan-hieu/tu-ngu.md`, bài mẫu trong `nhan-hieu/bai-mau/`. Lời Vy dặn mới nhất luôn thắng |
 | Cách gọi người đọc | Theo hai tệp giọng văn. Xưng "Vy" hoặc "mình"; gọi "bạn", "cả nhà ơi", bài cho phụ nữ gọi "chị em" |
 | Nguồn sự thật | Xem mục "Nguồn sự thật" bên dưới |
@@ -29,6 +29,30 @@ Chỗ nào gắn link bán hàng (bình luận đầu tiên hay thân bài) thì
 
 ## Tag trang Siêu thị Vietwise
 Mọi bài liên quan Siêu thị Vietwise đều tag trang https://www.facebook.com/sieuthivietwise trong thân bài (Vy dặn 25/12/2026). Trong bản nháp viết `@Siêu thị Vietwise`, mặc định ở dòng tên và vai trò của Vy cuối bài. Tag một lần mỗi bài.
+
+## Tuyến Viba: kể chuyện, không rao hàng
+Vy dặn 25/12/2026: bài Viba kể chuyện, thân tình, lâu lâu xen tip chăm da cho người bận rộn, dân công sở. "Đừng chỉ đăng bài như bán hàng, tầm thường lắm."
+
+Trước khi viết, đọc: hai tệp giọng văn, một bài mẫu Vy tự viết (04 đến 06), và tệp `chuyen-viba-2020-2022.md` trong "VIBA - CONTENT" (chuyện thật rút từ Facebook của Vy, kèm ngày).
+
+**Cách Vy kể hồi 2020 đến 2022**
+- Bắt đầu từ một chuyện nhỏ xíu trong ngày: trái quýt đồng nghiệp tặng, một cục mụn, bữa thức khuya. Từ đó mới chạm tới da.
+- Tự cười mình trước ("mị kể cho mà nghe", "một dề cơm cháy"). Có hình ảnh rất đời, ít chữ chuyên môn.
+- Tự hỏi mình một câu rồi mới rút ra điều gì, không dạy người đọc.
+- Chốt bằng một câu dùng được cho cả đời sống, không chỉ cho da.
+
+**Khung một bài**
+1. Chuyện thật, chiếm phần lớn bài. Lấy từ tệp chuyện hoặc lời Vy kể. Không có thì hỏi Vy.
+2. Một câu chốt.
+3. Tip 2 đến 3 dòng, làm được ngay ở bàn làm việc, trong khoảng 1/3 số bài. Tip không cần mua gì vẫn làm được.
+4. Một câu hỏi để người đọc kể chuyện của họ.
+5. Sản phẩm để cuối, một hai dòng. Có bài không nhắc sản phẩm nào cả.
+
+**Không mang từ bài cũ sang**
+- Lời hứa kiểu "trị dứt điểm", "trị mụn", "trẻ hóa", "3 triệu protein", dùng cho trẻ sơ sinh hay mẹ bầu, lời bác sĩ, lời người nổi tiếng.
+- Giá, combo, quà tặng thời đó. Giá luôn lấy ở cửa hàng số 16.
+- Tin nhắn, tên, ảnh khách, trẻ nhỏ trong nhà, doanh số, thu nhập.
+- Bài Vy chia sẻ lại của người khác: không kể như chuyện của Vy.
 
 ## Tránh trùng lịch TRE
 Vy dặn 25/12/2026: bài bán hàng không trùng lịch tuyến nội dung TRE trên cùng trang.
@@ -73,7 +97,7 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Giá, tình trạng hàng: trang cửa hàng số 16 của Vy, https://sieuthivietwise.vn/16/cham-soc-da-mat.html
 - Công dụng, đơn vị công bố: phiếu công bố trong hồ sơ sản phẩm của siêu thị (repo siêu thị, chỉ đọc).
 - Câu chuyện Siêu thị Vietwise: kho tài liệu STVW trên Drive (thư mục Vy đã cho phép) và fanpage https://www.facebook.com/sieuthivietwise (tham khảo, không chép bài).
-- Link và tư liệu Viba: thư mục "VIBA - CONTENT" trên Drive, Vy cho phép 25/12/2026. Chỉ đọc. Mở lại mỗi lần soạn bài Viba vì Vy có thể thêm tệp. Khi đóng gói skill đầy đủ thì phải kèm nguồn này. Link các thư mục Drive nằm ở tệp `nguon-drive.md` trong thư mục backup trên Drive dự án, không ghi vào repo công khai.
+- Link và tư liệu Viba: thư mục "VIBA - CONTENT" trên Drive, Vy cho phép 25/12/2026. Vừa là nguồn tư liệu, vừa là nơi lưu kết quả liên quan Viba. Chỉ thêm tệp mới, không sửa hay xóa tệp của Vy. Mở lại mỗi lần soạn bài Viba vì Vy có thể thêm tệp. Khi đóng gói skill đầy đủ thì phải kèm nguồn này. Link các thư mục Drive nằm ở tệp `nguon-drive.md` trong thư mục backup trên Drive dự án, không ghi vào repo công khai.
 - Chuyện của Vy: `ho-so/`, bài tạp chí Sống Có Hiếu số 02, và lời Vy kể. Không có thì hỏi, không tự nghĩ ra.
 
 ## Ảnh
@@ -83,7 +107,7 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Kiểu `phu`: ảnh dọc có khoảng trống phía trên, chữ nằm ở khoảng trống đó. Kiểu `khung`: ảnh ở trên, chữ ở dưới.
 - Chỉ cắt khung và thêm chữ. Không chỉnh mặt, da, dáng người. Chữ không đè lên mặt.
 - Không ghép Vy với sản phẩm mà Vy không chụp cùng.
-- Repo công khai nên không đẩy ảnh lên đây, ảnh nằm ở Drive và máy Vy.
+- Repo công khai nên không đẩy ảnh lên đây, ảnh nằm ở Drive. Ảnh nặng quá không tải được thì tìm bản nhẹ hơn trên Drive hoặc dùng ảnh khác.
 
 ## Dòng công khai (chờ Vy duyệt câu chữ)
 - Dưới tiêu đề: "(Bài có giới thiệu sản phẩm Vy đang kinh doanh)"
@@ -113,3 +137,4 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 | 25/12/2026 | "Bạn ghé coi cho vui cũng được nhen" | "Bạn ghé coi trước, khi nào có món cần dùng thì nhớ tới Vy nhen" | Lời mời vẫn nhẹ, nhưng nói rõ khi cần thì nhớ tới Vy |
 | 25/12/2026 | "Vy là Giám đốc Kinh doanh Siêu thị Vietwise." | "Rachel Vy Pham, Co-founder & Đại diện Phát triển Kinh doanh Siêu thị Vietwise" | Dùng tên đầy đủ và chức danh này ở cuối bài |
 | 25/12/2026 | Hai dòng phiếu công bố và lưu ý khi dùng ở bài mặt nạ | Bỏ cả hai | Bài đăng không ghi giấy tờ, người mua hỏi mới gửi |
+| 25/12/2026 | Bài mặt nạ mở bằng cảnh mệt rồi vào sản phẩm ngay giữa bài | Vy muốn kể chuyện từ những ngày đầu làm Viba | Chuyện thật là chính, sản phẩm chỉ nhắc nhẹ ở cuối, có bài không bán gì |
