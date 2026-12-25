@@ -70,3 +70,4 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 |---|---|---|---|
 | 25/12/2026 | "Bạn ghé coi cho vui cũng được nhen" | "Bạn ghé coi trước, khi nào có món cần dùng thì nhớ tới Vy nhen" | Lời mời vẫn nhẹ, nhưng nói rõ khi cần thì nhớ tới Vy |
 | 25/12/2026 | "Vy là Giám đốc Kinh doanh Siêu thị Vietwise." | "Rachel Vy Pham, Co-founder & Đại diện Phát triển Kinh doanh Siêu thị Vietwise" | Dùng tên đầy đủ và chức danh này ở cuối bài |
+| 25/12/2026 | Bình luận đầu tiên kết bằng "Cần hỏi món nào, bạn nhắn Vy nhen." | Thêm "Rất vui khi được bạn đọc qua bài post, và chắc chắn thuận duyên cho Vy cơ hội được làm cầu nối cho những sản phẩm tử tế đến tay bạn và gia đình nhé." | Bình luận có link cũng có lời cảm ơn, Vy là cầu nối cho sản phẩm tử tế |
