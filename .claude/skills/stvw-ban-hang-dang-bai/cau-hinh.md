@@ -101,6 +101,12 @@ Vy dặn 25/12/2026:
 3. Gõ `@Siêu thị Vietwise`, chờ vài giây, chọn đúng Trang của siêu thị trong gợi ý, gõ tiếp phần cuối và hashtag.
 4. Bấm "Lên lịch", chọn ngày giờ, "Xong", rồi "Lên lịch đăng bài". Nút cuối không ghi "Lên lịch" thì không bấm.
 5. Mở danh sách bài đã lên lịch trong Bảng điều khiển chuyên nghiệp, đối chiếu chữ, ảnh, tag, giờ.
+
+Trước khi hẹn cả lô:
+- Sửa xong hết ảnh, thay ảnh mới ngay trong bản duyệt, Vy xem và gật, rồi mới hẹn một loạt (Vy dặn 26/12/2026). Còn một bài chờ ảnh thì chưa hẹn cả lô.
+- Mỗi bài: nhìn ảnh trong khung xem trước, đối chiếu chữ với bản duyệt, chọn đúng gợi ý trang Siêu thị Vietwise, kiểm ngày giờ. Nút phải ghi "Lên lịch đăng bài".
+- Ngày đăng phải bấm chọn trong ô lịch, gõ chữ vào ô ngày không ăn.
+
 Bình luận đầu tiên không hẹn giờ được: Vy dán và ghim khi bài lên.
 
 ## Cách ghi giá
@@ -136,6 +142,10 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - **Không làm ảnh chỉ có chữ (Vy dặn 25/12/2026: "tối nghĩa quá, nhìn vào thiếu sự hình dung").** Bài nào cũng có ảnh thật hoặc hình vẽ minh họa đặt trong khung của kiểu `noi`. Không có ảnh thật hợp ý thì vẽ bằng `ve-minh-hoa.py` (xuất SVG, chụp thành PNG có phông Be Vietnam Pro, rồi đưa vào `dung-anh.js`). Người trong hình vẽ là nhân vật chung, không vẽ giống Vy hay người thật.
 - **Câu trên ảnh và câu mở bài phải "nghe là trúng tim đen ngay" (Vy dặn 25/12/2026).** Nói đúng một cảnh người đọc đang gặp hoặc một điều họ đang nghĩ mà chưa nói ra, bằng chữ hằng ngày. Che thân bài lại, chỉ nhìn ảnh 2 giây mà không hiểu bài nói gì thì viết lại. Ví dụ đạt: "Cấm chơi thì con khóc, cho chơi thì mẹ lo", "Con đi học cả ngày, mình chỉ hỏi mấy điểm". Ví dụ chưa đạt: "Mình rủ con học, học qua game" đứng một mình.
 - Không ghép Vy với sản phẩm mà Vy không chụp cùng.
+- **Mật ong chỉ dùng ảnh bao bì CŨ, tới khi Vy thông báo (Vy dặn 25/12/2026).** Cũ, đúng hàng đang bán trên Siêu thị: hũ nhãn xanh lá kèm hộp tranh, lọ nhãn cô gái tím hoặc cam, chữ "Tinh Hoa Vị". Mới, không dùng: hũ lục giác nhãn kem in nhành hoa bạc hà, hộp hồng nhạt, chữ "Tinh Hoa Việt".
+- **Đồ vật có thật (trái cây, món ăn) dùng ảnh chụp thật, không vẽ (Vy chê trái quýt vẽ "giả quá", 25/12/2026).**
+- Sản phẩm phải thấy trọn trong khung, đọc được chữ trên nhãn. Không dùng ảnh đã làm nét bằng AI (tệp `anh-net-*`) vì làm hỏng chữ nhãn.
+- Trang tham khảo thông tin và bao bì: mật ong https://www.facebook.com/thucpham.tinhhoa.viet ; Umikai https://www.facebook.com/VNGreenUmikai ; Lá Mori https://www.facebook.com/lamori.com.vn .
 - Repo công khai nên không đẩy ảnh lên đây, ảnh nằm ở Drive. Ảnh nặng quá không tải được thì tìm bản nhẹ hơn trên Drive hoặc dùng ảnh khác.
 
 ## Dòng công khai
