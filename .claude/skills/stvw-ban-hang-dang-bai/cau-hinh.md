@@ -21,6 +21,9 @@ Link sản phẩm để ở **bình luận đầu tiên**, Vy ghim lên. Thân b
 - Vì sao: báo chuyên ngành đưa tin Facebook đang giới hạn 2 bài có link mỗi tháng với trang chuyên nghiệp không trả phí, còn bình luận thì không giới hạn ([Social Media Examiner, 05/02/2026](https://www.socialmediaexaminer.com/what-facebooks-new-link-rules-mean-for-your-2026-strategy/)). Đây không phải tài liệu của Meta, và chưa kiểm trên trang của Vy.
 - Về luật: trong các điều đã đọc (Luật Quảng cáo sửa đổi 75/2025 Điều 23, Nghị định 342/2025 Điều 4) không thấy quy định link phải nằm ở đâu. Điều phải có là dấu hiệu nhận ra bài quảng cáo, đủ thông tin mỹ phẩm, và trang mà link dẫn tới cũng phải đúng luật. Đây không phải tư vấn pháp lý.
 
+## Tag trang Siêu thị Vietwise
+Mọi bài liên quan Siêu thị Vietwise đều tag trang https://www.facebook.com/sieuthivietwise trong thân bài (Vy dặn 25/12/2026). Trong bản nháp viết `@Siêu thị Vietwise`, mặc định ở dòng tên và vai trò của Vy cuối bài. Tag một lần mỗi bài.
+
 ## Cổng chọn sản phẩm
 Bốn điều đều đạt mới viết:
 1. Còn bán, còn hàng ở cửa hàng số 16. Ghi link, giá và ngày xem.
@@ -37,7 +40,7 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Chuyện của Vy: `ho-so/`, bài tạp chí Sống Có Hiếu số 02, và lời Vy kể. Không có thì hỏi, không tự nghĩ ra.
 
 ## Ảnh
-- Nguồn đang được phép: thư mục ảnh "VY PHẠM - GDKD Siêu Thị Vietwise". Thư mục khác phải hỏi Vy từng lần.
+- Nguồn đang được phép: ảnh Vy để trong thư mục dự án trên máy Vy (có nhiều ảnh Vy áo dài hồng cầm từng sản phẩm, xem trước), và thư mục ảnh "VY PHẠM - GDKD Siêu Thị Vietwise" trên Drive. Thư mục khác phải hỏi Vy từng lần.
 - Kiểu `phu`: ảnh dọc có khoảng trống phía trên, chữ nằm ở khoảng trống đó. Kiểu `khung`: ảnh ở trên, chữ ở dưới.
 - Chỉ cắt khung và thêm chữ. Không chỉnh mặt, da, dáng người. Chữ không đè lên mặt.
 - Không ghép Vy với sản phẩm mà Vy không chụp cùng.
@@ -45,8 +48,8 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 
 ## Dòng công khai (chờ Vy duyệt câu chữ)
 - Dưới tiêu đề: "(Bài có giới thiệu sản phẩm Vy đang kinh doanh)"
-- Cuối bài, sản phẩm Viba: "Vy là Giám đốc Kinh doanh Siêu thị Vietwise, cũng là nhà cung cấp Viba cho siêu thị."
-- Cuối bài, sản phẩm khác: "Vy là Giám đốc Kinh doanh Siêu thị Vietwise."
+- Cuối bài, theo câu Vy tự sửa 25/12/2026: "Rachel Vy Pham, Co-founder & Đại diện Phát triển Kinh doanh @Siêu thị Vietwise"
+- Sản phẩm Viba thì thêm một câu: "Vy cũng là nhà cung cấp Viba cho siêu thị."
 
 ## Bảng soát từng bài
 - Đúng giọng, đúng cách gọi người đọc.
@@ -56,8 +59,14 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Mỹ phẩm: đủ tên sản phẩm, công dụng đúng chữ trong phiếu công bố, tên và địa chỉ đơn vị công bố, lưu ý khi dùng.
 - Cảm nhận chỉ là của Vy và Vy đã xác nhận. Vy chưa xác nhận thì ghi câu hỏi vào ghi chú.
 - Có chữ bình luận đầu tiên, link đúng cửa hàng số 16 (địa chỉ có `/16/`).
+- Có `@Siêu thị Vietwise` trong thân bài.
 - Đủ kết bài. Không trùng ý với bài liền trước.
 - Không có điều trong danh sách không được viết: theo `nao-bo/dieu-khong-lam.md`. Thêm cho bài bán hàng: không nói mỹ phẩm như thuốc (trị, chữa, đặc trị, hết mụn), không "tốt nhất", "an toàn tuyệt đối", không khan hiếm giả, không dùng hình hay lời bác sĩ, không đưa giá nhập hay chiết khấu nội bộ ra ngoài
 
 ## Chủ dự án hay chỉnh thế nào
 (Ghi sau mỗi lần Vy sửa bài: ngày, câu nháp, câu đã sửa, điều rút ra.)
+
+| Ngày | Câu nháp | Vy sửa thành | Rút ra |
+|---|---|---|---|
+| 25/12/2026 | "Bạn ghé coi cho vui cũng được nhen" | "Bạn ghé coi trước, khi nào có món cần dùng thì nhớ tới Vy nhen" | Lời mời vẫn nhẹ, nhưng nói rõ khi cần thì nhớ tới Vy |
+| 25/12/2026 | "Vy là Giám đốc Kinh doanh Siêu thị Vietwise." | "Rachel Vy Pham, Co-founder & Đại diện Phát triển Kinh doanh Siêu thị Vietwise" | Dùng tên đầy đủ và chức danh này ở cuối bài |

@@ -37,6 +37,7 @@ Làm từng bài:
 2. Mở lại link sản phẩm ở cửa hàng số 16: link còn chạy, còn hàng, đúng giá. Đối chiếu lại giá, con số, ngày tháng với nguồn sự thật. Lệch thì không hẹn, hỏi Vy bên nào đúng.
 3. Mở danh sách bài đã lên lịch. Bài này đã có thì chỉ sửa trạng thái, không hẹn lần hai.
 4. Dán chữ nguyên văn. Chụp màn hình, kiểm dấu tiếng Việt, emoji, xuống dòng.
+   Tag trang Siêu thị Vietwise: dán chữ không tự thành tag. Xóa chỗ `@Siêu thị Vietwise`, gõ lại `@Siêu thị Vietwise`, chọn đúng trang facebook.com/sieuthivietwise trong danh sách hiện ra. Kiểm tên trang đã đổi thành tag. Không chọn được đúng trang thì không hẹn bài, báo Vy.
 5. Đưa ảnh lên theo cách ghi trong cấu hình. Kiểm đúng ảnh, không bị cắt. Không đưa được ảnh: không hẹn bài thiếu ảnh, gửi Vy chữ, ảnh và giờ để tự hẹn.
 6. Chọn lên lịch, đúng ngày giờ. Nút cuối phải ghi là lên lịch. Còn ghi "Đăng" hay "Đăng ngay" thì KHÔNG bấm. Giờ đã trôi qua: không đăng bù, hỏi Vy giờ mới.
 7. Mở lại danh sách bài đã lên lịch, xác nhận chữ, ảnh, ngày giờ. Rồi mới ghi `ĐÃ HẸN GIỜ dd/mm hh:mm`.
@@ -67,5 +68,5 @@ Gom vào một tin. Không có gì thì im lặng.
 ## Không bao giờ
 - Không đăng, hẹn giờ bài chưa ĐÃ DUYỆT. Không ghi ĐÃ DUYỆT thay Vy.
 - Không sửa, xóa, ẩn bài cũ. Không đổi cài đặt hay quyền riêng tư. Không đọc hay trả lời tin nhắn riêng. Không trả lời bình luận nếu Vy chưa cho phép.
-- Không gắn thẻ người khác, không đăng vào nhóm hay trang ngoài cấu hình.
+- Không gắn thẻ ai khác ngoài trang Siêu thị Vietwise (Vy dặn luôn tag, 25/12/2026), không đăng vào nhóm hay trang ngoài cấu hình.
 - Không ghi thông tin khách, email, link riêng vào nơi công khai.
