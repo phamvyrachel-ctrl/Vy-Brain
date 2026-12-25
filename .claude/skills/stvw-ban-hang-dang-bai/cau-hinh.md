@@ -31,14 +31,16 @@ Mọi bài liên quan Siêu thị Vietwise đều tag trang https://www.facebook
 
 ## Tránh trùng lịch TRE
 Vy dặn 25/12/2026: bài bán hàng không trùng lịch tuyến nội dung TRE trên cùng trang.
-- Không xếp bài bán hàng vào **ngày** đã có bài TRE. Trống giờ mà cùng ngày cũng không xếp.
+- Cùng ngày với bài TRE thì được, miễn là khác khung giờ (Vy chốt lại 25/12/2026). Không xếp trùng giờ với bài TRE hay với bài bán hàng khác.
+- Khoảng cách giữa hai bài: ít nhất 3 tiếng (trợ lý tự chọn, Vy chưa chốt).
+- Số bài bán hàng mỗi ngày: CHỜ VY CHỐT.
 - Trước mỗi lần xếp lịch, và một lần nữa ngay trước khi hẹn giờ, xem lịch TRE thật, không dựa vào trí nhớ:
   1. Dòng "Lịch đăng" và mục "Thử giờ đăng" trong `../tre-lo-bai-tuan/cau-hinh.md`.
-  2. Lô bài TRE của đúng tuần đó trên Drive, vì lô có thể dày hơn kế hoạch gốc. Chỉ mở khi Vy đã cho phép; chưa được thì hỏi Vy các ngày có bài TRE.
+  2. Lô bài TRE của đúng tuần đó trên Drive, vì lô có thể dày hơn kế hoạch gốc. Chỉ mở khi Vy đã cho phép; chưa được thì hỏi Vy ngày giờ các bài TRE.
   3. Danh sách bài đã lên lịch trên Facebook, khi có Chrome.
-- Ba nơi khác nhau thì coi ngày nào có ở bất kỳ nơi nào là ngày bận.
-- Trùng thì dời bài bán hàng, không động vào bài TRE. Tìm ngày trống gần nhất trong thứ Hai, Tư, Sáu, Bảy, đề xuất cho Vy. Tuần không còn ngày trống thì bỏ bài bán hàng tuần đó và báo Vy.
-- Bài đã ĐÃ DUYỆT hoặc ĐÃ HẸN GIỜ mà lịch TRE đổi thành trùng: báo Vy, chờ Vy chốt ngày mới.
+- Ba nơi khác nhau thì coi giờ nào có ở bất kỳ nơi nào là giờ bận.
+- Trùng thì dời bài bán hàng, không động vào bài TRE. Tìm khung giờ trống trong cùng ngày trước, không có thì sang ngày kế, rồi đề xuất cho Vy.
+- Bài đã ĐÃ DUYỆT hoặc ĐÃ HẸN GIỜ mà lịch TRE đổi thành trùng: báo Vy, chờ Vy chốt giờ mới.
 
 ## Ưu tiên chọn sản phẩm
 Vy dặn 25/12/2026. Mỗi lần soạn lô bài, mở lại các danh mục dưới đây ở cửa hàng số 16, vì tên và sản phẩm đổi theo tháng, theo dịp. Chọn theo thứ tự:
@@ -86,7 +88,7 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 
 ## Bảng soát từng bài
 - Đúng giọng, đúng cách gọi người đọc.
-- Ngày đăng không có bài TRE (đã xem lịch thật), ghi trong ghi chú đã xem ở đâu, ngày nào.
+- Giờ đăng không trùng bài TRE (đã xem lịch thật), ghi trong ghi chú đã xem ở đâu, ngày nào.
 - Mọi con số, giá, công dụng có trong nguồn sự thật; ghi nguồn ở phần ghi chú.
 - Câu mở, ảnh, thân bài cùng một ý.
 - Có dòng báo bài giới thiệu sản phẩm ngay dưới tiêu đề, và dòng nói rõ vai trò của Vy ở cuối bài. Hai dòng này nằm trong thân bài, không đẩy xuống bình luận.
