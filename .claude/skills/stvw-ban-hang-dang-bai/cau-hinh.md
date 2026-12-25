@@ -2,12 +2,12 @@
 
 | Mục | Giá trị |
 |---|---|
-| Công tắc hẹn giờ | TẮT |
+| Công tắc hẹn giờ | TẮT. Đã hẹn thử thành công 2 bài Vy duyệt ngày 25/12/2026. Mỗi lô chỉ hẹn bài Vy đã duyệt |
 | Chủ đề, người đọc, mục tiêu | Sản phẩm xanh, lành ở Siêu thị Vietwise và chuyện thật của Vy khi chọn, dùng, bán. Cho người thích đồ an toàn cho cả nhà, muốn mua nhanh mà vẫn yên tâm. Để người đọc bấm vào cửa hàng số 16 của Vy và nhắn hỏi Vy |
 | Kênh đăng | Facebook cá nhân của Vy https://www.facebook.com/vy.pham.311 |
-| Lịch đăng | 2 bài bán hàng mỗi ngày (Vy chốt 25/12/2026), ngoài 2 bài TRE. Giờ Việt Nam. Khung giờ đề xuất 07:00 và 17:00, bắt đầu 02/01/2027, CHỜ VY CHỐT. Phải qua mục "Tránh trùng lịch TRE" |
-| Cỡ lô tuần | 14 bài, thứ Hai đến Chủ nhật. Không đủ chuyện thật, ảnh thật hoặc sản phẩm qua cổng thì soạn ít hơn và báo Vy còn thiếu gì, không viết cho đủ số |
-| Nhịp duyệt | Soạn xong thứ Sáu, Vy duyệt trước 21:00 Chủ nhật (đề xuất) |
+| Lịch đăng | 3 bài bán hàng mỗi ngày từ 26/12/2026 (Vy chốt 25/12/2026), ngoài bài TRE. Giờ Việt Nam: 07:00, 15:00, 18:00. Phải qua mục "Tránh trùng lịch TRE" |
+| Cỡ lô tuần | 21 bài, thứ Hai đến Chủ nhật. Riêng lô 26/12/2026 đến 03/01/2027 là 27 bài. Thiếu giấy tờ hay ảnh thật cho món nào thì thay bằng món khác hoặc bài kể chuyện, không bịa cho đủ số |
+| Nhịp duyệt | Soạn MỘT bản duyệt cho cả lô, nhắn Vy MỘT lần khi đã xong hết, ghi chú gom ở cuối bản. Không hỏi, không báo lắt nhắt (Vy dặn 25/12/2026) |
 | Người duyệt | Vy |
 | Nơi để bản duyệt | Thư mục "Lô bài" trong Drive dự án "STVW - MKT bán hàng Vy". Bài và kết quả về Viba để ở thư mục "VIBA - CONTENT". Drive là nơi lưu chính, không chép vào ổ E trên máy Vy trừ khi thật cần, không nhờ Vy chép vào đó (Vy dặn 25/12/2026) |
 | Giọng văn | `nhan-hieu/giong-van.md`, `nhan-hieu/tu-ngu.md`, bài mẫu trong `nhan-hieu/bai-mau/`. Lời Vy dặn mới nhất luôn thắng |
@@ -15,7 +15,7 @@
 | Nguồn sự thật | Xem mục "Nguồn sự thật" bên dưới |
 | Ảnh | Ảnh thật của Vy, ưu tiên ảnh có sản phẩm. Khổ 1080x1350, dựng bằng `dung-anh.js` cùng thư mục. Xem mục "Ảnh" |
 | Kết bài | Một câu hỏi hoặc lời mời nhẹ, dòng "Link Vy để ở bình luận đầu tiên", khối thông tin bắt buộc, chữ ký và hashtag theo `nhan-hieu/chan-trang-hashtag-emoji.md` |
-| Cách đưa ảnh lên đã chạy được | CHƯA THỬ |
+| Cách đưa ảnh lên đã chạy được | Xem mục "Cách hẹn giờ đã chạy được" |
 
 ## Chỗ đặt link
 Link sản phẩm để ở **bình luận đầu tiên**, Vy ghim lên. Thân bài ghi "Link Vy để ở bình luận đầu tiên".
@@ -72,12 +72,36 @@ Vy dặn 25/12/2026. Mỗi lần soạn lô bài, mở lại các danh mục dư
 1. Sản phẩm, set hợp với sự kiện, lễ, Tết gần nhất tính từ **ngày bài lên**, không phải ngày soạn.
 2. Set quà theo dịp (tháng 12 là "Set quà Noel 2026"): https://sieuthivietwise.vn/16/qua-tang-theo-dip.html
 3. Ưu đãi tháng hiện tại (tháng 12 là "Ưu đãi tháng 12 2026"): https://sieuthivietwise.vn/16/combo-set-qua-tang.html . Danh mục có nhiều trang, bấm "XEM THÊM" tới hết.
-4. Vườn Game-học: https://sieuthivietwise.vn/16/game.html
+4. VƯỜN GAME HỌC: https://sieuthivietwise.vn/16/game.html
 5. Sản phẩm khác.
 
 - Ghi hạn của ưu đãi vào ghi chú. Ưu đãi hết hạn trước ngày bài lên thì không dùng. Các set Viba Giáng Sinh ghi áp dụng tới 30/12/2026 hoặc khi hết hàng.
-- Hai bài trong cùng một ngày không cùng nhãn hàng. Một sản phẩm không lên lại trong vòng 7 ngày, trừ khi Vy muốn. (Trợ lý tự chọn.)
+- Hai bài trong cùng một ngày không cùng nhãn hàng. Một sản phẩm không lên lại trong vòng 7 ngày, trừ món Vy đang muốn tập trung; khi đó mỗi bài phải một ý khác. (Trợ lý tự chọn.)
 - Được ưu tiên vẫn phải qua đủ "Cổng chọn sản phẩm" bên dưới.
+
+**Trọng tâm tới hết 31/12/2026 (Vy dặn 25/12/2026), đứng trước thứ tự trên:** VƯỜN GAME HỌC, mật ong bạc hà Tinh Hoa Vị (Vy gọi là Tinh Hoa Việt), Viba, Umikai, Lá Mori.
+
+## VƯỜN GAME HỌC
+Vy dặn 25/12/2026:
+- Luôn viết đủ cụm "VƯỜN GAME HỌC", không viết tắt thành "vườn game".
+- Nói rõ là rủ HỌC thông qua game, làm cách học sinh động. Không phải rủ chơi game, không phải đổi game này lấy game khác.
+- Luôn đưa 2 lựa chọn gói: 1 tháng 1.500.000đ, "nhưng gói 6 tháng chỉ có 3.300.000đ". Xem lại giá trước khi hẹn giờ.
+- Nguồn thông tin: https://vietwise.edu.vn/ . Gói mua: https://sieuthivietwise.vn/16/game.html . Bài mẫu: album VƯỜN GAME HỌC trên Facebook của Vy, https://www.facebook.com/share/p/1Chbvq6wXe/
+- Bình luận đầu tiên có link học thử và link hai gói. Hashtag theo `nhan-hieu/chan-trang-hashtag-emoji.md`.
+- Không đưa mức huê hồng cộng tác viên vào bài.
+
+## Zalo và Instagram
+- Zalo Business: Vy tự dán tay. Mỗi bản duyệt kèm hướng dẫn ngắn ở cuối.
+- Instagram: chưa thêm, chờ Vy gửi địa chỉ tài khoản.
+
+## Cách hẹn giờ đã chạy được
+Đã làm được 25/12/2026, qua Claude trong Chrome trên máy Vy:
+1. Mở ảnh từ Drive ở một tab riêng, chép ảnh vào bộ nhớ tạm của trình duyệt.
+2. Tab khác mở https://www.facebook.com/post/create , bấm ô viết, dán ảnh, rồi mới gõ chữ.
+3. Gõ `@Siêu thị Vietwise`, chờ vài giây, chọn đúng Trang của siêu thị trong gợi ý, gõ tiếp phần cuối và hashtag.
+4. Bấm "Lên lịch", chọn ngày giờ, "Xong", rồi "Lên lịch đăng bài". Nút cuối không ghi "Lên lịch" thì không bấm.
+5. Mở danh sách bài đã lên lịch trong Bảng điều khiển chuyên nghiệp, đối chiếu chữ, ảnh, tag, giờ.
+Bình luận đầu tiên không hẹn giờ được: Vy dán và ghim khi bài lên.
 
 ## Cách ghi giá
 - **Mặt nạ Viba (Vy dặn 25/12/2026):** không bao giờ chỉ ghi giá 1 miếng. Luôn ghi cả hai: "79.000đ một miếng, combo 5 miếng 299.000đ".
@@ -103,13 +127,14 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 ## Ảnh
 - Nguồn đang được phép: ảnh Vy để trong thư mục dự án trên máy Vy (có nhiều ảnh Vy áo dài hồng cầm từng sản phẩm, xem trước), thư mục ảnh "VY PHẠM - GDKD Siêu Thị Vietwise" và thư mục "VIBA - CONTENT", kho ảnh "1. HÌNH ẢNH MEMORY" (Vy cho phép 25/12/2026) trên Drive. Thư mục khác phải hỏi Vy từng lần.
 - Trong kho "1. HÌNH ẢNH MEMORY" chỉ dùng ảnh Vy và ảnh Viba. Ảnh khác chỉ mở khi Vy chỉ đích danh. Ảnh có mặt người khác thì cần họ đồng ý. Danh sách ảnh đã xem nằm ở `nguon-drive.md`.
+- Ảnh sản phẩm trong kho tài liệu của siêu thị (chỉ đọc) dùng được khi không có ảnh Vy cầm món đó. Đúng loại, đúng quy cách đang bán.
 - Ảnh Vy cầm sản phẩm nào thì chỉ dùng cho bài về sản phẩm đó, và sản phẩm phải qua "Cổng chọn sản phẩm".
-- Kiểu `phu`: ảnh dọc có khoảng trống phía trên, chữ nằm ở khoảng trống đó. Kiểu `khung`: ảnh ở trên, chữ ở dưới.
+- Kiểu `phu`: ảnh dọc có khoảng trống tối màu phía trên, chữ nằm ở đó; nền sáng thì chữ khó đọc, dùng `khung`. Kiểu `khung`: ảnh ở trên, chữ ở dưới. Kiểu `the kem` (bài kể chuyện) và `the xanh` (VƯỜN GAME HỌC): thẻ chữ, dùng khi không có ảnh thật hợp.
 - Chỉ cắt khung và thêm chữ. Không chỉnh mặt, da, dáng người. Chữ không đè lên mặt.
 - Không ghép Vy với sản phẩm mà Vy không chụp cùng.
 - Repo công khai nên không đẩy ảnh lên đây, ảnh nằm ở Drive. Ảnh nặng quá không tải được thì tìm bản nhẹ hơn trên Drive hoặc dùng ảnh khác.
 
-## Dòng công khai (chờ Vy duyệt câu chữ)
+## Dòng công khai
 - Dưới tiêu đề: "(Bài có giới thiệu sản phẩm Vy đang kinh doanh)"
 - Cuối bài, theo câu Vy tự sửa 25/12/2026: "Rachel Vy Pham, Co-founder & Đại diện Phát triển Kinh doanh @Siêu thị Vietwise"
 - Sản phẩm Viba thì thêm một câu: "Vy cũng là nhà cung cấp Viba cho siêu thị."

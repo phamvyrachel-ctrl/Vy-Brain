@@ -1,27 +1,29 @@
 // Dựng ảnh bài bán hàng từ mau-anh.html, khổ 1080x1350.
-// Cách dùng: node dung-anh.js <tep-ra.png> <phu|khung> <anh-that.jpg> "<dòng nhỏ>" "<câu chính, *chữ nhấn*, | để xuống dòng>" ["vị trí cắt, ví dụ 50% 30%"]
+// Cách dùng: node dung-anh.js <tep-ra.png> <phu|khung|"the kem"|"the xanh"> <anh-that.jpg, thẻ chữ thì ghi "-"> "<dòng nhỏ>" "<câu chính, *chữ nhấn*, | để xuống dòng>" ["vị trí cắt, ví dụ 50% 30%"]
 const path = require('path');
 const { pathToFileURL } = require('url');
 const { chromium } = require('playwright');
 
 (async () => {
   const [tepRa, kieu, anh, nhan, cau, vitri = '50% 50%'] = process.argv.slice(2);
-  if (!cau || !['phu', 'khung'].includes(kieu)) throw new Error('Thiếu tham số, xem cách dùng ở đầu tệp');
+  if (!cau || !['phu', 'khung', 'the kem', 'the xanh'].includes(kieu)) throw new Error('Thiếu tham số, xem cách dùng ở đầu tệp');
+  const laThe = kieu.startsWith('the');
   const url = pathToFileURL(path.join(__dirname, 'mau-anh.html'));
-  url.search = new URLSearchParams({ kieu, nhan, cau, vitri, anh: pathToFileURL(path.resolve(anh)).href });
+  url.search = new URLSearchParams({ kieu, nhan, cau, vitri });
+  if (!laThe) url.searchParams.set('anh', pathToFileURL(path.resolve(anh)).href);
 
   const trinhDuyet = await chromium.launch();
   try {
     const trang = await trinhDuyet.newPage({ viewport: { width: 1080, height: 1350 } });
     await trang.goto(url.href, { waitUntil: 'networkidle' });
-    const loi = await trang.evaluate(async (kieu) => {
+    const loi = await trang.evaluate(async ({ kieu, laThe }) => {
       await document.fonts.ready;
-      if (!document.getElementById('anh').naturalWidth) return 'Không mở được ảnh thật';
+      if (!laThe && !document.getElementById('anh').naturalWidth) return 'Không mở được ảnh thật';
       const phong = [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family);
       if (new Set(phong).size < 2) return 'Chưa tải được phông chữ';
       const day = document.getElementById('chu').getBoundingClientRect().bottom;
-      return day > (kieu === 'phu' ? 230 : 1230) ? 'Câu chính quá dài' : '';
-    }, kieu);
+      return day > (kieu === 'phu' ? 230 : laThe ? 1140 : 1230) ? 'Câu chính quá dài' : '';
+    }, { kieu, laThe });
     if (loi) throw new Error(loi);
     await trang.screenshot({ path: tepRa });
   } finally {

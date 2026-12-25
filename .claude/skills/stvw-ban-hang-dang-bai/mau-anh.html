@@ -27,6 +27,17 @@
   .khung #nhan { color: var(--xanh); margin-bottom: 8px; }
   .khung #ten { position: absolute; left: 80px; bottom: 58px; font: italic 600 42px/1.2 'Cormorant Garamond'; color: var(--navy); }
   .phu #ten { display: none; }
+
+  /* the: thẻ chữ không có ảnh. xanh = nền xanh đậm cho VƯỜN GAME HỌC, kem = nền kem cho bài kể chuyện */
+  .the #anh { display: none; }
+  .the #chu { left: 100px; right: 100px; top: 50%; transform: translateY(-54%); }
+  .the #cau { font-size: 104px; line-height: 1.12; color: var(--navy); }
+  .the #nhan { font-size: 32px; color: var(--xanh); margin-bottom: 34px; }
+  .the #ten { position: absolute; left: 100px; bottom: 96px; font: italic 600 44px/1.2 'Cormorant Garamond'; color: var(--navy); }
+  .the { border: 26px solid #fff; box-shadow: inset 0 0 0 4px var(--vang); }
+  .the.xanh { background: var(--navy); border-color: var(--kem); }
+  .the.xanh #cau, .the.xanh #ten { color: var(--kem); }
+  .the.xanh #nhan { color: #E6D3A3; }
 </style>
 </head>
 <body>
@@ -34,7 +45,7 @@
 <div id="chu"><div id="nhan"></div><div id="cau"></div></div>
 <div id="ten">Rachel Vy Pham</div>
 <script>
-  // Tham số: kieu = phu | khung; nhan = dòng nhỏ; cau = câu chính, *chữ nhấn*, | = xuống dòng; anh; vitri = phần ảnh giữ lại
+  // Tham số: kieu = phu | khung | the kem | the xanh; nhan = dòng nhỏ; cau = câu chính, *chữ nhấn*, | = xuống dòng; anh; vitri = phần ảnh giữ lại
   const thamSo = new URLSearchParams(location.search);
   document.body.className = thamSo.get('kieu');
   document.getElementById('nhan').textContent = thamSo.get('nhan');
