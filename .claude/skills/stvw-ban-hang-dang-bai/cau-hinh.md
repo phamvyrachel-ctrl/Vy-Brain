@@ -5,7 +5,8 @@
 | Công tắc hẹn giờ | TẮT |
 | Chủ đề, người đọc, mục tiêu | Sản phẩm xanh, lành ở Siêu thị Vietwise và chuyện thật của Vy khi chọn, dùng, bán. Cho người thích đồ an toàn cho cả nhà, muốn mua nhanh mà vẫn yên tâm. Để người đọc bấm vào cửa hàng số 16 của Vy và nhắn hỏi Vy |
 | Kênh đăng | Facebook cá nhân của Vy https://www.facebook.com/vy.pham.311 |
-| Lịch đăng | Thứ Tư và thứ Bảy, 20:30, giờ Việt Nam (đề xuất, chờ Vy chốt). Ngày bắt đầu chờ Vy chốt, đề xuất thứ Tư 06/01/2027 vì tuần 28/12 đến 03/01 lịch TRE còn dày. Phải qua mục "Tránh trùng lịch TRE" |
+| Lịch đăng | 2 bài bán hàng mỗi ngày (Vy chốt 25/12/2026), ngoài 2 bài TRE. Giờ Việt Nam. Khung giờ đề xuất 07:00 và 17:00, bắt đầu 02/01/2027, CHỜ VY CHỐT. Phải qua mục "Tránh trùng lịch TRE" |
+| Cỡ lô tuần | 14 bài, thứ Hai đến Chủ nhật. Không đủ chuyện thật, ảnh thật hoặc sản phẩm qua cổng thì soạn ít hơn và báo Vy còn thiếu gì, không viết cho đủ số |
 | Nhịp duyệt | Soạn xong thứ Sáu, Vy duyệt trước 21:00 Chủ nhật (đề xuất) |
 | Người duyệt | Vy |
 | Nơi để bản duyệt | Thư mục "Lô bài" trong Drive dự án "STVW - MKT bán hàng Vy", kèm một bản trong thư mục dự án trên máy Vy |
@@ -32,8 +33,8 @@ Mọi bài liên quan Siêu thị Vietwise đều tag trang https://www.facebook
 ## Tránh trùng lịch TRE
 Vy dặn 25/12/2026: bài bán hàng không trùng lịch tuyến nội dung TRE trên cùng trang.
 - Cùng ngày với bài TRE thì được, miễn là khác khung giờ (Vy chốt lại 25/12/2026). Không xếp trùng giờ với bài TRE hay với bài bán hàng khác.
-- Khoảng cách giữa hai bài: ít nhất 3 tiếng (trợ lý tự chọn, Vy chưa chốt).
-- Số bài bán hàng mỗi ngày: CHỜ VY CHỐT.
+- Khoảng cách giữa hai bài: ít nhất 2 tiếng (trợ lý tự chọn, Vy chưa chốt).
+- Bài TRE ngày thường ở 12:00 và 20:30, vài ngày có thêm 09:00.
 - Trước mỗi lần xếp lịch, và một lần nữa ngay trước khi hẹn giờ, xem lịch TRE thật, không dựa vào trí nhớ:
   1. Dòng "Lịch đăng" và mục "Thử giờ đăng" trong `../tre-lo-bai-tuan/cau-hinh.md`.
   2. Lô bài TRE của đúng tuần đó trên Drive, vì lô có thể dày hơn kế hoạch gốc. Chỉ mở khi Vy đã cho phép; chưa được thì hỏi Vy ngày giờ các bài TRE.
@@ -51,7 +52,7 @@ Vy dặn 25/12/2026. Mỗi lần soạn lô bài, mở lại các danh mục dư
 5. Sản phẩm khác.
 
 - Ghi hạn của ưu đãi vào ghi chú. Ưu đãi hết hạn trước ngày bài lên thì không dùng. Các set Viba Giáng Sinh ghi áp dụng tới 30/12/2026 hoặc khi hết hàng.
-- Trong một tuần không để cả hai bài cùng một nhãn hàng, trừ khi Vy muốn.
+- Hai bài trong cùng một ngày không cùng nhãn hàng. Một sản phẩm không lên lại trong vòng 7 ngày, trừ khi Vy muốn. (Trợ lý tự chọn.)
 - Được ưu tiên vẫn phải qua đủ "Cổng chọn sản phẩm" bên dưới.
 
 ## Cách ghi giá
