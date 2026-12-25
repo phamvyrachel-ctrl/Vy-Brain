@@ -73,10 +73,11 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Giá, tình trạng hàng: trang cửa hàng số 16 của Vy, https://sieuthivietwise.vn/16/cham-soc-da-mat.html
 - Công dụng, đơn vị công bố: phiếu công bố trong hồ sơ sản phẩm của siêu thị (repo siêu thị, chỉ đọc).
 - Câu chuyện Siêu thị Vietwise: kho tài liệu STVW trên Drive (thư mục Vy đã cho phép) và fanpage https://www.facebook.com/sieuthivietwise (tham khảo, không chép bài).
+- Link và tư liệu Viba: thư mục "VIBA - CONTENT" trên Drive, Vy cho phép 25/12/2026. Chỉ đọc. Mở lại mỗi lần soạn bài Viba vì Vy có thể thêm tệp. Khi đóng gói skill đầy đủ thì phải kèm nguồn này. Link các thư mục Drive nằm ở tệp `nguon-drive.md` trong thư mục backup trên Drive dự án, không ghi vào repo công khai.
 - Chuyện của Vy: `ho-so/`, bài tạp chí Sống Có Hiếu số 02, và lời Vy kể. Không có thì hỏi, không tự nghĩ ra.
 
 ## Ảnh
-- Nguồn đang được phép: ảnh Vy để trong thư mục dự án trên máy Vy (có nhiều ảnh Vy áo dài hồng cầm từng sản phẩm, xem trước), và thư mục ảnh "VY PHẠM - GDKD Siêu Thị Vietwise" trên Drive. Thư mục khác phải hỏi Vy từng lần.
+- Nguồn đang được phép: ảnh Vy để trong thư mục dự án trên máy Vy (có nhiều ảnh Vy áo dài hồng cầm từng sản phẩm, xem trước), thư mục ảnh "VY PHẠM - GDKD Siêu Thị Vietwise" và thư mục "VIBA - CONTENT" trên Drive. Thư mục khác phải hỏi Vy từng lần.
 - Kiểu `phu`: ảnh dọc có khoảng trống phía trên, chữ nằm ở khoảng trống đó. Kiểu `khung`: ảnh ở trên, chữ ở dưới.
 - Chỉ cắt khung và thêm chữ. Không chỉnh mặt, da, dáng người. Chữ không đè lên mặt.
 - Không ghép Vy với sản phẩm mà Vy không chụp cùng.
