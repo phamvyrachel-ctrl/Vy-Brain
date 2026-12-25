@@ -77,7 +77,9 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Chuyện của Vy: `ho-so/`, bài tạp chí Sống Có Hiếu số 02, và lời Vy kể. Không có thì hỏi, không tự nghĩ ra.
 
 ## Ảnh
-- Nguồn đang được phép: ảnh Vy để trong thư mục dự án trên máy Vy (có nhiều ảnh Vy áo dài hồng cầm từng sản phẩm, xem trước), thư mục ảnh "VY PHẠM - GDKD Siêu Thị Vietwise" và thư mục "VIBA - CONTENT" trên Drive. Thư mục khác phải hỏi Vy từng lần.
+- Nguồn đang được phép: ảnh Vy để trong thư mục dự án trên máy Vy (có nhiều ảnh Vy áo dài hồng cầm từng sản phẩm, xem trước), thư mục ảnh "VY PHẠM - GDKD Siêu Thị Vietwise" và thư mục "VIBA - CONTENT", kho ảnh "1. HÌNH ẢNH MEMORY" (Vy cho phép 25/12/2026) trên Drive. Thư mục khác phải hỏi Vy từng lần.
+- Trong kho "1. HÌNH ẢNH MEMORY" chỉ dùng ảnh Vy và ảnh Viba. Không mở, không dùng ảnh em bé và ảnh gia đình, trừ khi Vy chỉ đích danh tấm đó. Ảnh có mặt người khác thì cần họ đồng ý. Danh sách ảnh đã xem nằm ở `nguon-drive.md`.
+- Ảnh Vy cầm sản phẩm nào thì chỉ dùng cho bài về sản phẩm đó, và sản phẩm phải qua "Cổng chọn sản phẩm".
 - Kiểu `phu`: ảnh dọc có khoảng trống phía trên, chữ nằm ở khoảng trống đó. Kiểu `khung`: ảnh ở trên, chữ ở dưới.
 - Chỉ cắt khung và thêm chữ. Không chỉnh mặt, da, dáng người. Chữ không đè lên mặt.
 - Không ghép Vy với sản phẩm mà Vy không chụp cùng.
