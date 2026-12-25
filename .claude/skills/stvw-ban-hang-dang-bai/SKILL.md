@@ -18,7 +18,7 @@ Gọi tên mà không kèm việc: báo bảng ngắn gồm bài nào CHỜ DUY�
 - Khi được bảo tắt đăng bài: chuyển công tắc sang TẮT, rồi kể các bài đã hẹn còn nằm trên nền tảng và hỏi có hủy không.
 
 ## 1. Soạn lô bài
-1. Tuần cần soạn tính từ thứ Hai đến hết Chủ nhật. Mở các bản duyệt đang có, liệt kê ngày đã có bài. Chỉ soạn ngày còn thiếu, không tạo bản thứ hai.
+1. Tuần cần soạn tính từ thứ Hai đến hết Chủ nhật. Mở các bản duyệt đang có, liệt kê ngày đã có bài. Chỉ soạn ngày còn thiếu, không tạo bản thứ hai. Xếp ngày theo mục "Tránh trùng lịch TRE" trong cấu hình trước khi viết.
 2. Đọc giọng văn, mục "Chủ dự án hay chỉnh thế nào", và điều chỉnh trong báo cáo gần nhất.
 3. Chọn sản phẩm: mở các danh mục trong mục "Ưu tiên chọn sản phẩm" để lấy danh sách mới, rồi làm đủ mục "Cổng chọn sản phẩm" trong cấu hình trước khi viết. Không qua cổng thì đổi sản phẩm khác.
    Viết bài. Mỗi giá, con số, công dụng, câu chuyện phải có trong nguồn sự thật. Không có thì bỏ, hoặc để trống và hỏi trong ghi chú. Không bịa lời khách.
@@ -35,7 +35,7 @@ Trước khi bắt đầu:
 Làm từng bài:
 1. Đọc lại bản duyệt. Chỉ lấy bài ĐÃ DUYỆT không kèm điều kiện; đọc cả phần chữ sau dòng Trạng thái. Còn ghi chú chưa xử lý thì chưa hẹn bài đó, và nếu còn dưới 12 tiếng tới giờ đăng thì nhắn Vy ngay.
 2. Mở lại link sản phẩm ở cửa hàng số 16: link còn chạy, còn hàng, đúng giá. Đối chiếu lại giá, con số, ngày tháng với nguồn sự thật. Lệch thì không hẹn, hỏi Vy bên nào đúng.
-3. Mở danh sách bài đã lên lịch. Bài này đã có thì chỉ sửa trạng thái, không hẹn lần hai.
+3. Mở danh sách bài đã lên lịch. Bài này đã có thì chỉ sửa trạng thái, không hẹn lần hai. Ngày đó đã có bài TRE thì không hẹn, làm theo mục "Tránh trùng lịch TRE" trong cấu hình.
 4. Dán chữ nguyên văn. Chụp màn hình, kiểm dấu tiếng Việt, emoji, xuống dòng.
    Tag trang Siêu thị Vietwise: dán chữ không tự thành tag. Xóa chỗ `@Siêu thị Vietwise`, gõ lại `@Siêu thị Vietwise`, chọn đúng trang facebook.com/sieuthivietwise trong danh sách hiện ra. Kiểm tên trang đã đổi thành tag. Không chọn được đúng trang thì không hẹn bài, báo Vy.
 5. Đưa ảnh lên theo cách ghi trong cấu hình. Kiểm đúng ảnh, không bị cắt. Không đưa được ảnh: không hẹn bài thiếu ảnh, gửi Vy chữ, ảnh và giờ để tự hẹn.

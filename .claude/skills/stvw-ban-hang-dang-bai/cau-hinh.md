@@ -5,7 +5,7 @@
 | Công tắc hẹn giờ | TẮT |
 | Chủ đề, người đọc, mục tiêu | Sản phẩm xanh, lành ở Siêu thị Vietwise và chuyện thật của Vy khi chọn, dùng, bán. Cho người thích đồ an toàn cho cả nhà, muốn mua nhanh mà vẫn yên tâm. Để người đọc bấm vào cửa hàng số 16 của Vy và nhắn hỏi Vy |
 | Kênh đăng | Facebook cá nhân của Vy https://www.facebook.com/vy.pham.311 |
-| Lịch đăng | Thứ Tư và thứ Bảy, 20:30, giờ Việt Nam (đề xuất, chờ Vy chốt). Từ 02/01/2027 vì tới hết 31/12 trang đã có 2 bài TRE mỗi ngày. Không trùng ngày bài TRE (thứ Ba, thứ Năm, Chủ nhật) |
+| Lịch đăng | Thứ Tư và thứ Bảy, 20:30, giờ Việt Nam (đề xuất, chờ Vy chốt). Ngày bắt đầu chờ Vy chốt, đề xuất thứ Tư 06/01/2027 vì tuần 28/12 đến 03/01 lịch TRE còn dày. Phải qua mục "Tránh trùng lịch TRE" |
 | Nhịp duyệt | Soạn xong thứ Sáu, Vy duyệt trước 21:00 Chủ nhật (đề xuất) |
 | Người duyệt | Vy |
 | Nơi để bản duyệt | Thư mục "Lô bài" trong Drive dự án "STVW - MKT bán hàng Vy", kèm một bản trong thư mục dự án trên máy Vy |
@@ -28,6 +28,17 @@ Chỗ nào gắn link bán hàng (bình luận đầu tiên hay thân bài) thì
 
 ## Tag trang Siêu thị Vietwise
 Mọi bài liên quan Siêu thị Vietwise đều tag trang https://www.facebook.com/sieuthivietwise trong thân bài (Vy dặn 25/12/2026). Trong bản nháp viết `@Siêu thị Vietwise`, mặc định ở dòng tên và vai trò của Vy cuối bài. Tag một lần mỗi bài.
+
+## Tránh trùng lịch TRE
+Vy dặn 25/12/2026: bài bán hàng không trùng lịch tuyến nội dung TRE trên cùng trang.
+- Không xếp bài bán hàng vào **ngày** đã có bài TRE. Trống giờ mà cùng ngày cũng không xếp.
+- Trước mỗi lần xếp lịch, và một lần nữa ngay trước khi hẹn giờ, xem lịch TRE thật, không dựa vào trí nhớ:
+  1. Dòng "Lịch đăng" và mục "Thử giờ đăng" trong `../tre-lo-bai-tuan/cau-hinh.md`.
+  2. Lô bài TRE của đúng tuần đó trên Drive, vì lô có thể dày hơn kế hoạch gốc. Chỉ mở khi Vy đã cho phép; chưa được thì hỏi Vy các ngày có bài TRE.
+  3. Danh sách bài đã lên lịch trên Facebook, khi có Chrome.
+- Ba nơi khác nhau thì coi ngày nào có ở bất kỳ nơi nào là ngày bận.
+- Trùng thì dời bài bán hàng, không động vào bài TRE. Tìm ngày trống gần nhất trong thứ Hai, Tư, Sáu, Bảy, đề xuất cho Vy. Tuần không còn ngày trống thì bỏ bài bán hàng tuần đó và báo Vy.
+- Bài đã ĐÃ DUYỆT hoặc ĐÃ HẸN GIỜ mà lịch TRE đổi thành trùng: báo Vy, chờ Vy chốt ngày mới.
 
 ## Ưu tiên chọn sản phẩm
 Vy dặn 25/12/2026. Mỗi lần soạn lô bài, mở lại các danh mục dưới đây ở cửa hàng số 16, vì tên và sản phẩm đổi theo tháng, theo dịp. Chọn theo thứ tự:
@@ -75,6 +86,7 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 
 ## Bảng soát từng bài
 - Đúng giọng, đúng cách gọi người đọc.
+- Ngày đăng không có bài TRE (đã xem lịch thật), ghi trong ghi chú đã xem ở đâu, ngày nào.
 - Mọi con số, giá, công dụng có trong nguồn sự thật; ghi nguồn ở phần ghi chú.
 - Câu mở, ảnh, thân bài cùng một ý.
 - Có dòng báo bài giới thiệu sản phẩm ngay dưới tiêu đề, và dòng nói rõ vai trò của Vy ở cuối bài. Hai dòng này nằm trong thân bài, không đẩy xuống bình luận.
