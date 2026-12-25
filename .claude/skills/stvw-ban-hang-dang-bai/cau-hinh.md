@@ -129,7 +129,7 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Trong kho "1. HÌNH ẢNH MEMORY" chỉ dùng ảnh Vy và ảnh Viba. Ảnh khác chỉ mở khi Vy chỉ đích danh. Ảnh có mặt người khác thì cần họ đồng ý. Danh sách ảnh đã xem nằm ở `nguon-drive.md`.
 - Ảnh sản phẩm trong kho tài liệu của siêu thị (chỉ đọc) dùng được khi không có ảnh Vy cầm món đó. Đúng loại, đúng quy cách đang bán.
 - Ảnh Vy cầm sản phẩm nào thì chỉ dùng cho bài về sản phẩm đó, và sản phẩm phải qua "Cổng chọn sản phẩm".
-- Kiểu `phu`: ảnh dọc có khoảng trống tối màu phía trên, chữ nằm ở đó; nền sáng thì chữ khó đọc, dùng `khung`. Kiểu `khung`: ảnh ở trên, chữ ở dưới. Kiểu `the kem` (bài kể chuyện) và `the xanh` (VƯỜN GAME HỌC): thẻ chữ, dùng khi không có ảnh thật hợp.
+- Các kiểu cũ, chỉ dùng khi Vy bảo. Kiểu `phu`: ảnh dọc có khoảng trống tối màu phía trên, chữ nằm ở đó; nền sáng thì chữ khó đọc, dùng `khung`. Kiểu `khung`: ảnh ở trên, chữ ở dưới. Kiểu `the kem` (bài kể chuyện) và `the xanh` (VƯỜN GAME HỌC): thẻ chỉ có chữ, nay không dùng nữa.
 - Chỉ cắt khung và thêm chữ. Không chỉnh mặt, da, dáng người. Chữ không đè lên mặt.
 - **Luôn chừa khoảng trống phía trên đầu, không cắt vào tóc hay đầu (Vy dặn 25/12/2026).** Chỉnh "vị trí cắt" rồi nhìn lại từng ảnh có người trước khi đưa vào bản duyệt. Ảnh dài mà cần thấy cả món đang cầm thì dùng `khung cao` hoặc `noi`.
 - **Ảnh phải nổi, không nhạt, không chìm (Vy dặn 25/12/2026).** Dùng màu nhân hiệu với tương phản mạnh: navy, cam, kem; chữ đậm. **Vy đã chọn mẫu A, kiểu `noi`** (nền navy, chữ ở trên, ảnh trong khung kem viền cam lệch). Dùng `noi` cho mọi bài bán hàng, không dùng các kiểu cũ trừ khi Vy bảo.
