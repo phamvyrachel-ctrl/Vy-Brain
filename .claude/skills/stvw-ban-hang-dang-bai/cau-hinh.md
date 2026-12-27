@@ -116,7 +116,9 @@ Lỗi đã gặp:
 Vy cho phép 26/12/2026:
 - **Dán và ghim:** vài phút sau khi mỗi bài bán hàng của lô này lên (07:00, 15:00, 18:00), dán đúng nguyên văn bình luận đầu tiên đã duyệt rồi ghim. Mỗi bài một lần; bài đã có bình luận đó thì không dán nữa. Bài kể chuyện không có bình luận thì bỏ qua. Cần máy và Chrome của Vy đang mở; không làm được thì báo Vy, kèm chữ để Vy tự dán.
 - **Mỗi tối:** đọc bình luận mới dưới các bài bán hàng, soạn sẵn câu trả lời theo giọng Vy, gửi Vy một tin. **Vy gật mới đăng.** Chuyện sức khỏe, giá riêng, quan điểm của Vy: nêu ra để Vy tự trả lời. Không có bình luận mới thì không nhắn.
-- Nút ghim: CHƯA THỬ. Thử lần đầu xong thì ghi kết quả vào đây.
+- Nút ghim: thử 27/12/2026 trên facebook.com bằng máy tính, menu ba chấm của bình luận chỉ có "Chỉnh sửa" và "Xóa", không có nút ghim. Trợ lý chỉ dán, không ghim được. Chưa biết ứng dụng trên điện thoại có nút này không.
+- Cách dán đã chạy được: ở trang cá nhân, cuộn tới bài, bấm ô "Bình luận dưới tên Vy Pham" ngay dưới bài, gõ từng dòng, xuống dòng bằng Shift+Enter, đọc lại chữ và tên bài, rồi Enter để gửi.
+- Lượt nào máy tắt thì lượt sau dán bù mọi bài còn thiếu.
 
 ## Cách ghi giá
 - **Mặt nạ Viba (Vy dặn 25/12/2026):** không bao giờ chỉ ghi giá 1 miếng. Luôn ghi cả hai: "79.000đ một miếng, combo 5 miếng 299.000đ".
