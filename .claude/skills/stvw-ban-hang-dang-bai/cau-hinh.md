@@ -19,6 +19,8 @@
 
 ## Chỗ đặt link
 Link sản phẩm để ở **bình luận đầu tiên**, trợ lý dán và ghim khi bài lên (Vy cho phép 26/12/2026). Thân bài ghi "Link Vy để ở bình luận đầu tiên".
+- **Đúng từng món (Vy dặn 27/12/2026):** link trỏ thẳng trang của đúng sản phẩm, đúng loại hũ hay hộp trong ảnh bài. Không dùng link nhóm sản phẩm như "Mật ong & siro". Món không có trang riêng thì báo Vy trước khi hẹn. Khi soạn, mở từng link kiểm còn hàng.
+- **Sát giờ đăng (Vy dặn 27/12/2026):** dán trong khoảng 15 phút đầu sau khi bài lên. Lịch chạy lúc 07:01, 15:01, 18:01; cần máy và Chrome của Vy đang mở đúng giờ đó.
 - Vì sao: báo chuyên ngành đưa tin Facebook đang giới hạn 2 bài có link mỗi tháng với trang chuyên nghiệp không trả phí, còn bình luận thì không giới hạn ([Social Media Examiner, 05/02/2026](https://www.socialmediaexaminer.com/what-facebooks-new-link-rules-mean-for-your-2026-strategy/)). Đây không phải tài liệu của Meta, và chưa kiểm trên trang của Vy.
 - Về luật: trong các điều đã đọc (Luật Quảng cáo sửa đổi 75/2025 Điều 23, Nghị định 342/2025 Điều 4) không thấy quy định link phải nằm ở đâu. Điều phải có là dấu hiệu nhận ra bài quảng cáo, đủ thông tin mỹ phẩm, và trang mà link dẫn tới cũng phải đúng luật. Đây không phải tư vấn pháp lý.
 
