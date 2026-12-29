@@ -1,0 +1,30 @@
+{
+  "ten": "Quy trình TRE trên Facebook",
+  "mo_ta": "Sơ đồ quy trình hằng tuần của bài TRE trên Facebook cá nhân: soạn bài, audit, duyệt, hẹn giờ, trả lời bình luận, báo cáo. Ô xanh là việc Claude làm, ô cam là việc chị Vy làm, ô tím là nơi lưu. Đọc từ trên xuống.",
+  "cap_nhat": "29/12/2026",
+  "nguon": "bộ skill Trợ lý TRE, skill tre-audit và 5 lịch chạy đang bật của dự án TRE cùng Vy",
+  "cach_sua": "Cập nhật sơ đồ quy trình TRE: ...",
+  "chu_giai": ["Em làm (Claude)", "Chị làm", "Nơi lưu"],
+  "hang": [
+    [{"loai": "xam", "ten": "Kế hoạch 13 tuần TRE™ trên Facebook", "phu": ["Sách của thầy David, kho ảnh thật và giọng văn của chị"]}],
+    [{"loai": "may", "ten": "1a. Viết bài cho tuần sau", "phu": ["Thứ Sáu 8:47, chỉ soạn ngày chưa có bài"]},
+     {"loai": "may", "ten": "1b. Làm ảnh cho từng bài", "phu": ["Ảnh thật hoặc hình vẽ, đúng ý bài"]}],
+    [{"loai": "may", "ten": "2. Tự soát, gom cả tuần vào một Google Doc", "phu": ["Ảnh nằm ngay trên bài, trạng thái \"CHỜ DUYỆT\""]}],
+    [{"loai": "may", "ten": "3. Audit độc lập", "phu": ["Thứ Bảy 9:41, một agent riêng chấm lỗi, chỉ đọc, không sửa"]}],
+    [{"loai": "nguoi", "ten": "Chị chọn lỗi cần sửa", "phu": ["Nhắn \"sửa 1, 3\" hoặc \"bỏ 2\""]}],
+    [{"loai": "may", "ten": "4. Sửa lỗi chị chọn, nhắc chị duyệt", "phu": ["Chủ nhật 18:11, gửi link Doc và danh sách bài"]}],
+    [{"loai": "nguoi", "ten": "Chị duyệt cả lô một lần", "phu": ["Ghi \"ĐÃ DUYỆT\" trong Doc. Chị chưa duyệt thì em chưa hẹn giờ"]}],
+    [{"loai": "may", "ten": "5. Hẹn giờ bài đã duyệt lên Facebook", "phu": ["21:13 mỗi tối, tối đa 3 bài một lần, cần Chrome trên máy chị đang mở"]}],
+    [{"loai": "xam", "ten": "Facebook tự đăng bài ảnh", "phu": ["Đúng giờ đã hẹn, máy chị không cần mở"]},
+     {"loai": "nguoi", "ten": "Chị tự đăng reel", "phu": ["Em gửi sẵn video và caption tối hôm trước"]}],
+    [{"loai": "may", "ten": "6. Quét và trả lời bình luận", "phu": ["Khi chị gọi \"Trợ lý TRE, quét bình luận\". Hỏi giá, sức khỏe thì em báo chị"]}],
+    [{"loai": "nguoi", "ten": "Chị trả lời tin nhắn hỏi tập", "phu": ["Hỏi sức khỏe, báo phí, chốt lịch tập"]}],
+    [{"loai": "may", "ten": "7. Đọc số liệu, viết báo cáo so sánh", "phu": ["Thứ Hai 9:19, chọn một điều cần đổi cho lô bài sau"]}],
+    [{"loai": "luu", "ten": "Google Drive TRE", "phu": ["Lô bài, ảnh, báo cáo,", "bảng đo lường"]},
+     {"loai": "luu", "ten": "Thư mục dự án", "phu": ["Sổ lỗi audit,", "bản audit, nguồn ảnh"]},
+     {"loai": "luu", "ten": "Bộ não Vy-brain", "phu": ["Skill, quy tắc,", "bản sao kết quả audit"]}]
+  ],
+  "chan": ["Lịch em tự chạy mỗi tuần (giờ Việt Nam):",
+           "thứ Sáu 8:47 soạn bài, thứ Bảy 9:41 audit, Chủ nhật 18:11 nhắc duyệt,",
+           "thứ Hai 9:19 báo cáo; riêng 21:13 tối nào em cũng kiểm lô bài và hẹn giờ"]
+}
