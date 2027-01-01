@@ -40,6 +40,27 @@ Nhóm tập <số> người - Ngày <d.m.yyyy>
 Link tệp: `https://drive.google.com/file/d/<id>/view?usp=sharing`. Phiếu: link mở tài liệu.
 Phần nào thiếu thì ghi "(chưa có)" và nói với Vy, không đoán.
 
+## Video buổi tập: sắp xếp theo nội dung, từ đầu tới cuối
+Tên tệp: `<số>. TRE NHÓM - <phần>.mov`, đúng thứ tự dưới đây. Điểm cắt nhận theo câu Vy nói.
+
+| Số | Phần | Mở đầu bằng | Gồm, kết thúc |
+|---|---|---|---|
+| 1 | giới thiệu | hỏi thăm cơ thể, tâm trí | TRE là gì, thầy Berceli, bối cảnh, video đường cong hệ thần kinh, scan cơ thể và chấm thang điểm; kết khi mời đứng lên |
+| 2 | lưu ý trước tập | "Một số lưu ý trước khi tập" | gối thả lỏng, lắc chân, ngưỡng 70%; kết khi mời vào bài đầu |
+| 3 | Bài 1 | "Bài tập đầu tiên" (mắt cá chân) | kết khi thả lỏng chân |
+| 4 | Bài 2 | "bài tập số hai" (bắp chân) | kết khi lắc chân |
+| 5 | Bài 3 | "bài tập số ba" (đùi sau, mông) | xong cả hai chân |
+| 6 | Bài 4 | "bài tập số 4" (cơ háng) | thả lỏng tay chân |
+| 7 | Bài 5 | "Bài số 5" (cơ thắt lưng chậu) | đứng lên thả lỏng |
+| 8 | Bài 6 | "Bài số sáu" (đùi trước và sau) | lắc chân, trước bài 7 |
+| 9 | Bài 7 hướng dẫn | mời nằm xuống thảm | tư thế, 3 lần khép, cách dừng rung; chưa rung thật |
+| 10 | Bài 7 rung | tay thả lỏng, chụm lòng bàn chân | rung, khóa rung, nghỉ |
+| 11 | cảm nhận | "nhúc nhích nhẹ ngón tay ngón chân" | ngồi dậy, uống nước, chia sẻ, hỏi đáp, dặn dò |
+
+Kiểm: đủ 11 tệp; đọc lời từng tệp trên Drive (có bản chép lời) xem nội dung khớp tên và đúng thứ tự. Bản chép lời không có mốc giờ và hay sai chữ, không dùng để đăng nguyên văn.
+Cắt video gốc: chưa làm thử. Cần tệp gốc trên máy Vy và phiên điều khiển máy có ffmpeg; không cắt trực tiếp trên Drive được.
+Video có mặt và lời kể của người tập: không đăng, không gửi ai ngoài tin báo cáo Vy tự gửi.
+
 ## Không được
 - Không gửi tin, không gửi email, không đổi quyền chia sẻ. Nhắc Vy kiểm chị Dung mở được link.
 - Không đưa tên, câu trả lời, link Drive của người tập vào repo (công khai) hay memory.
