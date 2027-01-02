@@ -19,7 +19,20 @@ Gọi tên mà không kèm việc: báo bảng ngắn gồm bài nào CHỜ DUY�
 - **Bài ĐÃ HẸN GIỜ mà bản duyệt thay đổi, hoặc Vy muốn dừng:** bản cũ vẫn nằm trên nền tảng và sẽ tự lên. Báo Vy ngay kèm giờ bài sẽ lên; chỉ hủy hay thay bài đã hẹn khi Vy nói rõ.
 - Khi được bảo tắt đăng bài: chuyển công tắc sang TẮT, rồi kể các bài đã hẹn còn nằm trên nền tảng và hỏi có hủy không.
 
+## Quy trình một tuần (Vy dặn 02/01/2027: "theo quy trình bài bản")
+Chưa xong bước trước thì không qua bước sau, kể cả khi bị hối. Vy muốn bỏ bước nào thì Vy nói rõ.
+1. **Báo cáo tuần** (mục 4): số từng bài từ Thư viện nội dung trên Facebook, lưu số gốc và báo cáo vào `bao-cao/` của dự án, backup Drive.
+2. **Đánh giá độc lập:** chạy skill `stvw-ban-hang-audit`. Người soạn không tự chấm.
+3. **Vy chốt** điều cần đổi, trên một thẻ chọn.
+4. **Soạn lô** (mục 1), ghi điều vừa chốt ở đầu bản duyệt. Audit chạy thêm một lần trên lô này trước khi gửi Vy.
+5. **Vy duyệt một lần.**
+6. **Hẹn giờ** (mục 2), đối chiếu lại lịch Facebook.
+7. **Kiểm mỗi tối** (mục 3), cập nhật sổ.
+
+Bài Vy nhờ gấp thì làm riêng, không đẩy cả lô đi tắt.
+
 ## 1. Soạn lô bài
+0. Kiểm: báo cáo tuần và audit của lô trước đã có, Vy đã chốt điều đổi. Chưa có thì làm trước.
 1. Tuần cần soạn tính từ thứ Hai đến hết Chủ nhật. Mở các bản duyệt đang có, liệt kê ngày đã có bài. Chỉ soạn ngày còn thiếu, không tạo bản thứ hai. Xếp ngày giờ theo mục "Tránh trùng lịch TRE" trong cấu hình trước khi viết.
 2. Đọc giọng văn, mục "Chủ dự án hay chỉnh thế nào", và điều chỉnh trong báo cáo gần nhất.
 3. Chọn sản phẩm: mở các danh mục trong mục "Ưu tiên chọn sản phẩm" để lấy danh sách mới, rồi làm đủ mục "Cổng chọn sản phẩm" trong cấu hình trước khi viết. Không qua cổng thì đổi sản phẩm khác.

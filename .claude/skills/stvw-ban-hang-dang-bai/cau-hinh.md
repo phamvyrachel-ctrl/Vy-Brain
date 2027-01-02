@@ -2,7 +2,7 @@
 
 | Mục | Giá trị |
 |---|---|
-| Công tắc hẹn giờ | BẬT. Lô 26/12/2026 đến 03/01/2027 đã hẹn đủ 27 bài. Lô 04/01 đến 10/01/2027 (21 bài) CHỜ DUYỆT, chỉ hẹn khi Vy nhắn "đăng hết" |
+| Công tắc hẹn giờ | BẬT. Lô 26/12/2026 đến 03/01/2027 đã hẹn đủ 27 bài. Lô 04/01 đến 10/01/2027 (21 bài) Vy đã duyệt 02/01/2027, chưa hẹn: chờ Vy chốt theo báo cáo tuần |
 | Chủ đề, người đọc, mục tiêu | Sản phẩm xanh, lành ở Siêu thị Vietwise và chuyện thật của Vy khi chọn, dùng, bán. Cho người thích đồ an toàn cho cả nhà, muốn mua nhanh mà vẫn yên tâm. Để người đọc bấm vào cửa hàng số 16 của Vy và nhắn hỏi Vy |
 | Kênh đăng | Facebook cá nhân của Vy https://www.facebook.com/vy.pham.311 |
 | Lịch đăng | 3 bài bán hàng mỗi ngày từ 26/12/2026 (Vy chốt 25/12/2026), ngoài bài TRE. Giờ Việt Nam: 07:00, 15:00, 18:00. Phải qua mục "Tránh trùng lịch TRE" |
@@ -194,6 +194,9 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Ưu đãi, set theo dịp còn hạn vào ngày bài lên.
 - Đủ kết bài. Không trùng ý với bài liền trước.
 - Không có điều trong danh sách không được viết: theo `nao-bo/dieu-khong-lam.md`. Thêm cho bài bán hàng: không nói mỹ phẩm như thuốc (trị, chữa, đặc trị, hết mụn), không "tốt nhất", "an toàn tuyệt đối", không khan hiếm giả, không dùng hình hay lời bác sĩ, không đưa giá nhập hay chiết khấu nội bộ ra ngoài
+- Ảnh món ăn: đúng loại đang bán, thành phần nhìn thấy trong ảnh (mè, đậu phộng...) khớp thành phần ghi trong bài (audit 02/01/2027).
+- Chữ trên ảnh đọc một mình không gây hiểu ngược về sản phẩm. Câu mở và chữ trên ảnh hỏi cùng một điều.
+- Trang link: mở ra xem giá, ảnh, hạn ưu đãi, quà tặng còn đúng với bài không. Giá khớp mà ảnh trang còn deal cũ thì báo Vy.
 
 ## Chủ dự án hay chỉnh thế nào
 (Ghi sau mỗi lần Vy sửa bài: ngày, câu nháp, câu đã sửa, điều rút ra.)
@@ -209,3 +212,5 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 | 25/12/2026 | Bài mặt nạ mở bằng cảnh mệt rồi vào sản phẩm ngay giữa bài | Vy muốn kể chuyện từ những ngày đầu làm Viba | Chuyện thật là chính, sản phẩm chỉ nhắc nhẹ ở cuối, có bài không bán gì |
 | 02/01/2027 | Khung vàng, hồng sen, xanh lá rực; áo nhân vật đổi màu theo bài | "đã đi quá xa bộ màu nhân hiệu của Vy, nhân vật màu không nhất quán" | Muốn khác loạt TRE thì đổi khung và bố cục, không đổi bộ màu. Nhân vật khóa một màu |
 | 02/01/2027 | Ảnh sản phẩm lấy từ web | "sao hình ảnh sản phẩm xấu vậy, và nhìn không sinh động" | Vào kho ảnh Marketing trước khi dựng |
+| 02/01/2027 | Bài 1: "Viết một chữ thôi, cho Vy cùng biết với nha." | "Viết một vài chữ cho chủ đích một ngày, chia sẻ Vy cùng biết với nha." | Vy thích câu mời nói rõ làm gì, để làm gì |
+| 02/01/2027 | Soạn lô mới trước khi có báo cáo lô cũ | "làm gì thì cũng theo quy trình bài bản chứ, sao lại làm như chat vậy" | Đi đủ 7 bước trong SKILL.md |
