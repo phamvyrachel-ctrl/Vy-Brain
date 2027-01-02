@@ -91,7 +91,7 @@ Rút từ bài mở đầu chuỗi, 22/12/2026:
 - Đọc sách bằng công cụ đọc của Drive chỉ ra tới trang 72; muốn chắc một từ không có trong sách thì tìm trong trình xem PDF (140 trang).
 - Không đăng video dạy từng động tác của 7 bài tập. Reel cảnh buổi tập và phần grounding thì được.
 - Người tập: chỉ dùng khi đã đồng ý bằng văn bản; tên viết tắt; không địa chỉ; không cận mặt trẻ em.
-- Không trả giá trong bình luận; người hỏi giá thì nhắn riêng.
+- Không báo chi phí tập trên bài đăng (Vy dặn 02/01/2027): bài, ảnh và bình luận không ghi mức giá, cũng không ghi "có phí". Người hỏi giá thì Vy nhắn riêng.
 - Chặng Kể chuyện và bài trải nghiệm: không chèn lời bán.
 
 ## Bảng thuật ngữ TRE™
