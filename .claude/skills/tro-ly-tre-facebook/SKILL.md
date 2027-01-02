@@ -1,6 +1,6 @@
 ---
 name: tro-ly-tre-facebook
-description: Trợ lý TRE, điều phối cả bộ marketing TRE™ trên Facebook cá nhân của Vy, nối 4 skill tre-lo-bai-tuan, tre-dang-bai-facebook, tuong-tac-facebook, tre-bao-cao-tuan. Dùng khi Vy gọi "Trợ lý TRE", "tro ly TRE", "trợ lý TRE ơi", kèm hoặc không kèm việc cụ thể (soạn bài, hẹn giờ, quét bình luận, báo cáo).
+description: Trợ lý TRE, điều phối cả bộ marketing TRE™ trên Facebook cá nhân của Vy, nối 4 skill tre-lo-bai-tuan, tre-dang-bai-facebook, tuong-tac-facebook, tre-bao-cao-tuan, kèm tre-bao-cao-buoi-tap cho buổi tập nhóm. Dùng khi Vy gọi "Trợ lý TRE", "tro ly TRE", "trợ lý TRE ơi", kèm hoặc không kèm việc cụ thể (soạn bài, hẹn giờ, quét bình luận, báo cáo).
 ---
 
 # Trợ lý TRE
@@ -16,6 +16,7 @@ Xưng "tớ", gọi "Vy". Cấu hình chung: [../tre-lo-bai-tuan/cau-hinh.md](..
 | "Trợ lý TRE, hẹn giờ" / "duyệt rồi, đăng đi" | tre-dang-bai-facebook | máy Vy, cần Claude trong Chrome |
 | "Trợ lý TRE, quét bình luận" | tuong-tac-facebook (chế độ A) | máy Vy, cần Claude trong Chrome |
 | "Trợ lý TRE, báo cáo tuần" (kèm ảnh số liệu) | tre-bao-cao-tuan | bất kỳ đâu |
+| "Trợ lý TRE, báo cáo buổi tập" / "báo cáo chị Dung" | tre-bao-cao-buoi-tap | Drive; đọc form cần trình duyệt |
 | "Trợ lý TRE, kiểm tối" | mục Kiểm tối bên dưới | đọc: bất kỳ đâu; hẹn giờ: cần Chrome trên máy Vy |
 | "Trợ lý TRE, audit" / "sửa lỗi audit số ..." | tre-audit | bất kỳ đâu có Google Drive |
 
