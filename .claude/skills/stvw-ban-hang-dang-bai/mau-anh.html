@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mẫu ảnh bài bán hàng STVW trên trang của Vy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=block">
+<style>
+  :root { --navy: #004369; --cam: #F28C38; --vang: #C8A45C; --kem: #F4EFE6; --xanh: #4F6F63; }
+  * { margin: 0; box-sizing: border-box; }
+  body { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: var(--kem); }
+  #anh { position: absolute; left: 0; top: 0; width: 1080px; object-fit: cover; }
+  #chu { position: absolute; }
+  #cau { font: 600 76px/1.1 'Cormorant Garamond'; white-space: pre-line; font-variant-numeric: lining-nums; }
+  #cau em { font-style: italic; color: var(--cam); }
+  #nhan { font: 600 27px/1.4 'Be Vietnam Pro'; }
+
+  /* phu: ảnh phủ kín, chữ nằm ở khoảng trống phía trên đầu */
+  .phu #anh { height: 1350px; }
+  .phu #chu { left: 70px; right: 70px; top: 28px; text-align: center; }
+  .phu #cau { color: var(--kem); font-size: 68px; line-height: 1.06; }
+  .phu #nhan { color: #E6D3A3; margin-bottom: 4px; }
+
+  /* khung: ảnh ở trên, chữ ở dưới */
+  .khung #anh { height: 930px; border-bottom: 5px solid var(--vang); }
+  .khung #chu { left: 80px; right: 80px; top: 962px; }
+  .khung #cau { color: var(--navy); font-size: 80px; }
+  .khung #nhan { color: var(--xanh); margin-bottom: 8px; }
+  .khung #ten { position: absolute; left: 80px; bottom: 58px; font: italic 600 42px/1.2 'Cormorant Garamond'; color: var(--navy); }
+  .phu #ten { display: none; }
+
+  /* khung cao: thêm vào khung khi cần chỗ cho cả đầu lẫn món đang cầm */
+  .khung.cao #anh { height: 1060px; }
+  .khung.cao #chu { top: 1080px; }
+  .khung.cao #cau { font-size: 70px; }
+  .khung.cao #ten { left: auto; right: 80px; bottom: 28px; font-size: 36px; }
+
+  /* the: thẻ chữ không có ảnh. xanh = nền xanh đậm cho VƯỜN GAME HỌC, kem = nền kem cho bài kể chuyện */
+  .the #anh { display: none; }
+  .the #chu { left: 100px; right: 100px; top: 50%; transform: translateY(-54%); }
+  .the #cau { font-size: 104px; line-height: 1.12; color: var(--navy); }
+  .the #nhan { font-size: 32px; color: var(--xanh); margin-bottom: 34px; }
+  .the #ten { position: absolute; left: 100px; bottom: 96px; font: italic 600 44px/1.2 'Cormorant Garamond'; color: var(--navy); }
+  .the { border: 26px solid #fff; box-shadow: inset 0 0 0 4px var(--vang); }
+  .the.xanh { background: var(--navy); border-color: var(--kem); }
+  .the.xanh #cau, .the.xanh #ten { color: var(--kem); }
+  .the.xanh #nhan { color: #E6D3A3; }
+
+  /* noi: mẫu nổi. Nền navy, chữ đậm ở trên, ảnh trong khung kem có viền cam lệch */
+  .noi { background: var(--navy); }
+  .noi #nen { position: absolute; left: 94px; top: 384px; width: 942px; height: 920px; background: var(--cam); border-radius: 40px; }
+  .noi #anh { left: 56px; top: 350px; width: 948px; height: 924px; border: 10px solid var(--kem); border-radius: 40px; }
+  .noi #chu { left: 64px; right: 64px; top: 56px; }
+  .noi #nhan { display: inline-block; font-size: 29px; font-weight: 700; line-height: 1; color: var(--navy); background: var(--cam); padding: 18px 30px; border-radius: 50px; text-transform: uppercase; margin-bottom: 22px; }
+  .noi #cau { font: 800 68px/1.18 'Be Vietnam Pro'; letter-spacing: -1.5px; color: #fff; }
+  .noi #cau em { font-style: normal; }
+  .noi #ten { position: absolute; right: 64px; top: 76px; font: italic 600 42px/1 'Cormorant Garamond'; color: #E6D3A3; }
+
+  /* noi the: thẻ chữ cùng kiểu, không có ảnh. Chữ navy trên thẻ kem, viền cam lệch */
+  .noi.the { border: 0; box-shadow: none; }
+  .noi.the #nen { top: 214px; height: 1090px; }
+  .noi.the #chu { left: 56px; right: auto; width: 948px; top: 180px; height: 1094px; transform: none; background: var(--kem); border-radius: 40px; padding: 0 76px; display: flex; align-items: center; }
+  .noi.the #nhan { position: absolute; left: 8px; top: -124px; margin: 0; }
+  .noi.the #cau { font-size: 80px; line-height: 1.24; color: var(--navy); }
+  .noi.the #cau em { color: #C85A0A; }
+  .noi.the #ten { left: auto; bottom: auto; }
+
+  /* sap: mẫu sạp hàng cho loạt bài siêu thị (Vy dặn 02/01/2027: khác loạt TRE nhưng vẫn đúng bộ màu gốc của Vy).
+     TRE dùng nền navy và kem; siêu thị dùng nền cam (sap cam), riêng VƯỜN GAME HỌC nền xanh lá (sap la). Không thêm màu ngoài bộ gốc. */
+  .sap { --nen: var(--cam); --chu: var(--navy); --nhan: var(--navy); --soc: var(--navy); --nhanchu: var(--kem); --lech: var(--navy); background: var(--nen); }
+  .sap.la { --nen: var(--xanh); --chu: var(--kem); --nhan: var(--cam); --soc: var(--cam); --nhanchu: var(--navy); --lech: var(--cam); }
+  .sap::before { content: ''; position: absolute; left: 0; top: 0; width: 1080px; height: 104px;
+    background: repeating-linear-gradient(90deg, var(--soc) 0 90px, var(--kem) 90px 180px);
+    -webkit-mask: linear-gradient(#000 0 0) 0 0/100% 60px no-repeat, radial-gradient(circle 45px at 45px 0, #000 98%, transparent) 0 59px/90px 45px repeat-x; filter: none; }
+  .sap::after { content: ''; position: absolute; left: 0; top: 0; width: 1080px; height: 16px; background: rgba(0,0,0,.14); }
+  .sap #nen { position: absolute; left: 84px; top: 424px; width: 948px; height: 894px; background: var(--lech); border-radius: 56px; }
+  .sap #anh { left: 52px; top: 396px; width: 952px; height: 896px; border: 12px solid var(--kem); border-radius: 56px; }
+  .sap #chu { left: 60px; right: 60px; top: 128px; text-align: center; }
+  .sap #nhan { display: inline-block; font-size: 28px; font-weight: 700; line-height: 1; color: var(--nhanchu); background: var(--nhan); padding: 15px 28px; border-radius: 50px; margin-bottom: 10px; }
+  .sap #cau { font: 800 66px/1.28 'Be Vietnam Pro'; letter-spacing: -1.5px; color: var(--chu); }
+  .sap #cau em { font-style: normal; color: var(--kem); background: var(--navy); border-radius: 18px; padding: 2px 20px 0; }
+  .sap.la #cau em { color: var(--navy); background: var(--cam); }
+  .sap #ten { position: absolute; right: 84px; bottom: 34px; font: italic 600 38px/1 'Cormorant Garamond'; color: var(--navy); background: var(--kem); padding: 12px 28px 16px; border-radius: 40px; }
+  /* logo Siêu thị Vietwise, gắn góc trái khung ảnh ở bài bán hàng (Vy dặn 02/01/2027) */
+  #logo { display: none; }
+  .sap.logo #logo { display: block; position: absolute; left: 20px; top: 352px; width: 168px; height: 168px; filter: drop-shadow(0 5px 8px rgba(0,0,0,.28)); }
+</style>
+</head>
+<body>
+<div id="nen"></div>
+<img id="anh" alt="">
+<div id="chu"><div id="nhan"></div><div id="cau"></div></div>
+<div id="ten">Rachel Vy Pham</div>
+<img id="logo" src="logo-sieu-thi-vietwise.png" alt="Siêu thị Vietwise">
+<script>
+  // Tham số: kieu = phu | khung | khung cao | the kem | the xanh | noi | noi the | sap cam | sap la; nhan = dòng nhỏ; cau = câu chính, *chữ nhấn*, | = xuống dòng; anh; vitri = phần ảnh giữ lại
+  const thamSo = new URLSearchParams(location.search);
+  document.body.className = thamSo.get('kieu');
+  document.getElementById('nhan').textContent = thamSo.get('nhan');
+  const anh = document.getElementById('anh');
+  anh.src = thamSo.get('anh');
+  anh.style.objectPosition = thamSo.get('vitri');
+  const cau = document.getElementById('cau');
+  thamSo.get('cau').replaceAll('|', '\n').split('*').forEach((doan, i) => {
+    const nut = document.createElement(i % 2 ? 'em' : 'span');
+    nut.textContent = doan;
+    cau.append(nut);
+  });
+</script>
+</body>
+</html>

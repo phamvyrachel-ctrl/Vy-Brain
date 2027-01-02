@@ -22,6 +22,7 @@ Là phần cuối bài, sau nội dung chính. Thường có 3 lớp:
 Mỗi bài: hashtag cá nhân + bộ của mảng bài đó.
 - Cá nhân Vy (mọi bài): #rachelvypham #kinhdoanhlaphungsu #5P (trừ bài TRE™: chỉ dùng #rachelvypham, Vy dặn 22/12/2026)
 - STVW: #weareone #sieuthivietwise #kinhdoanhlaphungsu #kinhdoanh6wins
+  - Bài nào liên quan Siêu thị Vietwise thì LUÔN tag trang Siêu thị Vietwise (https://www.facebook.com/sieuthivietwise) trong thân bài [VY 25/12/2026]. Hashtag không thay cho tag.
 - TRE: #TREVietnam #TREforEveryone #SelfandCollectivecare #GiaiToaCangThang #TensionAndTraumaReleasingExercises
   - Bài về sự kiện 10 năm TRE thì thêm: #HanhTrinh10NamTRE #10YearsOfTRE
   - Bài TRE trên trang cá nhân Vy: đặt #TREcùngVy #TREcungVy đứng đầu cụm, trước bộ cá nhân (thêm 22/12/2026, tên hashtag chờ Vy duyệt)
