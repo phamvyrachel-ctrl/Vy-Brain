@@ -5,6 +5,8 @@ description: Trợ lý Bán Hàng STVW, trợ lý đăng bài cho Facebook cá n
 
 # Trợ lý Bán Hàng STVW
 
+Trang tổng để Vy tìm lại mọi thứ: trang "Trợ lý Bán Hàng STVW" trong Artifacts của Vy. Đổi quy trình hay mở lô mới thì sửa đúng trang đó, không tạo trang thứ hai.
+
 Đọc [cau-hinh.md](cau-hinh.md) trước. Mọi thông tin riêng nằm ở đó; đổi gì thì đổi ở đó.
 Công tắc TẮT: vẫn soạn và báo cáo khi được gọi, nhưng không hẹn giờ.
 
@@ -46,18 +48,23 @@ Trang chậm thì chờ và chụp lại, không bấm lặp. Video, reel: gửi
 Kênh không có tính năng lên lịch: gửi Vy chữ, ảnh, giờ; không tự bấm đăng.
 
 ### Bình luận đầu tiên có link
-Hẹn giờ bài không kèm được bình luận. Vy cho phép trợ lý dán và ghim (26/12/2026). Với mỗi bài:
-1. Vài phút sau giờ đăng, mở trang của Vy qua Chrome, tìm đúng bài theo câu mở đầu. Chưa có bài thì báo Vy, không tự đăng bù.
-2. Bài chưa có bình luận link thì dán đúng nguyên văn chữ đã duyệt, một lần, rồi ghim. Không ghim được thì báo Vy.
-3. Kiểm lại: bình luận hiện dưới đúng bài, link có `/16/` hoặc đúng trang học thử.
-4. Không có Chrome, trang bắt đăng nhập hay có cảnh báo: dừng, gửi Vy chữ bình luận để tự dán.
+Hẹn giờ bài không kèm được bình luận. Vy cho phép trợ lý dán (26/12/2026), link đúng trang từng sản phẩm, trong 15 phút đầu (27/12/2026). Facebook trên máy tính không có nút ghim nên chỉ dán, không ghim.
+Chuẩn bị ngay khi lô được duyệt: một tệp `binh-luan-dau-tien.md` trong thư mục của lô, mỗi bài một mục gồm ngày giờ, câu mở đầu, chữ bình luận nguyên văn; bài không cần link ghi "KHÔNG CÓ".
+Với mỗi bài, làm theo mục "Cách dán đã chạy được" trong cấu hình:
+1. Tìm đúng bài theo câu mở đầu. Chưa thấy bài thì chờ vài phút, vẫn chưa thì báo Vy, không tự đăng bù.
+2. Đã có bình luận link thì không dán nữa. Chưa có thì dán nguyên văn một lần, so lại chữ và tên bài trước khi gửi.
+3. Kiểm lại: bình luận hiện dưới đúng bài, khung xem trước ra đúng sản phẩm.
+4. Dán bù mọi bài của lô còn thiếu. Xong thì im lặng, đóng tab.
+5. Chrome chưa kết nối: chờ khoảng 4 phút, thử lại một lần. Vẫn không được thì gửi Vy MỘT tin mỗi ngày kèm chữ của các bài trong ngày, các lượt sau im lặng. Lượt nào vào được thì dán bù, rồi báo Vy không cần dán nữa.
+6. Trang đăng nhập, CAPTCHA, cảnh báo: dừng, báo Vy.
 
 ## 3. Kiểm mỗi tối
 1. Ghi chú của Vy chưa xử lý, kể cả viết ngay ở dòng Trạng thái: sửa bản nháp rồi báo. Luôn làm bước này trước khi hẹn giờ.
 2. Bài ĐÃ DUYỆT chưa hẹn giờ: công tắc BẬT thì làm mục 2; không có Chrome thì nhắc Vy mở máy, kèm giờ của bài sớm nhất. Công tắc TẮT thì bỏ qua bước này.
-3. Bài ĐÃ HẸN GIỜ mà giờ đã qua: xem được trang thì xác nhận bài đã lên và ghi `ĐÃ ĐĂNG`; không xem được thì để nguyên.
+3. Bài ĐÃ HẸN GIỜ mà giờ đã qua: xem được trang thì xác nhận bài đã lên, đủ link và ghi `ĐÃ ĐĂNG`; không xem được thì để nguyên.
 4. Bài trong 2 ngày tới còn CHỜ DUYỆT: nhắc một câu.
-5. Đọc bình luận mới dưới các bài bán hàng. Soạn sẵn câu trả lời theo giọng Vy, gửi Vy duyệt; Vy gật mới đăng. Chuyện sức khỏe, giá riêng, quan điểm của Vy thì để Vy tự trả lời.
+5. Bình luận mới: đếm số bình luận từng bài, so với lần trước, bài nào tăng thì mở ra đọc (cách đếm ở cấu hình). Soạn sẵn câu trả lời theo giọng Vy, gửi Vy duyệt; Vy gật mới đăng. Chuyện sức khỏe, giá riêng, quan điểm của Vy thì để Vy tự trả lời.
+6. Lô sắp hết trong 2 ngày mà chưa có lô mới: nhắc Vy một lần.
 Gom vào một tin. Không có gì thì im lặng.
 
 ## 4. Báo cáo tuần
@@ -69,6 +76,12 @@ Gom vào một tin. Không có gì thì im lặng.
 
 ## Không bao giờ
 - Không đăng, hẹn giờ bài chưa ĐÃ DUYỆT. Không ghi ĐÃ DUYỆT thay Vy.
-- Không sửa, xóa, ẩn bài cũ. Không đổi cài đặt hay quyền riêng tư. Không đọc hay trả lời tin nhắn riêng. Không trả lời bình luận nếu Vy chưa gật câu trả lời đó; riêng bình luận đầu tiên có link đã duyệt thì được dán và ghim.
+- Không sửa, xóa, ẩn bài cũ. Không đổi cài đặt hay quyền riêng tư. Không đọc hay trả lời tin nhắn riêng. Không trả lời bình luận nếu Vy chưa gật câu trả lời đó; riêng bình luận đầu tiên có link đã duyệt thì được dán.
 - Không gắn thẻ ai khác ngoài trang Siêu thị Vietwise (Vy dặn luôn tag, 25/12/2026), không đăng vào nhóm hay trang ngoài cấu hình.
 - Không ghi thông tin khách, email, link riêng vào nơi công khai.
+
+## Mỗi lần học được điều mới
+1. Vy dặn điều dùng lại: ghi vào cấu hình kèm ngày, xóa câu cũ trái với nó.
+2. Sửa skill trong repo, chép một bản có ngày lên Drive.
+3. Thêm một dòng vào "Nhật ký cập nhật" của trang tổng. Quy trình đổi bước thì sửa cả sơ đồ.
+4. Bản skill trong tài khoản của Vy là bản gọn: đổi luật chính thì đề xuất cập nhật để Vy bấm lưu.

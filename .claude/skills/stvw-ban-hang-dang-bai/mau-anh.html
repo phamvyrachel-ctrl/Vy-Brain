@@ -63,6 +63,23 @@
   .noi.the #cau { font-size: 80px; line-height: 1.24; color: var(--navy); }
   .noi.the #cau em { color: #C85A0A; }
   .noi.the #ten { left: auto; bottom: auto; }
+
+  /* sap: mẫu sạp hàng cho loạt bài siêu thị (Vy dặn 02/01/2027: khác loạt TRE nhưng vẫn đúng bộ màu gốc của Vy).
+     TRE dùng nền navy và kem; siêu thị dùng nền cam (sap cam), riêng VƯỜN GAME HỌC nền xanh lá (sap la). Không thêm màu ngoài bộ gốc. */
+  .sap { --nen: var(--cam); --chu: var(--navy); --nhan: var(--navy); --soc: var(--navy); --nhanchu: var(--kem); --lech: var(--navy); background: var(--nen); }
+  .sap.la { --nen: var(--xanh); --chu: var(--kem); --nhan: var(--cam); --soc: var(--cam); --nhanchu: var(--navy); --lech: var(--cam); }
+  .sap::before { content: ''; position: absolute; left: 0; top: 0; width: 1080px; height: 104px;
+    background: repeating-linear-gradient(90deg, var(--soc) 0 90px, var(--kem) 90px 180px);
+    -webkit-mask: linear-gradient(#000 0 0) 0 0/100% 60px no-repeat, radial-gradient(circle 45px at 45px 0, #000 98%, transparent) 0 59px/90px 45px repeat-x; filter: none; }
+  .sap::after { content: ''; position: absolute; left: 0; top: 0; width: 1080px; height: 16px; background: rgba(0,0,0,.14); }
+  .sap #nen { position: absolute; left: 84px; top: 424px; width: 948px; height: 894px; background: var(--lech); border-radius: 56px; }
+  .sap #anh { left: 52px; top: 396px; width: 952px; height: 896px; border: 12px solid var(--kem); border-radius: 56px; }
+  .sap #chu { left: 60px; right: 60px; top: 128px; text-align: center; }
+  .sap #nhan { display: inline-block; font-size: 28px; font-weight: 700; line-height: 1; color: var(--nhanchu); background: var(--nhan); padding: 15px 28px; border-radius: 50px; margin-bottom: 10px; }
+  .sap #cau { font: 800 66px/1.28 'Be Vietnam Pro'; letter-spacing: -1.5px; color: var(--chu); }
+  .sap #cau em { font-style: normal; color: var(--kem); background: var(--navy); border-radius: 18px; padding: 2px 20px 0; }
+  .sap.la #cau em { color: var(--navy); background: var(--cam); }
+  .sap #ten { position: absolute; right: 84px; bottom: 34px; font: italic 600 38px/1 'Cormorant Garamond'; color: var(--navy); background: var(--kem); padding: 12px 28px 16px; border-radius: 40px; }
 </style>
 </head>
 <body>
@@ -71,7 +88,7 @@
 <div id="chu"><div id="nhan"></div><div id="cau"></div></div>
 <div id="ten">Rachel Vy Pham</div>
 <script>
-  // Tham số: kieu = phu | khung | khung cao | the kem | the xanh | noi | noi the; nhan = dòng nhỏ; cau = câu chính, *chữ nhấn*, | = xuống dòng; anh; vitri = phần ảnh giữ lại
+  // Tham số: kieu = phu | khung | khung cao | the kem | the xanh | noi | noi the | sap cam | sap la; nhan = dòng nhỏ; cau = câu chính, *chữ nhấn*, | = xuống dòng; anh; vitri = phần ảnh giữ lại
   const thamSo = new URLSearchParams(location.search);
   document.body.className = thamSo.get('kieu');
   document.getElementById('nhan').textContent = thamSo.get('nhan');

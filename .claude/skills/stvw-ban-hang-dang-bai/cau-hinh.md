@@ -2,7 +2,7 @@
 
 | Mục | Giá trị |
 |---|---|
-| Công tắc hẹn giờ | BẬT cho lô 26/12/2026 đến 03/01/2027: đã hẹn đủ 27 bài (Vy nhắn "đăng hết" 26/12/2026). Lô sau chỉ hẹn bài Vy đã duyệt |
+| Công tắc hẹn giờ | BẬT. Lô 26/12/2026 đến 03/01/2027 đã hẹn đủ 27 bài. Lô 04/01 đến 10/01/2027 (21 bài) CHỜ DUYỆT, chỉ hẹn khi Vy nhắn "đăng hết" |
 | Chủ đề, người đọc, mục tiêu | Sản phẩm xanh, lành ở Siêu thị Vietwise và chuyện thật của Vy khi chọn, dùng, bán. Cho người thích đồ an toàn cho cả nhà, muốn mua nhanh mà vẫn yên tâm. Để người đọc bấm vào cửa hàng số 16 của Vy và nhắn hỏi Vy |
 | Kênh đăng | Facebook cá nhân của Vy https://www.facebook.com/vy.pham.311 |
 | Lịch đăng | 3 bài bán hàng mỗi ngày từ 26/12/2026 (Vy chốt 25/12/2026), ngoài bài TRE. Giờ Việt Nam: 07:00, 15:00, 18:00. Phải qua mục "Tránh trùng lịch TRE" |
@@ -18,7 +18,7 @@
 | Cách đưa ảnh lên đã chạy được | Xem mục "Cách hẹn giờ đã chạy được" |
 
 ## Chỗ đặt link
-Link sản phẩm để ở **bình luận đầu tiên**, trợ lý dán và ghim khi bài lên (Vy cho phép 26/12/2026). Thân bài ghi "Link Vy để ở bình luận đầu tiên".
+Link sản phẩm để ở **bình luận đầu tiên**, trợ lý dán khi bài lên (Vy cho phép 26/12/2026). Thân bài ghi "Link Vy để ở bình luận đầu tiên".
 - **Đúng từng món (Vy dặn 27/12/2026):** link trỏ thẳng trang của đúng sản phẩm, đúng loại hũ hay hộp trong ảnh bài. Không dùng link nhóm sản phẩm như "Mật ong & siro". Món không có trang riêng thì báo Vy trước khi hẹn. Khi soạn, mở từng link kiểm còn hàng.
 - **Sát giờ đăng (Vy dặn 27/12/2026):** dán trong khoảng 15 phút đầu sau khi bài lên. Lịch chạy lúc 07:01, 15:01, 18:01; cần máy và Chrome của Vy đang mở đúng giờ đó.
 - Vì sao: báo chuyên ngành đưa tin Facebook đang giới hạn 2 bài có link mỗi tháng với trang chuyên nghiệp không trả phí, còn bình luận thì không giới hạn ([Social Media Examiner, 05/02/2026](https://www.socialmediaexaminer.com/what-facebooks-new-link-rules-mean-for-your-2026-strategy/)). Đây không phải tài liệu của Meta, và chưa kiểm trên trang của Vy.
@@ -114,13 +114,23 @@ Lỗi đã gặp:
 - Từ tháng 1 trở đi phải bấm mũi tên chuyển tháng trong ô lịch; nút ghi dạng "3 Tháng 1, 2027 lúc 07:00".
 - Sửa bài đã hẹn: mở lịch, bấm ô bài, "Chỉnh sửa", sửa chữ, "Lưu". Giờ hẹn giữ nguyên. Chỉ sửa khi Vy đã nói rõ.
 
-## Bình luận: dán link, ghim, trả lời
+## Bình luận: dán link, trả lời
 Vy cho phép 26/12/2026:
-- **Dán và ghim:** vài phút sau khi mỗi bài bán hàng của lô này lên (07:00, 15:00, 18:00), dán đúng nguyên văn bình luận đầu tiên đã duyệt rồi ghim. Mỗi bài một lần; bài đã có bình luận đó thì không dán nữa. Bài kể chuyện không có bình luận thì bỏ qua. Cần máy và Chrome của Vy đang mở; không làm được thì báo Vy, kèm chữ để Vy tự dán.
-- **Mỗi tối:** đọc bình luận mới dưới các bài bán hàng, soạn sẵn câu trả lời theo giọng Vy, gửi Vy một tin. **Vy gật mới đăng.** Chuyện sức khỏe, giá riêng, quan điểm của Vy: nêu ra để Vy tự trả lời. Không có bình luận mới thì không nhắn.
-- Nút ghim: thử 27/12/2026 trên facebook.com bằng máy tính, menu ba chấm của bình luận chỉ có "Chỉnh sửa" và "Xóa", không có nút ghim. Trợ lý chỉ dán, không ghim được. Chưa biết ứng dụng trên điện thoại có nút này không.
-- Cách dán đã chạy được: ở trang cá nhân, cuộn tới bài, bấm ô "Bình luận dưới tên Vy Pham" ngay dưới bài, gõ từng dòng, xuống dòng bằng Shift+Enter, đọc lại chữ và tên bài, rồi Enter để gửi.
-- Lượt nào máy tắt thì lượt sau dán bù mọi bài còn thiếu.
+- **Dán:** khoảng 2 phút sau khi mỗi bài bán hàng lên (07:01, 15:01, 18:01), dán đúng nguyên văn chữ đã duyệt, mỗi bài một lần. Bài kể chuyện không có bình luận thì bỏ qua.
+- **Mỗi tối (21:12):** đọc bình luận mới, soạn sẵn câu trả lời, gửi Vy một tin. **Vy gật mới đăng.** Chuyện sức khỏe, giá riêng, quan điểm của Vy: nêu ra để Vy tự trả lời.
+- Nút ghim: thử 27/12/2026 trên facebook.com bằng máy tính, menu ba chấm chỉ có "Chỉnh sửa" và "Xóa". Chưa biết ứng dụng điện thoại có nút này không.
+
+### Cách dán đã chạy được (26/12/2026 đến 02/01/2027)
+1. Xem Chrome của Vy đã kết nối chưa. Máy Vy thường tắt lúc 07:00, hay mở từ khoảng 15:00.
+2. Mở trang cá nhân ở một tab riêng. Cuộn từng đoạn ngắn, dừng khoảng 1,5 giây mỗi đoạn vì bài hiện chậm; tìm khối bài có câu mở đầu.
+3. Đưa ô "Bình luận dưới tên Vy Pham" của đúng bài vào giữa màn hình, chụp lại, bấm vào phần bên trái của ô. Khung chat có thể che bên phải: không bấm vào, không đọc tin nhắn.
+4. Trước khi gõ, kiểm con trỏ đang ở ô bình luận của đúng bài và ô trống. Sai thì dừng, không gõ.
+5. Gõ từng dòng, xuống dòng bằng Shift+Enter. So lại từng chữ với bản duyệt rồi mới Enter.
+6. Chờ khoảng 8 giây, chụp lại: có bình luận và khung xem trước đúng sản phẩm. Nhiều bài thì làm bài mới lên trước, dán bù sau. Xong đóng tab.
+
+### Cách kiểm bình luận mới
+- Chữ bình luận không tự hiện trên trang cá nhân. Cuộn hết các bài của lô, ghi số bình luận từng bài; cuộn quá nhanh sẽ sót bài.
+- So với số lần trước. Trừ bình luận link của Vy. Bài nào tăng thì bấm vào biểu tượng bình luận để đọc trong khung bài viết. Bình luận chỉ có hình trái tim thì chữ trống, phải nhìn màn hình.
 
 ## Cách ghi giá
 - **Mặt nạ Viba (Vy dặn 25/12/2026):** không bao giờ chỉ ghi giá 1 miếng. Luôn ghi cả hai: "79.000đ một miếng, combo 5 miếng 299.000đ".
@@ -151,9 +161,10 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 - Các kiểu cũ, chỉ dùng khi Vy bảo. Kiểu `phu`: ảnh dọc có khoảng trống tối màu phía trên, chữ nằm ở đó; nền sáng thì chữ khó đọc, dùng `khung`. Kiểu `khung`: ảnh ở trên, chữ ở dưới. Kiểu `the kem` (bài kể chuyện) và `the xanh` (VƯỜN GAME HỌC): thẻ chỉ có chữ, nay không dùng nữa.
 - Chỉ cắt khung và thêm chữ. Không chỉnh mặt, da, dáng người. Chữ không đè lên mặt.
 - **Luôn chừa khoảng trống phía trên đầu, không cắt vào tóc hay đầu (Vy dặn 25/12/2026).** Chỉnh "vị trí cắt" rồi nhìn lại từng ảnh có người trước khi đưa vào bản duyệt. Ảnh dài mà cần thấy cả món đang cầm thì dùng `khung cao` hoặc `noi`.
-- **Ảnh phải nổi, không nhạt, không chìm (Vy dặn 25/12/2026).** Dùng màu nhân hiệu với tương phản mạnh: navy, cam, kem; chữ đậm. **Vy đã chọn mẫu A, kiểu `noi`** (nền navy, chữ ở trên, ảnh trong khung kem viền cam lệch). Dùng `noi` cho mọi bài bán hàng, không dùng các kiểu cũ trừ khi Vy bảo.
-- **Không làm ảnh chỉ có chữ (Vy dặn 25/12/2026: "tối nghĩa quá, nhìn vào thiếu sự hình dung").** Bài nào cũng có ảnh thật hoặc hình vẽ minh họa đặt trong khung của kiểu `noi`. Không có ảnh thật hợp ý thì vẽ bằng `ve-minh-hoa.py` (xuất SVG, chụp thành PNG có phông Be Vietnam Pro, rồi đưa vào `dung-anh.js`).
-- **Hình vẽ luôn có cùng MỘT nhân vật Vy (Vy dặn 29/12/2026: "người ta nhìn vô vẫn biết cô bé hoạt hình đó là Vy").** Cô gái tóc dài xoăn nhẹ, khăn choàng xanh dương; giữ nguyên tóc, khăn, màu ở mọi bài. Vẽ bằng hàm `vy()` trong `ve-nhan-vat-vy.py` (thêm `be=1` cho Vy hồi nhỏ). Vy là người kể hoặc người đồng hành trong hình; người khác vẫn là nhân vật chung, không vẽ người thật, không gán con cái hay gia đình cho Vy. Mẫu 29/12 vẽ theo lời Vy tả, chưa đối chiếu được với hình que trên Facebook của Vy.
+- **Ảnh phải nổi, và luôn nằm trong bộ màu nhân hiệu (Vy dặn 25/12/2026, 02/01/2027).** Loạt siêu thị phải khác loạt TRE (Vy thấy "1 màu giống nhau quá") nhưng không được đi xa bộ màu của Vy. Từ lô 04/01/2027 dùng `sap cam` (nền cam, mái hiên như sạp hàng) cho mọi bài, `sap la` (nền xanh lá) riêng cho VƯỜN GAME HỌC. Khung vàng chói, hồng sen đã bị Vy bác, không dùng. Kiểu `noi` nền navy là của lô trước. Vy chưa gật khung mới.
+- **Ảnh sản phẩm phải đẹp, sinh động (Vy dặn 02/01/2027).** Tìm trong kho ảnh Marketing của siêu thị trên Drive TRƯỚC: ảnh món đang được rót, bày trên bàn, đặt cạnh rau củ. Không lấy ảnh nền trắng từ web khi kho có ảnh đẹp hơn. Ghép hộp vào nền thì đúng bao bì, đúng cỡ đang bán, và báo Vy ảnh nào là ảnh ghép. Link các thư mục nằm ở bộ nhớ dự án và Drive, không ghi vào đây.
+- **Không làm ảnh chỉ có chữ (Vy dặn 25/12/2026: "tối nghĩa quá, nhìn vào thiếu sự hình dung").** Bài nào cũng có ảnh thật hoặc hình vẽ minh họa đặt trong khung. Không có ảnh thật hợp ý thì vẽ bằng `ve-minh-hoa.py` (xuất SVG, chụp thành PNG có phông Be Vietnam Pro, rồi đưa vào `dung-anh.js`).
+- **Hình vẽ luôn có cùng MỘT nhân vật Vy, nhìn là nhận ra Vy (Vy dặn 29/12/2026, 02/01/2027).** Vẽ bằng hàm `vy()` trong `ve/vy2.py`, theo ảnh thật Vy gửi 02/01/2027: tóc đen dài dồn một bên, đuôi xoăn lơi, bên kia vén sau tai; mặt đầy, chân mày rõ, môi đỏ cười mỉm; khăn lụa xanh dương; sơ mi kem cài huy hiệu tròn; kẹp tóc mầm cây. Màu tóc, da, áo, khăn được khóa bằng hàm `khoa()`: không đổi theo từng bài (Vy chê "nhân vật màu không nhất quán"). Các cảnh mẫu ở `ve/canh.py`, `ve/gieo2.py`; chụp PNG bằng `ve/chup.js`. Người khác trong hình là nhân vật chung, không gán con cái hay gia đình cho Vy. Bản vẽ này Vy chưa gật.
 - **Câu trên ảnh và câu mở bài phải "nghe là trúng tim đen ngay" (Vy dặn 25/12/2026).** Nói đúng một cảnh người đọc đang gặp hoặc một điều họ đang nghĩ mà chưa nói ra, bằng chữ hằng ngày. Che thân bài lại, chỉ nhìn ảnh 2 giây mà không hiểu bài nói gì thì viết lại. Ví dụ đạt: "Cấm chơi thì con khóc, cho chơi thì mẹ lo", "Con đi học cả ngày, mình chỉ hỏi mấy điểm". Ví dụ chưa đạt: "Mình rủ con học, học qua game" đứng một mình.
 - Không ghép Vy với sản phẩm mà Vy không chụp cùng.
 - **Mật ong chỉ dùng ảnh bao bì CŨ, tới khi Vy thông báo (Vy dặn 25/12/2026).** Cũ, đúng hàng đang bán trên Siêu thị: hũ nhãn xanh lá kèm hộp tranh, lọ nhãn cô gái tím hoặc cam, chữ "Tinh Hoa Vị". Mới, không dùng: hũ lục giác nhãn kem in nhành hoa bạc hà, hộp hồng nhạt, chữ "Tinh Hoa Việt".
@@ -195,3 +206,5 @@ Kết quả xem phiếu từng sản phẩm nằm ở tệp `so-phieu-cong-bo.md
 | 25/12/2026 | "Chị Nguyễn Ngân", người sáng lập Lá Mori | "Ngân Nguyễn" | Ngân nhỏ tuổi hơn Vy: gọi "Ngân" hoặc "Ngân Nguyễn", không gọi "chị" |
 | 26/12/2026 | Bài nào cũng có dòng "(Bài có giới thiệu...)" | Bỏ, thay bằng "Đây là sản phẩm Vy đang kinh doanh tại Siêu thị Vietwise." ở vài bài | Không lặp một câu ở mọi bài, xen kẽ cho tự nhiên |
 | 25/12/2026 | Bài mặt nạ mở bằng cảnh mệt rồi vào sản phẩm ngay giữa bài | Vy muốn kể chuyện từ những ngày đầu làm Viba | Chuyện thật là chính, sản phẩm chỉ nhắc nhẹ ở cuối, có bài không bán gì |
+| 02/01/2027 | Khung vàng, hồng sen, xanh lá rực; áo nhân vật đổi màu theo bài | "đã đi quá xa bộ màu nhân hiệu của Vy, nhân vật màu không nhất quán" | Muốn khác loạt TRE thì đổi khung và bố cục, không đổi bộ màu. Nhân vật khóa một màu |
+| 02/01/2027 | Ảnh sản phẩm lấy từ web | "sao hình ảnh sản phẩm xấu vậy, và nhìn không sinh động" | Vào kho ảnh Marketing trước khi dựng |
